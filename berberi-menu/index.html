@@ -6,79 +6,94 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <title>Zgjidh Paketën</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#0f0f12; --card:#1a1a20; --card2:#22222a; --line:#2e2e38;
-    --text:#f3f3f5; --muted:#9a9aa8; --gold:#d4a84b; --gold2:#f0c96a;
-    --green:#3ecf8e; --blue:#5b8cff; --radius:18px;
+    --bg1:#767a82; --bg2:#5d6168;
+    --glass:rgba(255,255,255,.09); --glass2:rgba(255,255,255,.15);
+    --line:rgba(255,255,255,.16); --lineOn:rgba(255,255,255,.55);
+    --text:#f6f7f8; --muted:#d3d6db; --soft:#b4b8bf;
+    --accent:#d9f26b; --ink:#2c2f34;
+    --r:22px;
   }
   *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
-  html,body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,system-ui,sans-serif}
-  body{min-height:100vh;padding:20px 16px 140px}
+  html{background:#5d6168}
+  html,body{margin:0;color:var(--text);font-family:Inter,system-ui,sans-serif}
+  body{min-height:100vh;padding:24px 16px 150px;
+    background:radial-gradient(1200px 600px at 85% -10%,#8b8f97 0%,transparent 60%),linear-gradient(160deg,var(--bg1),var(--bg2));
+    background-attachment:fixed}
   .wrap{max-width:1100px;margin:0 auto}
-  header{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:22px;flex-wrap:wrap}
-  .brand{font-size:28px;font-weight:800;letter-spacing:.5px}
-  .brand span{color:var(--gold)}
-  .cur{display:flex;background:var(--card);border-radius:999px;padding:4px;border:1px solid var(--line)}
-  .cur button{border:0;background:none;color:var(--muted);font:600 16px Inter;padding:10px 18px;border-radius:999px;cursor:pointer}
-  .cur button.on{background:var(--gold);color:#111}
-  h2{font-size:22px;margin:30px 0 6px}
-  .step{display:inline-block;background:var(--gold);color:#111;border-radius:50%;width:30px;height:30px;text-align:center;line-height:30px;font-weight:800;margin-right:8px}
-  .hint{color:var(--muted);margin:0 0 14px;font-size:15px}
+  header{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:8px;flex-wrap:wrap}
+  .brand{font:700 26px "Space Grotesk";letter-spacing:-.5px;display:flex;align-items:center;gap:10px}
+  .logo{width:40px;height:40px;border-radius:12px;background:var(--accent);color:var(--ink);display:grid;place-items:center;font-size:20px}
+  .brand em{font-style:normal;color:var(--soft);font-weight:500}
+  .seg{display:flex;background:var(--glass);border:1px solid var(--line);border-radius:999px;padding:4px}
+  .seg button{border:0;background:none;color:var(--muted);font:600 15px Inter;padding:9px 16px;border-radius:999px;cursor:pointer}
+  .seg button.on{background:var(--text);color:var(--ink)}
+  h2{font:700 21px "Space Grotesk";margin:34px 0 4px;display:flex;align-items:center;gap:10px;letter-spacing:-.3px}
+  .n{font:600 13px Inter;color:var(--soft);border:1px solid var(--line);border-radius:999px;padding:3px 10px}
+  .hint{color:var(--soft);margin:0 0 14px;font-size:15px}
+  .card{background:var(--glass);border:1px solid var(--line);border-radius:var(--r);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 10px 30px rgba(40,42,46,.18);cursor:pointer;transition:transform .12s,border-color .15s,background .15s;color:var(--text);font:inherit}
+  .card:active{transform:scale(.98)}
+  .card.on{border-color:var(--lineOn);background:var(--glass2);box-shadow:0 0 0 2px var(--accent) inset,0 14px 34px rgba(40,42,46,.25)}
   .people{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
-  .pbtn{background:var(--card);border:2px solid var(--line);border-radius:var(--radius);padding:18px 8px;text-align:center;cursor:pointer;color:var(--text);font:inherit}
-  .pbtn b{display:block;font-size:34px}
-  .pbtn small{color:var(--muted);font-size:14px}
-  .pbtn.on{border-color:var(--gold);background:#2a2416}
-  .tabs{display:flex;gap:10px;margin-bottom:16px;flex-wrap:wrap}
-  .tab{flex:1;min-width:200px;border:2px solid var(--line);background:var(--card);color:var(--text);font:700 18px Inter;padding:16px;border-radius:var(--radius);cursor:pointer}
-  .tab.on{border-color:var(--gold);color:var(--gold2)}
+  .pbtn{padding:18px 8px;text-align:center}
+  .pbtn b{display:block;font:700 34px "Space Grotesk"}
+  .pbtn small{color:var(--soft);font-size:13px}
+  .stepper{display:none;align-items:center;gap:14px;margin-top:12px}
+  .stepper.show{display:flex}
+  .stepper button{width:48px;height:48px;border-radius:14px;font-size:24px;padding:0}
+  .stepper span{font:700 22px "Space Grotesk";min-width:110px;text-align:center}
+  .tabs{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:16px}
+  .tab{padding:16px;font:600 17px Inter}
   .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
-  .pkg{position:relative;background:var(--card);border:2px solid var(--line);border-radius:var(--radius);padding:20px;cursor:pointer;display:flex;flex-direction:column;transition:transform .12s}
-  .pkg:active{transform:scale(.98)}
-  .pkg.on{border-color:var(--gold);background:linear-gradient(180deg,#2a2416,var(--card))}
-  .pkg.dim{opacity:.38}
-  .pkg .badge{position:absolute;top:-11px;right:14px;background:var(--gold);color:#111;font-size:12px;font-weight:800;padding:4px 10px;border-radius:999px}
-  .pkg .badge.g{background:var(--green)}
-  .pkg h3{margin:0;font-size:22px}
-  .pkg .sub{color:var(--muted);font-size:14px;margin:4px 0 12px}
-  .price{font-size:32px;font-weight:800;color:var(--gold2)}
-  .price small{font-size:14px;color:var(--muted);font-weight:600}
-  .lek{color:var(--muted);font-size:14px;margin-bottom:12px}
+  .pkg{position:relative;padding:22px;display:flex;flex-direction:column}
+  .pkg.dim{opacity:.4}
+  .badge{position:absolute;top:16px;right:16px;font-size:11px;font-weight:700;letter-spacing:.4px;text-transform:uppercase;padding:5px 10px;border-radius:999px;background:var(--glass2);color:var(--text)}
+  .badge.a{background:var(--accent);color:var(--ink)}
+  .pkg h3{margin:0;font:700 22px "Space Grotesk";letter-spacing:-.3px;padding-right:90px}
+  .sub{color:var(--soft);font-size:14px;margin:4px 0 14px}
+  .price{font:700 34px "Space Grotesk";color:var(--accent);letter-spacing:-1px}
+  .price small{font:500 14px Inter;color:var(--soft);letter-spacing:0}
+  .alt{color:var(--soft);font-size:13px;margin-bottom:14px}
   ul{list-style:none;padding:0;margin:0;flex:1}
-  li{padding:6px 0 6px 26px;position:relative;font-size:15px;border-top:1px solid var(--line)}
-  li:first-child{border-top:0}
-  li::before{content:"✓";position:absolute;left:2px;color:var(--green);font-weight:800}
-  li.x::before{content:"★";color:var(--gold)}
-  li.g::before{content:"🎮";font-size:13px}
-  .time{margin-top:12px;background:var(--card2);border-radius:12px;padding:10px;text-align:center;font-weight:700;color:var(--blue)}
+  li{padding:7px 0 7px 22px;position:relative;font-size:15px;color:var(--muted)}
+  li::before{content:"";position:absolute;left:4px;top:14px;width:7px;height:7px;border-radius:50%;background:var(--soft)}
+  li.x{color:var(--text)}
+  li.x::before{background:var(--accent)}
+  .sep{font-size:11px;letter-spacing:.6px;text-transform:uppercase;color:var(--accent);margin:10px 0 2px}
+  .time{margin-top:14px;border-top:1px solid var(--line);padding-top:12px;font-weight:600;font-size:15px;display:flex;justify-content:space-between}
+  .prizes{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:12px}
+  .prize{background:rgba(44,47,52,.25);border-radius:14px;padding:10px 4px;text-align:center}
+  .prize b{display:block;font:700 20px "Space Grotesk";color:var(--accent)}
+  .prize small{font-size:11px;color:var(--soft)}
   .games{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
-  .game{background:var(--card);border:2px solid var(--line);border-radius:var(--radius);padding:18px;cursor:pointer;text-align:center}
-  .game .ic{font-size:42px}
-  .game h4{margin:6px 0 4px;font-size:19px}
-  .game p{margin:0;color:var(--muted);font-size:13px}
-  .game.on{border-color:var(--blue);background:#161c2e}
+  .game{padding:20px;text-align:left}
+  .game .ic{font-size:30px}
+  .game h4{margin:10px 0 4px;font:700 18px "Space Grotesk"}
+  .game p{margin:0;color:var(--soft);font-size:13px}
+  .game.off{opacity:.3;pointer-events:none}
   .chips{display:flex;gap:10px;flex-wrap:wrap}
-  .chip{border:2px solid var(--line);background:var(--card);color:var(--text);font:600 15px Inter;padding:12px 16px;border-radius:999px;cursor:pointer}
-  .chip.on{border-color:var(--gold);color:var(--gold2)}
-  .bar{position:fixed;left:0;right:0;bottom:0;background:rgba(15,15,18,.96);backdrop-filter:blur(8px);border-top:1px solid var(--line);padding:14px 16px}
-  .bar .in{max-width:1100px;margin:0 auto;display:flex;align-items:center;gap:14px;justify-content:space-between}
-  .sum{font-size:15px;color:var(--muted);min-width:0}
-  .sum b{color:var(--text);font-size:17px;display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-  .total{font-size:28px;font-weight:800;color:var(--gold2);white-space:nowrap}
-  .go{border:0;background:var(--gold);color:#111;font:800 18px Inter;padding:16px 26px;border-radius:14px;cursor:pointer;white-space:nowrap}
-  .go:disabled{background:#444;color:#888}
-  .modal{position:fixed;inset:0;background:rgba(0,0,0,.8);display:none;align-items:center;justify-content:center;padding:16px;z-index:9}
+  .chip{padding:12px 18px;border-radius:999px;font:600 15px Inter}
+  .rules{margin-top:14px;padding:18px 20px;cursor:default;font-size:14px;color:var(--muted);line-height:1.7}
+  .rules b{color:var(--text)}
+  .bar{position:fixed;left:12px;right:12px;bottom:12px;max-width:1100px;margin:0 auto;background:rgba(70,73,79,.82);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border:1px solid var(--line);border-radius:24px;padding:12px 12px 12px 22px;box-shadow:0 18px 40px rgba(30,32,36,.35)}
+  .bar .in{display:flex;align-items:center;gap:14px;justify-content:space-between}
+  .sum{font-size:14px;color:var(--soft);min-width:0}
+  .sum b{color:var(--text);font-size:16px;display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .total{font:700 28px "Space Grotesk";white-space:nowrap}
+  .go{border:0;background:var(--accent);color:var(--ink);font:700 17px Inter;padding:16px 26px;border-radius:16px;cursor:pointer;white-space:nowrap}
+  .go:disabled{background:rgba(255,255,255,.18);color:var(--soft)}
+  .modal{position:fixed;inset:0;background:rgba(60,63,68,.7);backdrop-filter:blur(10px);display:none;align-items:center;justify-content:center;padding:16px;z-index:9}
   .modal.show{display:flex}
-  .ticket{background:var(--card);border:2px solid var(--gold);border-radius:24px;padding:30px;max-width:460px;width:100%;text-align:center}
-  .ticket .num{font-size:72px;font-weight:800;color:var(--gold2);margin:6px 0}
-  .ticket .lines{text-align:left;background:var(--card2);border-radius:14px;padding:14px;margin:16px 0;font-size:15px;line-height:1.7}
+  .ticket{background:#6a6e75;border:1px solid var(--line);border-radius:28px;padding:30px;max-width:460px;width:100%;text-align:center;box-shadow:0 30px 60px rgba(30,32,36,.4)}
+  .ticket .num{font:700 76px "Space Grotesk";color:var(--accent);margin:4px 0;letter-spacing:-2px}
+  .ticket .lines{text-align:left;background:rgba(44,47,52,.25);border-radius:16px;padding:16px;margin:16px 0;font-size:15px;line-height:1.8}
   .hidden{display:none}
-  @media (max-width:640px){
+  @media (max-width:680px){
     .people{grid-template-columns:repeat(2,1fr)}
-    .games{grid-template-columns:1fr}
-    .total{font-size:22px}.go{padding:14px 16px;font-size:16px}
+    .games,.tabs{grid-template-columns:1fr}
+    .total{font-size:22px}.go{padding:14px 16px;font-size:15px}
     .sum{display:none}
   }
 </style>
@@ -86,28 +101,32 @@
 <body>
 <div class="wrap">
   <header>
-    <div class="brand">✂ BARBER <span>&amp; GAME</span></div>
-    <div class="cur"><button data-c="eur" class="on">€ Euro</button><button data-c="all">Lekë</button></div>
+    <div class="brand"><div class="logo">✂</div>Barber <em>&amp; Game</em></div>
+    <div class="seg" id="cur"><button data-c="eur" class="on">€ Euro</button><button data-c="all">Lekë</button></div>
   </header>
 
-  <h2><span class="step">1</span>Sa veta jeni?</h2>
+  <h2><span class="n">01</span>Sa veta jeni?</h2>
   <p class="hint">Koha e lojës varet nga grupi juaj.</p>
   <div class="people" id="people"></div>
+  <div class="stepper" id="stepper">
+    <button class="card" data-s="-1">−</button><span id="scount">4 veta</span><button class="card" data-s="1">+</button>
+  </div>
 
-  <h2><span class="step">2</span>Zgjidhni shërbimin</h2>
+  <h2><span class="n">02</span>Zgjidhni shërbimin</h2>
   <div class="tabs">
-    <button class="tab on" data-t="cut">✂ Vetëm Qethje</button>
-    <button class="tab" data-t="game">🎮 Qethje + Lojë</button>
+    <button class="card tab on" data-t="cut">✂ Vetëm qethje</button>
+    <button class="card tab" data-t="game">🎮 Qethje + lojë</button>
   </div>
   <div class="grid" id="pkgs"></div>
 
   <div id="gameSec" class="hidden">
-    <h2><span class="step">3</span>Niveli i qethjes</h2>
-    <p class="hint">Paketa e lojës përfshin <b>Klasik</b>. Mund ta përmirësoni për secilin person.</p>
+    <h2><span class="n">03</span>Niveli i qethjes</h2>
+    <p class="hint">Çmimi i lojës shtohet mbi qethjen që zgjidhni.</p>
     <div class="chips" id="upg"></div>
 
-    <h2><span class="step">4</span>Cilën lojë doni?</h2>
+    <h2><span class="n">04</span><span id="gameTitle">Cilën lojë doni?</span></h2>
     <div class="games" id="games"></div>
+    <div class="card rules hidden" id="rules"></div>
   </div>
 </div>
 
@@ -115,114 +134,142 @@
   <div class="sum" id="sum"><b>Zgjidhni një paketë</b>—</div>
   <div style="display:flex;align-items:center;gap:14px">
     <div class="total" id="total">0 €</div>
-    <button class="go" id="go" disabled>Konfirmo ➜</button>
+    <button class="go" id="go" disabled>Konfirmo</button>
   </div>
 </div></div>
 
 <div class="modal" id="modal"><div class="ticket">
-  <div style="color:var(--muted)">Numri juaj në radhë</div>
+  <div style="color:var(--soft)">Numri juaj në radhë</div>
   <div class="num" id="tnum">#00</div>
   <div class="lines" id="tlines"></div>
-  <p class="hint">Tregojani këtë numër berberit. Ju lutem uluni, pija vjen menjëherë ☕</p>
+  <p class="hint">Tregojani këtë numër berberit. Uluni rehat, pija vjen menjëherë ☕</p>
   <button class="go" id="again" style="width:100%">Mbaro</button>
 </div></div>
 
 <script>
 // ===== KONFIGURIMI (ndryshoni çmimet këtu) =====
-const LEK_PER_EUR = 100; // kursi i përafërt 1 € ≈ 100 lekë
+const LEK_PER_EUR = 100;          // 1 € ≈ 100 lekë
+const MAX_PEOPLE  = 10;
 
 const CUT = [
   {id:"klasik", name:"Klasik", sub:"E shpejtë dhe e pastër", eur:12,
    items:["Qethje","Larje koke","Rregullim mjekre","Pastrim vetullash"]},
   {id:"fresh", name:"Fresh", sub:"Qethje + kujdes për fytyrën", eur:15, badge:"Më e kërkuara",
-   items:["Qethje","Scrub fytyre / pastrim fytyre","Rregullim mjekre","Pastrim vetullash","Pije falas"]},
+   items:["Qethje","Scrub / pastrim fytyre","Rregullim mjekre","Pastrim vetullash","Pije falas"]},
   {id:"premium", name:"Premium", sub:"Personalizuar sipas analizës", eur:20,
    items:["Analizë e flokut dhe fytyrës","Qethje","Pastrim fytyre (hapje poresh)","Rregullim mjekre","Pastrim vetullash","Maskë sipas tipit të lëkurës","Bojë sipas nevojës","Pije falas"]},
   {id:"vip", name:"VIP Royal", sub:"Eksperienca e plotë", eur:28, badge:"Gjithçka",
    items:["Analizë e flokut dhe fytyrës","Qethje + larje koke","Mjekër me peshqir të nxehtë & brisk","Pastrim fytyre + maskë","Pastrim vetullash","Bojë flokësh / mjekre"],
-   extra:["Masazh koke & qafe (10 min)","Depilim veshësh & hundës me dyll","Styling me produkt premium","Parfum para daljes","Pije premium","30 min lojë FALAS"]},
+   extra:["Masazh koke & qafe (10 min)","Depilim veshësh & hundës me dyll","Styling me produkt premium","Parfum para daljes","Pije premium","30 min lojë falas"]},
 ];
 
-// Paketat e lojës – përfshijnë qethjen Klasik për secilin
+// Turneu: tarifa e hyrjes për çdo lojtar + zbritjet sipas vendit (mbi qethjen e sotme)
+const TOURNEY = { entry:4, prizes:[{p:"1-rë",v:40},{p:"2-të",v:25},{p:"3-të",v:15},{p:"Të tjerët",v:5}] };
+
+// Paketat e lojës – qethja paguhet veç, sipas nivelit që zgjidhet
 const GAME = [
-  {id:"solo", name:"Solo Gamer", sub:"Për 1 person", min:1, max:1, eur:15, unit:"",
-   time:"30 min lojë", items:["Paketa Klasik","30 min në PlayStation / simulator","Pije falas"]},
-  {id:"shoket", name:"Shokët", sub:"Për 2 – 3 persona", min:2, max:3, eur:14, unit:"/person",
-   time:"1 orë lojë bashkë", items:["Paketa Klasik për secilin","1 orë lojë në grup","Pije falas për secilin","Luani sa të tjerët qethen"]},
-  {id:"skuadra", name:"Skuadra", sub:"Për 4+ persona", min:4, max:99, eur:13, unit:"/person", badge:"Oferta grupi",
-   time:"1 orë e 30 min lojë", items:["Paketa Klasik për secilin","1.5 orë lojë në grup","Mini-turne FIFA 27 🏆","Fituesi: −20% vizitën tjetër","Pije + snack për secilin"]},
+  {id:"solo", name:"Solo Gamer", sub:"Për 1 person", min:1, max:1, eur:3, unit:"+ qethja",
+   time:"30 min", items:["30 min në PlayStation ose simulator","Pije falas","Luani ndërsa prisni radhën"]},
+  {id:"shoket", name:"Shokët", sub:"Për 2 – 3 persona", min:2, max:3, eur:2, unit:"/person + qethja",
+   time:"1 orë", items:["1 orë lojë bashkë","Pije falas për secilin","Luani sa të tjerët qethen"]},
+  {id:"turne", name:"Turneu", sub:"Për 4+ persona", min:4, max:99, eur:TOURNEY.entry, unit:"hyrja/lojtar + qethja", badge:"Fito zbritje",
+   time:"1 orë 30 min", tourney:true, items:["Turne me eliminim në FIFA 27 ose Forza","1.5 orë lojë për grupin","Pije falas për secilin","Çdo lojtar fiton zbritje mbi qethjen"]},
 ];
 
 const GAMES = [
-  {id:"gta", ic:"🚓", name:"GTA 6", d:"Bota e hapur – aksion"},
-  {id:"fifa", ic:"⚽", name:"FIFA 27", d:"1 vs 1 ose turne me shokët"},
-  {id:"forza", ic:"🏎", name:"Forza Horizon 5", d:"Me timon, pedale, gaz & marsh"},
+  {id:"gta", ic:"🚓", name:"GTA 6", d:"Bota e hapur – aksion", t:false},
+  {id:"fifa", ic:"⚽", name:"FIFA 27", d:"1 vs 1 · turne me eliminim", t:true},
+  {id:"forza", ic:"🏎", name:"Forza Horizon 5", d:"Timon, pedale, gaz & marsh · garë për xhiron më të shpejtë", t:true},
 ];
 
 // ===== LOGJIKA =====
 const S = {people:1, tab:"cut", pkg:null, upg:"klasik", game:null, cur:"eur"};
 const $ = id => document.getElementById(id);
-const money = e => S.cur==="eur" ? `${e} €` : `${(e*LEK_PER_EUR).toLocaleString("sq-AL")} L`;
-const lek = e => `≈ ${(e*LEK_PER_EUR).toLocaleString("sq-AL")} lekë`;
-const upgCost = () => CUT.find(c=>c.id===S.upg).eur - CUT[0].eur;
+const fmtL = e => Math.round(e*LEK_PER_EUR).toLocaleString("sq-AL")+" L";
+const fmtE = e => (Math.round(e*100)/100).toLocaleString("sq-AL")+" €";
+const money = e => S.cur==="eur" ? fmtE(e) : fmtL(e);
+const other = e => S.cur==="eur" ? "≈ "+fmtL(e) : fmtE(e);
+const cutOf = id => CUT.find(c=>c.id===id);
 const fits = g => S.people>=g.min && S.people<=g.max;
+const gamePkg = () => GAME.find(g=>g.id===S.pkg);
 
 function render(){
-  $("people").innerHTML = [1,2,3,4].map(n=>`<button class="pbtn ${S.people===n?"on":""}" data-p="${n}">
-    <b>${n===4?"4+":n}</b><small>${n===1?"Vetëm unë":n===4?"Grup i madh":"persona"}</small></button>`).join("");
+  const big = S.people>=4;
+  $("people").innerHTML = [1,2,3,4].map(n=>{
+    const on = n===4 ? big : S.people===n;
+    return `<button class="card pbtn ${on?"on":""}" data-p="${n}"><b>${n===4?"4+":n}</b>
+      <small>${n===1?"Vetëm unë":n===4?"Turne":"persona"}</small></button>`}).join("");
+  $("stepper").classList.toggle("show", big);
+  $("scount").textContent = S.people+" veta";
 
   document.querySelectorAll(".tab").forEach(t=>t.classList.toggle("on",t.dataset.t===S.tab));
   const list = S.tab==="cut" ? CUT : GAME;
   $("pkgs").innerHTML = list.map(p=>{
     const dim = S.tab==="game" && !fits(p);
-    const badge = S.tab==="game" && fits(p) ? `<span class="badge g">Për ju</span>` : p.badge?`<span class="badge">${p.badge}</span>`:"";
-    return `<div class="pkg ${S.pkg===p.id?"on":""} ${dim?"dim":""}" data-k="${p.id}">${badge}
+    const badge = S.tab==="game" && fits(p) ? `<span class="badge a">Për ju</span>` : p.badge?`<span class="badge">${p.badge}</span>`:"";
+    const prizes = p.tourney ? `<div class="prizes">${TOURNEY.prizes.map(z=>`<div class="prize"><b>−${z.v}%</b><small>${z.p}</small></div>`).join("")}</div>` : "";
+    return `<div class="card pkg ${S.pkg===p.id?"on":""} ${dim?"dim":""}" data-k="${p.id}">${badge}
       <h3>${p.name}</h3><div class="sub">${p.sub}</div>
-      <div class="price">${money(p.eur)} <small>${p.unit||(S.tab==="cut"?"/person":"")}</small></div>
-      <div class="lek">${S.cur==="eur"?lek(p.eur):p.eur+" €"}</div>
-      <ul>${p.items.map(i=>`<li>${i}</li>`).join("")}${(p.extra||[]).map(i=>`<li class="x">${i}</li>`).join("")}</ul>
-      ${p.time?`<div class="time">⏱ ${p.time}</div>`:""}</div>`;
+      <div class="price">${S.tab==="game"?"+":""}${money(p.eur)} <small>${p.unit||"/person"}</small></div>
+      <div class="alt">${other(p.eur)}</div>
+      <ul>${p.items.map(i=>`<li>${i}</li>`).join("")}
+      ${p.extra?`<div class="sep">Ekstra VIP</div>`+p.extra.map(i=>`<li class="x">${i}</li>`).join(""):""}</ul>
+      ${prizes}
+      ${p.time?`<div class="time"><span>⏱ Koha e lojës</span><span>${p.time}</span></div>`:""}</div>`;
   }).join("");
 
+  const gp = gamePkg();
+  const isT = gp && gp.tourney;
   $("gameSec").classList.toggle("hidden", S.tab!=="game");
-  $("upg").innerHTML = CUT.map(c=>`<button class="chip ${S.upg===c.id?"on":""}" data-u="${c.id}">
-    ${c.name} ${c.id==="klasik"?"(përfshirë)":"+"+money(c.eur-CUT[0].eur)}</button>`).join("");
-  $("games").innerHTML = GAMES.map(g=>`<div class="game ${S.game===g.id?"on":""}" data-g="${g.id}">
+  $("upg").innerHTML = CUT.map(c=>`<button class="card chip ${S.upg===c.id?"on":""}" data-u="${c.id}">${c.name} · ${money(c.eur)}</button>`).join("");
+  $("gameTitle").textContent = isT ? "Në cilën lojë bëhet turneu?" : "Cilën lojë doni?";
+  $("games").innerHTML = GAMES.map(g=>`<div class="card game ${S.game===g.id?"on":""} ${isT&&!g.t?"off":""}" data-g="${g.id}">
     <div class="ic">${g.ic}</div><h4>${g.name}</h4><p>${g.d}</p></div>`).join("");
 
-  document.querySelectorAll(".cur button").forEach(b=>b.classList.toggle("on",b.dataset.c===S.cur));
+  $("rules").classList.toggle("hidden", !isT);
+  if(isT){
+    const base = cutOf(S.upg).eur;
+    $("rules").innerHTML = `<b>Si funksionon turneu</b><br>
+      Çdo lojtar paguan <b>${money(TOURNEY.entry)}</b> hyrje. Pas turneut, zbritja sipas vendit hiqet nga qethja e sotme.<br>
+      Me qethjen <b>${cutOf(S.upg).name}</b> (${money(base)}): ${TOURNEY.prizes.map(z=>`${z.p} kursen <b>${money(base*z.v/100)}</b>`).join(" · ")}.`;
+  }
+
+  document.querySelectorAll("#cur button").forEach(b=>b.classList.toggle("on",b.dataset.c===S.cur));
   summary();
 }
 
 function current(){
   if(!S.pkg) return null;
   if(S.tab==="cut"){
-    const p = CUT.find(c=>c.id===S.pkg);
-    return {title:`${p.name} × ${S.people}`, total:p.eur*S.people, ok:true, p};
+    const p = cutOf(S.pkg);
+    return {title:`${p.name} × ${S.people}`, total:p.eur*S.people, ok:true, p, note:"Vetëm qethje"};
   }
-  const p = GAME.find(g=>g.id===S.pkg);
-  const per = p.eur + upgCost();
-  const total = p.id==="solo" ? per : per*S.people;
-  const gm = GAMES.find(g=>g.id===S.game);
-  return {title:`${p.name} · ${S.people} veta · ${gm?gm.name:"zgjidhni lojën"}`, total, ok:!!gm, p, gm, per};
+  const p = gamePkg(), cut = cutOf(S.upg), gm = GAMES.find(g=>g.id===S.game);
+  const valid = gm && (!p.tourney || gm.t);
+  const total = (cut.eur + p.eur) * S.people;
+  return {title:`${p.name} · ${S.people} veta · ${valid?gm.name:"zgjidhni lojën"}`, total, ok:!!valid, p, gm, cut,
+          note:p.tourney?"Zbritja e turneut hiqet në fund":"⏱ "+p.time};
 }
 
 function summary(){
   const c = current();
-  $("sum").innerHTML = c ? `<b>${c.title}</b>${c.p.time?"⏱ "+c.p.time:"Qethje"}` : `<b>Zgjidhni një paketë</b>—`;
+  $("sum").innerHTML = c ? `<b>${c.title}</b>${c.note}` : `<b>Zgjidhni një paketë</b>—`;
   $("total").textContent = money(c?c.total:0);
   $("go").disabled = !(c && c.ok);
 }
 
+function syncGamePkg(){ S.pkg = GAME.find(fits).id; const gp=gamePkg(); if(gp.tourney && S.game==="gta") S.game=null; }
+
 document.addEventListener("click", e=>{
-  const t = e.target.closest("[data-p],[data-t],[data-k],[data-u],[data-g],[data-c]");
+  const t = e.target.closest("[data-p],[data-s],[data-t],[data-k],[data-u],[data-g],[data-c]");
   if(!t) return;
   const d = t.dataset;
-  if(d.p){ S.people=+d.p; if(S.tab==="game"){ const f=GAME.find(fits); S.pkg=f.id; } }
-  if(d.t){ S.tab=d.t; S.pkg = d.t==="game" ? GAME.find(fits).id : null; }
+  if(d.p){ S.people = +d.p===4 ? Math.max(4,S.people) : +d.p; if(S.tab==="game") syncGamePkg(); }
+  if(d.s){ S.people = Math.min(MAX_PEOPLE, Math.max(4, S.people + +d.s)); }
+  if(d.t){ S.tab=d.t; if(d.t==="game") syncGamePkg(); else S.pkg=null; }
   if(d.k){
-    if(S.tab==="game"){ const g=GAME.find(x=>x.id===d.k); if(!fits(g)){ S.people=g.min; } }
-    S.pkg=d.k;
+    if(S.tab==="game"){ const g=GAME.find(x=>x.id===d.k); if(!fits(g)) S.people=g.min; S.pkg=d.k; syncGamePkg(); }
+    else S.pkg=d.k;
   }
   if(d.u) S.upg=d.u;
   if(d.g) S.game=d.g;
@@ -235,12 +282,13 @@ try{ ticketNo = +(localStorage.getItem("ticketNo")||1); }catch(_){}
 $("go").onclick = ()=>{
   const c = current(); if(!c||!c.ok) return;
   $("tnum").textContent = "#"+String(ticketNo).padStart(2,"0");
-  const lines = [`<b>Paketa:</b> ${c.p.name}`, `<b>Persona:</b> ${S.people}`];
+  const L = [`<b>Paketa:</b> ${c.p.name}`, `<b>Persona:</b> ${S.people}`];
   if(S.tab==="game"){
-    lines.push(`<b>Qethja:</b> ${CUT.find(x=>x.id===S.upg).name}`, `<b>Loja:</b> ${c.gm.name}`, `<b>Koha e lojës:</b> ${c.p.time}`);
+    L.push(`<b>Qethja:</b> ${c.cut.name}`, `<b>Loja:</b> ${c.gm.name}`, `<b>Koha e lojës:</b> ${c.p.time}`);
+    if(c.p.tourney) L.push(`<b>Zbritjet:</b> ${TOURNEY.prizes.map(z=>`${z.p} −${z.v}%`).join(", ")}`);
   }
-  lines.push(`<b>Totali:</b> ${money(c.total)} (${S.cur==="eur"?lek(c.total):c.total+" €"})`);
-  $("tlines").innerHTML = lines.join("<br>");
+  L.push(`<b>Totali${c.p.tourney?" para zbritjeve":""}:</b> ${money(c.total)} (${other(c.total)})`);
+  $("tlines").innerHTML = L.join("<br>");
   $("modal").classList.add("show");
   ticketNo = ticketNo>=99 ? 1 : ticketNo+1;
   try{ localStorage.setItem("ticketNo", ticketNo); }catch(_){}
