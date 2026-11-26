@@ -9,18 +9,18 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg1:#767a82; --bg2:#5d6168;
-    --glass:rgba(255,255,255,.09); --glass2:rgba(255,255,255,.15);
-    --line:rgba(255,255,255,.16); --lineOn:rgba(255,255,255,.55);
-    --text:#f6f7f8; --muted:#d3d6db; --soft:#b4b8bf;
-    --accent:#d9f26b; --ink:#2c2f34;
+    --bg1:#000; --bg2:#000;
+    --glass:#0e0e0e; --glass2:#1a1a1a;
+    --line:#262626; --lineOn:#fff;
+    --text:#fff; --muted:#d0d0d0; --soft:#8a8a8a;
+    --accent:#fff; --ink:#000;
     --r:22px;
   }
   *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
-  html{background:#5d6168}
+  html{background:#000}
   html,body{margin:0;color:var(--text);font-family:Inter,system-ui,sans-serif}
   body{min-height:100vh;padding:24px 16px 150px;
-    background:radial-gradient(1200px 600px at 85% -10%,#8b8f97 0%,transparent 60%),linear-gradient(160deg,var(--bg1),var(--bg2));
+    background:radial-gradient(900px 500px at 85% -10%,#1c1c1c 0%,transparent 60%),#000;
     background-attachment:fixed}
   .wrap{max-width:1100px;margin:0 auto}
   header{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:8px;flex-wrap:wrap}
@@ -33,9 +33,9 @@
   h2{font:700 21px "Space Grotesk";margin:34px 0 4px;display:flex;align-items:center;gap:10px;letter-spacing:-.3px}
   .n{font:600 13px Inter;color:var(--soft);border:1px solid var(--line);border-radius:999px;padding:3px 10px}
   .hint{color:var(--soft);margin:0 0 14px;font-size:15px}
-  .card{background:var(--glass);border:1px solid var(--line);border-radius:var(--r);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 10px 30px rgba(40,42,46,.18);cursor:pointer;transition:transform .12s,border-color .15s,background .15s;color:var(--text);font:inherit}
+  .card{background:var(--glass);border:1px solid var(--line);border-radius:var(--r);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 10px 30px rgba(0,0,0,.4);cursor:pointer;transition:transform .12s,border-color .15s,background .15s;color:var(--text);font:inherit}
   .card:active{transform:scale(.98)}
-  .card.on{border-color:var(--lineOn);background:var(--glass2);box-shadow:0 0 0 2px var(--accent) inset,0 14px 34px rgba(40,42,46,.25)}
+  .card.on{border-color:var(--lineOn);background:var(--glass2);box-shadow:0 0 0 2px var(--accent) inset,0 14px 34px rgba(0,0,0,.5)}
   .people{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
   .pbtn{padding:18px 8px;text-align:center}
   .pbtn b{display:block;font:700 34px "Space Grotesk"}
@@ -64,7 +64,7 @@
   .sep{font-size:11px;letter-spacing:.6px;text-transform:uppercase;color:var(--accent);margin:10px 0 2px}
   .time{margin-top:14px;border-top:1px solid var(--line);padding-top:12px;font-weight:600;font-size:15px;display:flex;justify-content:space-between}
   .prizes{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:12px}
-  .prize{background:rgba(44,47,52,.25);border-radius:14px;padding:10px 4px;text-align:center}
+  .prize{background:#000;border:1px solid #262626;border-radius:14px;padding:10px 4px;text-align:center}
   .prize b{display:block;font:700 20px "Space Grotesk";color:var(--accent)}
   .prize small{font-size:11px;color:var(--soft)}
   .games{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
@@ -77,18 +77,18 @@
   .chip{padding:12px 18px;border-radius:999px;font:600 15px Inter}
   .rules{margin-top:14px;padding:18px 20px;cursor:default;font-size:14px;color:var(--muted);line-height:1.7}
   .rules b{color:var(--text)}
-  .bar{position:fixed;left:12px;right:12px;bottom:12px;max-width:1100px;margin:0 auto;background:rgba(70,73,79,.82);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border:1px solid var(--line);border-radius:24px;padding:12px 12px 12px 22px;box-shadow:0 18px 40px rgba(30,32,36,.35)}
+  .bar{position:fixed;left:12px;right:12px;bottom:12px;max-width:1100px;margin:0 auto;background:rgba(12,12,12,.9);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border:1px solid var(--line);border-radius:24px;padding:12px 12px 12px 22px;box-shadow:0 18px 40px rgba(0,0,0,.6)}
   .bar .in{display:flex;align-items:center;gap:14px;justify-content:space-between}
   .sum{font-size:14px;color:var(--soft);min-width:0}
   .sum b{color:var(--text);font-size:16px;display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
   .total{font:700 28px "Space Grotesk";white-space:nowrap}
   .go{border:0;background:var(--accent);color:var(--ink);font:700 17px Inter;padding:16px 26px;border-radius:16px;cursor:pointer;white-space:nowrap}
-  .go:disabled{background:rgba(255,255,255,.18);color:var(--soft)}
-  .modal{position:fixed;inset:0;background:rgba(60,63,68,.7);backdrop-filter:blur(10px);display:none;align-items:center;justify-content:center;padding:16px;z-index:9}
+  .go:disabled{background:#262626;color:var(--soft)}
+  .modal{position:fixed;inset:0;background:rgba(0,0,0,.8);backdrop-filter:blur(10px);display:none;align-items:center;justify-content:center;padding:16px;z-index:9}
   .modal.show{display:flex}
-  .ticket{background:#6a6e75;border:1px solid var(--line);border-radius:28px;padding:30px;max-width:460px;width:100%;text-align:center;box-shadow:0 30px 60px rgba(30,32,36,.4)}
+  .ticket{background:#0e0e0e;border:1px solid var(--line);border-radius:28px;padding:30px;max-width:460px;width:100%;text-align:center;box-shadow:0 30px 60px rgba(0,0,0,.6)}
   .ticket .num{font:700 76px "Space Grotesk";color:var(--accent);margin:4px 0;letter-spacing:-2px}
-  .ticket .lines{text-align:left;background:rgba(44,47,52,.25);border-radius:16px;padding:16px;margin:16px 0;font-size:15px;line-height:1.8}
+  .ticket .lines{text-align:left;background:#1a1a1a;border-radius:16px;padding:16px;margin:16px 0;font-size:15px;line-height:1.8}
   .hidden{display:none}
   @media (max-width:680px){
     .people{grid-template-columns:repeat(2,1fr)}
