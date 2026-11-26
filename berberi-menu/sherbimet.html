@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="sq">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>Shërbimet</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --glass:#0e0e0e; --glass2:#1a1a1a; --line:#262626; --lineOn:#fff;
+    --text:#fff; --muted:#d0d0d0; --soft:#8a8a8a; --accent:#fff; --ink:#000; --r:20px;
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html{background:#000}
+  html,body{margin:0;color:var(--text);font-family:Inter,system-ui,sans-serif}
+  body{min-height:100vh;padding:24px 16px 150px;background:radial-gradient(900px 500px at 85% -10%,#1c1c1c 0%,transparent 60%),#000;background-attachment:fixed}
+  .wrap{max-width:1100px;margin:0 auto}
+  header{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+  .brand{font:700 26px "Space Grotesk";letter-spacing:-.5px;display:flex;align-items:center;gap:10px;color:var(--text);text-decoration:none}
+  .logo{width:40px;height:40px;border-radius:12px;background:var(--accent);color:var(--ink);display:grid;place-items:center;font-size:20px}
+  .brand em{font-style:normal;color:var(--soft);font-weight:500}
+  .right{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+  .seg{display:flex;background:var(--glass);border:1px solid var(--line);border-radius:999px;padding:4px}
+  .seg button,.seg a{border:0;background:none;color:var(--muted);font:600 15px Inter;padding:9px 16px;border-radius:999px;cursor:pointer;text-decoration:none}
+  .seg .on{background:var(--text);color:var(--ink)}
+  .title{font:700 34px "Space Grotesk";letter-spacing:-1px;margin:34px 0 4px}
+  .hint{color:var(--soft);margin:0;font-size:15px}
+  h2{font:700 20px "Space Grotesk";margin:34px 0 12px;display:flex;align-items:center;gap:10px;letter-spacing:-.3px}
+  .n{font:600 13px Inter;color:var(--soft);border:1px solid var(--line);border-radius:999px;padding:3px 10px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px}
+  .svc{background:var(--glass);border:1px solid var(--line);border-radius:var(--r);padding:16px;cursor:pointer;display:flex;flex-direction:column;gap:12px;transition:transform .12s,background .15s,border-color .15s;user-select:none}
+  .svc:active{transform:scale(.98)}
+  .svc .top{display:flex;justify-content:space-between;align-items:center}
+  .svc .ic{width:42px;height:42px;border-radius:12px;background:var(--glass2);display:grid;place-items:center;font-size:19px}
+  .svc h3{margin:0;font:600 16px Inter}
+  .svc p{margin:3px 0 0;color:var(--soft);font-size:13px}
+  .svc .pr{font:700 22px "Space Grotesk";letter-spacing:-.5px;margin-top:auto}
+  .svc .ck{width:26px;height:26px;border-radius:50%;border:1.5px solid var(--line);display:grid;place-items:center;font-size:14px;color:transparent}
+  .svc.on{background:var(--glass2);border-color:var(--lineOn)}
+  .svc.on .ck{background:var(--accent);border-color:var(--accent);color:var(--ink)}
+  .big{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:12px}
+  .trt{background:var(--glass);border:1px solid var(--line);border-radius:var(--r);padding:22px;cursor:pointer;position:relative;transition:transform .12s}
+  .trt:active{transform:scale(.98)}
+  .trt.on{background:var(--glass2);border-color:var(--lineOn);box-shadow:0 0 0 1px var(--lineOn) inset}
+  .trt h3{margin:0;font:700 21px "Space Grotesk"}
+  .trt .p{font:700 30px "Space Grotesk";margin:8px 0 12px;letter-spacing:-1px}
+  .trt ul{list-style:none;margin:0;padding:0}
+  .trt li{padding:5px 0 5px 20px;position:relative;color:var(--muted);font-size:14px}
+  .trt li::before{content:"";position:absolute;left:3px;top:12px;width:6px;height:6px;border-radius:50%;background:var(--soft)}
+  .trt .ck{position:absolute;top:20px;right:20px;width:28px;height:28px;border-radius:50%;border:1.5px solid var(--line);display:grid;place-items:center;color:transparent}
+  .trt.on .ck{background:var(--accent);border-color:var(--accent);color:var(--ink)}
+  .tag{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.4px;text-transform:uppercase;padding:4px 9px;border-radius:999px;border:1px solid var(--line);color:var(--soft);margin-top:12px}
+  .bar{position:fixed;left:12px;right:12px;bottom:12px;max-width:1100px;margin:0 auto;background:rgba(12,12,12,.92);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border:1px solid var(--line);border-radius:24px;padding:12px 12px 12px 22px;box-shadow:0 18px 40px rgba(0,0,0,.6)}
+  .bar .in{display:flex;align-items:center;gap:14px;justify-content:space-between}
+  .sum{font-size:14px;color:var(--soft);min-width:0}
+  .sum b{color:var(--text);font-size:16px;display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .total{font:700 28px "Space Grotesk";white-space:nowrap}
+  .clr{border:1px solid var(--line);background:none;color:var(--soft);font:600 14px Inter;padding:14px 16px;border-radius:14px;cursor:pointer}
+  .go{border:0;background:var(--accent);color:var(--ink);font:700 17px Inter;padding:16px 26px;border-radius:16px;cursor:pointer;white-space:nowrap}
+  .go:disabled{background:#262626;color:var(--soft)}
+  .modal{position:fixed;inset:0;background:rgba(0,0,0,.8);backdrop-filter:blur(10px);display:none;align-items:center;justify-content:center;padding:16px;z-index:9}
+  .modal.show{display:flex}
+  .ticket{background:#0e0e0e;border:1px solid var(--line);border-radius:28px;padding:30px;max-width:460px;width:100%;text-align:center;max-height:92vh;overflow:auto}
+  .ticket .num{font:700 76px "Space Grotesk";margin:4px 0;letter-spacing:-2px}
+  .lines{text-align:left;background:#1a1a1a;border-radius:16px;padding:12px 16px;margin:16px 0;font-size:15px}
+  .lines div{display:flex;justify-content:space-between;gap:10px;padding:6px 0;border-bottom:1px solid var(--line)}
+  .lines div:last-child{border:0;font-weight:700;font-size:17px;padding-top:10px}
+  .note{color:var(--soft);font-size:13px;margin-top:10px}
+  @media (max-width:680px){
+    .total{font-size:22px}.go{padding:14px 16px;font-size:15px}
+    .sum,.clr{display:none}.big{grid-template-columns:1fr}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a class="brand" href="index.html"><div class="logo">✂</div>Barber <em>&amp; Game</em></a>
+    <div class="right">
+      <div class="seg"><a href="index.html">Paketat</a><a class="on">Shërbimet</a></div>
+      <div class="seg" id="cur"><button data-c="all" class="on">Lekë</button><button data-c="eur">€ Euro</button></div>
+    </div>
+  </header>
+
+  <div class="title">Ndërtoni vetë shërbimin</div>
+  <p class="hint">Prekni shërbimet që dëshironi. Totali llogaritet automatikisht.</p>
+  <div id="list"></div>
+</div>
+
+<div class="bar"><div class="in">
+  <div class="sum" id="sum"><b>Asnjë shërbim i zgjedhur</b>Prekni një shërbim për ta shtuar</div>
+  <div style="display:flex;align-items:center;gap:12px">
+    <button class="clr" id="clr">Pastro</button>
+    <div class="total" id="total">0 L</div>
+    <button class="go" id="go" disabled>Konfirmo</button>
+  </div>
+</div></div>
+
+<div class="modal" id="modal"><div class="ticket">
+  <div style="color:var(--soft)">Numri juaj në radhë</div>
+  <div class="num" id="tnum">#00</div>
+  <div class="lines" id="tlines"></div>
+  <p class="hint">Tregojani këtë numër berberit. Uluni rehat ☕</p><br>
+  <button class="go" id="again" style="width:100%">Mbaro</button>
+</div></div>
+
+<script>
+// ===== ÇMIMET (në lekë) – ndryshoni këtu =====
+const LEK_PER_EUR = 1000;   // 12.000 L = 12 €, si te paketat
+
+const GROUPS = [
+  {n:"01", title:"Flokë & mjekër", items:[
+    {id:"qethje",  ic:"✂",  name:"Qethje",            d:"Qethje + styling",          l:7000},
+    {id:"mjeker",  ic:"🧔", name:"Mjekër",            d:"Formësim & rregullim",      l:3000},
+    {id:"rroje",   ic:"🪒", name:"Rroje e mjekrës",   d:"Me brisk & peshqir të nxehtë", l:5000},
+    {id:"larje",   ic:"🚿", name:"Larje koke",        d:"Shampo & balsam",           l:2000},
+    {id:"vetulla", ic:"〰", name:"Vetulla",           d:"Pastrim & formësim",        l:2000},
+    {id:"veshe",   ic:"👂", name:"Pastrim veshësh",   d:"Qime të veshëve",           l:2000},
+  ]},
+  {n:"02", title:"Bojë", items:[
+    {id:"bojaM", ic:"🎨", name:"Bojë për mjekrën", d:"Ngjyrë uniforme",  l:5000},
+    {id:"bojaF", ic:"🎨", name:"Bojë për flokët",  d:"Sipas nevojës",    l:10000},
+  ]},
+  {n:"03", title:"Kujdesi i fytyrës", items:[
+    {id:"scrub",  ic:"✨", name:"Scrub",         d:"Eksfolim i lëkurës",        l:5000},
+    {id:"balte",  ic:"🟤", name:"Maskë me baltë", d:"Pastron poret thellë",     l:5000},
+    {id:"maskaZ", ic:"⚫", name:"Maskë e zezë",  d:"Heq pikat e zeza",          l:5000},
+    {id:"hidrat", ic:"💧", name:"Hidratues",     d:"Lagështim & freski",        l:5000},
+  ]},
+  {n:"04", title:"Analiza", items:[
+    {id:"aSkalp", ic:"🔍", name:"Analizë e skalpit", d:"Gjendja e lëkurës së kokës", l:2000},
+    {id:"aFlok",  ic:"🔍", name:"Analizë e flokut",  d:"Tipi & shëndeti i flokut",  l:2000},
+    {id:"aFyt",   ic:"🔍", name:"Analizë e fytyrës", d:"Tipi i lëkurës",            l:2000},
+  ]},
+];
+
+// Trajtimet e plota – kur zgjidhen, shërbimet që përmbajnë hiqen nga lista e veçantë
+const TREATMENTS = [
+  {id:"tAnaliza", name:"Analizë fytyre + maskë", l:15000,
+   items:["Analizë e fytyrës","Maskë e zgjedhur sipas tipit të lëkurës"], covers:["aFyt"]},
+  {id:"tFull", name:"Full treatment fytyre + masazh", l:25000, tag:"Më relaksuesi",
+   items:["Analizë e fytyrës","Scrub","Maskë me baltë ose e zezë","Hidratues","Masazh relaksues në fund"],
+   covers:["aFyt","scrub","balte","maskaZ","hidrat"]},
+];
+
+// ===== LOGJIKA =====
+const ALL = [...GROUPS.flatMap(g=>g.items), ...TREATMENTS];
+const sel = new Set();
+let cur = "all";
+const $ = id => document.getElementById(id);
+const money = l => cur==="all" ? l.toLocaleString("de-DE")+" L" : (l/LEK_PER_EUR).toLocaleString("de-DE")+" €";
+
+function covered(){ const c=new Set(); TREATMENTS.forEach(t=>sel.has(t.id)&&t.covers.forEach(x=>c.add(x))); return c; }
+
+function render(){
+  const cov = covered();
+  let h = GROUPS.map(g=>`<h2><span class="n">${g.n}</span>${g.title}</h2><div class="grid">${
+    g.items.map(s=>{
+      const inc = cov.has(s.id);
+      return `<div class="svc ${sel.has(s.id)||inc?"on":""}" data-id="${s.id}" ${inc?'style="opacity:.55"':""}>
+        <div class="top"><div class="ic">${s.ic}</div><div class="ck">✓</div></div>
+        <div><h3>${s.name}</h3><p>${inc?"Përfshirë në trajtim":s.d}</p></div>
+        <div class="pr">${inc?"—":money(s.l)}</div></div>`}).join("")}</div>`).join("");
+  h += `<h2><span class="n">05</span>Trajtime të plota të fytyrës</h2><div class="big">${
+    TREATMENTS.map(t=>`<div class="trt ${sel.has(t.id)?"on":""}" data-id="${t.id}"><div class="ck">✓</div>
+      <h3>${t.name}</h3><div class="p">${money(t.l)}</div>
+      <ul>${t.items.map(i=>`<li>${i}</li>`).join("")}</ul>${t.tag?`<span class="tag">${t.tag}</span>`:""}</div>`).join("")}</div>`;
+  $("list").innerHTML = h;
+  document.querySelectorAll("#cur button").forEach(b=>b.classList.toggle("on",b.dataset.c===cur));
+
+  const chosen = ALL.filter(s=>sel.has(s.id) && !cov.has(s.id));
+  const total = chosen.reduce((a,s)=>a+s.l,0);
+  $("sum").innerHTML = chosen.length ? `<b>${chosen.map(s=>s.name).join(", ")}</b>${chosen.length} shërbim${chosen.length>1?"e":""}` : `<b>Asnjë shërbim i zgjedhur</b>Prekni një shërbim për ta shtuar`;
+  $("total").textContent = money(total);
+  $("go").disabled = !chosen.length;
+  return {chosen,total};
+}
+
+document.addEventListener("click", e=>{
+  const c = e.target.closest("[data-c]");
+  if(c){ cur=c.dataset.c; render(); return; }
+  const t = e.target.closest("[data-id]"); if(!t) return;
+  const id = t.dataset.id;
+  if(covered().has(id)) return;           // e përfshirë në trajtim
+  if(sel.has(id)) sel.delete(id); else {
+    sel.add(id);
+    if(id==="tFull") sel.delete("tAnaliza");  // full treatment përfshin analizën
+    if(id==="tAnaliza") sel.delete("tFull");
+  }
+  render();
+});
+
+$("clr").onclick = ()=>{ sel.clear(); render(); };
+
+let ticketNo = 1;
+try{ ticketNo = +(localStorage.getItem("ticketNo")||1); }catch(_){}
+$("go").onclick = ()=>{
+  const {chosen,total} = render(); if(!chosen.length) return;
+  $("tnum").textContent = "#"+String(ticketNo).padStart(2,"0");
+  $("tlines").innerHTML = chosen.map(s=>`<div><span>${s.name}</span><span>${money(s.l)}</span></div>`).join("")
+    + `<div><span>Totali</span><span>${money(total)}</span></div>`;
+  $("modal").classList.add("show");
+  ticketNo = ticketNo>=99 ? 1 : ticketNo+1;
+  try{ localStorage.setItem("ticketNo", ticketNo); }catch(_){}
+};
+$("again").onclick = ()=>{ sel.clear(); $("modal").classList.remove("show"); render(); scrollTo(0,0); };
+
+render();
+</script>
+</body>
+</html>

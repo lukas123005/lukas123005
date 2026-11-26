@@ -28,8 +28,8 @@
   .logo{width:40px;height:40px;border-radius:12px;background:var(--accent);color:var(--ink);display:grid;place-items:center;font-size:20px}
   .brand em{font-style:normal;color:var(--soft);font-weight:500}
   .seg{display:flex;background:var(--glass);border:1px solid var(--line);border-radius:999px;padding:4px}
-  .seg button{border:0;background:none;color:var(--muted);font:600 15px Inter;padding:9px 16px;border-radius:999px;cursor:pointer}
-  .seg button.on{background:var(--text);color:var(--ink)}
+  .seg button,.seg a{text-decoration:none;border:0;background:none;color:var(--muted);font:600 15px Inter;padding:9px 16px;border-radius:999px;cursor:pointer}
+  .seg button.on,.seg a.on{background:var(--text);color:var(--ink)}
   h2{font:700 21px "Space Grotesk";margin:34px 0 4px;display:flex;align-items:center;gap:10px;letter-spacing:-.3px}
   .n{font:600 13px Inter;color:var(--soft);border:1px solid var(--line);border-radius:999px;padding:3px 10px}
   .hint{color:var(--soft);margin:0 0 14px;font-size:15px}
@@ -102,7 +102,10 @@
 <div class="wrap">
   <header>
     <div class="brand"><div class="logo">✂</div>Barber <em>&amp; Game</em></div>
-    <div class="seg" id="cur"><button data-c="eur" class="on">€ Euro</button><button data-c="all">Lekë</button></div>
+    <div style="display:flex;gap:10px;flex-wrap:wrap">
+      <div class="seg"><a class="on" style="text-decoration:none">Paketat</a><a href="sherbimet.html" style="text-decoration:none;color:var(--muted);font:600 15px Inter;padding:9px 16px">Shërbimet</a></div>
+      <div class="seg" id="cur"><button data-c="eur" class="on">€ Euro</button><button data-c="all">Lekë</button></div>
+    </div>
   </header>
 
   <h2><span class="n">01</span>Sa veta jeni?</h2>
@@ -148,7 +151,7 @@
 
 <script>
 // ===== KONFIGURIMI (ndryshoni çmimet këtu) =====
-const LEK_PER_EUR = 100;          // 1 € ≈ 100 lekë
+const LEK_PER_EUR = 1000;         // 12 € = 12.000 lekë
 const MAX_PEOPLE  = 10;
 
 const CUT = [
@@ -185,8 +188,8 @@ const GAMES = [
 // ===== LOGJIKA =====
 const S = {people:1, tab:"cut", pkg:null, upg:"klasik", game:null, cur:"eur"};
 const $ = id => document.getElementById(id);
-const fmtL = e => Math.round(e*LEK_PER_EUR).toLocaleString("sq-AL")+" L";
-const fmtE = e => (Math.round(e*100)/100).toLocaleString("sq-AL")+" €";
+const fmtL = e => Math.round(e*LEK_PER_EUR).toLocaleString("de-DE")+" L";
+const fmtE = e => (Math.round(e*100)/100).toLocaleString("de-DE")+" €";
 const money = e => S.cur==="eur" ? fmtE(e) : fmtL(e);
 const other = e => S.cur==="eur" ? "≈ "+fmtL(e) : fmtE(e);
 const cutOf = id => CUT.find(c=>c.id===id);
