@@ -10,7 +10,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Mono:wght@400;700&family=Inter:wght@400;500;600&family=Shrikhand&display=swap" rel="stylesheet">
 <style>
 /* VOICE occasion: street-shop poster energy, kept black & white
-   IDEA a bold shop front: announcement strip, floating pill nav, tiled hero, giant script sign in the footer
+   IDEA a bold shop front: announcement strip, floating pill nav, flat wood-colour tile hero, giant script sign in the footer
    PICTURE the black tiled hero with the huge condensed title; the giant "Barber" script footer
    COLOUR warm white ground, black ink, walnut/oak/maple wood fields as the warm accent
    TYPE Anton display + Space Mono labels + Inter body; Shrikhand for the sign
@@ -425,29 +425,22 @@ $("next").onclick = ()=>{ mi=(mi+1)%MSGS.length; showMsg(); };
 setInterval(()=>{ mi=(mi+1)%MSGS.length; showMsg(); }, 5000);
 showMsg();
 
-// hero: wooden planks with grain
+// hero: flat tile grid in wood colours (no wood texture)
 const svg = $("tiles");
 const drawTiles = ()=>{
-  const W = svg.clientWidth, H = svg.clientHeight, ph = 58;
-  let seed = 11; const rnd = ()=>(seed = seed*16807 % 2147483647)/2147483647;
-  const tones = ["#3a2212","#4a2c17","#5a3720","#432714","#51301a"];
-  let o = "";
-  for(let y=0, r=0; y<H; y+=ph, r++){
-    let x = -Math.round(rnd()*200);
-    while(x < W){
-      const w = 220 + Math.round(rnd()*260), t = tones[Math.floor(rnd()*tones.length)];
-      o += `<rect x="${x}" y="${y}" width="${w}" height="${ph}" fill="${t}"/>`;
-      for(let k=0;k<4;k++){
-        const gy = y + 8 + k*12 + rnd()*6, amp = 2 + rnd()*5;
-        o += `<path d="M${x} ${gy} C ${x+w*.3} ${gy-amp}, ${x+w*.6} ${gy+amp}, ${x+w} ${gy}" stroke="#2b190c" stroke-opacity=".55" stroke-width="1.2" fill="none"/>`;
-      }
-      if(rnd()<.25){ const kx=x+40+rnd()*(w-80), ky=y+ph/2; o += `<ellipse cx="${kx}" cy="${ky}" rx="10" ry="5" fill="none" stroke="#2b190c" stroke-opacity=".6" stroke-width="1.5"/><ellipse cx="${kx}" cy="${ky}" rx="4" ry="2" fill="#2b190c" fill-opacity=".6"/>`; }
-      o += `<rect x="${x+w-2}" y="${y}" width="3" height="${ph}" fill="#1c0f06"/>`;
-      x += w;
-    }
-    o += `<rect x="0" y="${y+ph-2}" width="${W}" height="3" fill="#1c0f06"/>`;
+  const W = svg.clientWidth, H = svg.clientHeight, t = 64;
+  let seed = 7; const rnd = ()=>(seed = seed*16807 % 2147483647)/2147483647;
+  let o = `<rect width="${W}" height="${H}" fill="#2b190c"/>`;
+  for(let x=0;x<=W;x+=t) o += `<line x1="${x}" y1="0" x2="${x}" y2="${H}" stroke="#4a2c17" stroke-width="3"/>`;
+  for(let y=0;y<=H;y+=t) o += `<line x1="0" y1="${y}" x2="${W}" y2="${y}" stroke="#4a2c17" stroke-width="3"/>`;
+  const fills = ["#4a2c17","#a86f3d","#e8d3b4"], icons = ["✂","◐","✦","✂"];
+  for(let i=0;i<Math.round(W/80);i++){
+    const cx = Math.floor(rnd()*W/t)*t + t/2, cy = Math.floor(rnd()*H/t)*t + t/2;
+    if(cy > H*0.3 && Math.abs(cx-W/2) < W*0.36) continue;
+    const f = fills[i%3];
+    o += `<rect x="${cx-t/2+2}" y="${cy-t/2+2}" width="${t-4}" height="${t-4}" fill="${f}"/>`;
+    o += `<text x="${cx}" y="${cy+11}" text-anchor="middle" font-size="30" fill="${f==="#e8d3b4"?"#4a2c17":"#e8d3b4"}" transform="rotate(${Math.round(rnd()*60-30)} ${cx} ${cy})">${icons[i%icons.length]}</text>`;
   }
-  o += `<rect width="${W}" height="${H}" fill="url(#vig)"/><defs><radialGradient id="vig" cx="50%" cy="55%" r="70%"><stop offset="40%" stop-color="#000" stop-opacity="0"/><stop offset="100%" stop-color="#000" stop-opacity=".6"/></radialGradient></defs>`;
   svg.innerHTML = o;
 };
 const ro = new ResizeObserver(drawTiles); ro.observe(svg);
