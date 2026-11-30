@@ -2,146 +2,231 @@
 <html lang="sq">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="claude:viewport-fit-sides" content="cover">
 <title>Barber Menu</title>
 <meta name="description" content="Shërbimet dhe paketat e berberit – çmime, përshkrime dhe Gaming Zone.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Mono:wght@400;700&family=Inter:wght@400;500;600&family=Shrikhand&display=swap" rel="stylesheet">
 <style>
-  :root{--bg:#000;--card:#0d0d0d;--card2:#171717;--line:#242424;--text:#fff;--muted:#cfcfcf;--soft:#8a8a8a;--r:20px}
-  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
-  html{background:var(--bg);scroll-behavior:smooth}
-  body{margin:0;color:var(--text);font-family:Inter,system-ui,sans-serif;background:radial-gradient(900px 500px at 90% -10%,#1b1b1b,transparent 60%),var(--bg);padding:0 16px 140px}
-  .wrap{max-width:1000px;margin:0 auto}
-  header{display:flex;justify-content:space-between;align-items:center;padding:20px 0;gap:12px;flex-wrap:wrap}
-  .brand{font:700 24px "Space Grotesk";display:flex;align-items:center;gap:10px;letter-spacing:-.5px}
-  .logo{width:38px;height:38px;border-radius:11px;background:#fff;color:#000;display:grid;place-items:center;font-size:18px}
-  .seg{display:flex;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:4px}
-  .seg button{border:0;background:none;color:var(--muted);font:600 14px Inter;padding:8px 14px;border-radius:999px;cursor:pointer}
-  .seg button.on{background:#fff;color:#000}
-  .hero{padding:28px 0 8px}
-  .hero h1{font:700 clamp(34px,6vw,54px)/1.02 "Space Grotesk";letter-spacing:-2px;margin:0}
-  .hero h1 span{color:var(--soft)}
-  .hero p{color:var(--soft);font-size:16px;max-width:560px;margin:14px 0 0;line-height:1.55}
-  nav{position:sticky;top:0;z-index:5;background:rgba(0,0,0,.88);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);margin:22px -16px 0;padding:12px 16px;border-bottom:1px solid var(--line)}
-  nav .in{max-width:1000px;margin:0 auto;display:flex;gap:8px;overflow-x:auto;scrollbar-width:none}
-  nav a{flex:none;color:var(--muted);text-decoration:none;font:600 14px Inter;padding:9px 16px;border:1px solid var(--line);border-radius:999px}
-  nav a:hover{color:#fff;border-color:#555}
-  section{padding-top:30px;scroll-margin-top:70px}
-  h2{font:700 26px "Space Grotesk";letter-spacing:-.6px;margin:0 0 4px}
-  .lead{color:var(--soft);margin:0 0 16px;font-size:15px}
-  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:12px;align-items:start}
-  .pkgs{align-items:stretch}
-  .item{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:18px;display:flex;flex-direction:column;transition:border-color .15s,background .15s}
-  .item.on{background:var(--card2);border-color:#fff}
-  .item.inc{opacity:.5}
-  .row{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
-  .item h3{margin:0;font:600 17px Inter}
-  .item .d{color:var(--soft);font-size:14px;margin:4px 0 0;line-height:1.45}
-  .price{font:700 20px "Space Grotesk";white-space:nowrap;letter-spacing:-.4px}
-  .more{display:none;margin-top:12px;padding-top:12px;border-top:1px solid var(--line)}
-  .item.open .more{display:block}
-  ul{list-style:none;margin:0;padding:0}
-  li{position:relative;padding:5px 0 5px 20px;color:var(--muted);font-size:14px;line-height:1.45}
-  li::before{content:"";position:absolute;left:3px;top:12px;width:6px;height:6px;border-radius:50%;background:var(--soft)}
-  li b{color:#fff;font-weight:600}
-  .acts{display:flex;gap:8px;margin-top:14px}
-  .btn{flex:1;border:1px solid var(--line);background:none;color:var(--text);font:600 14px Inter;padding:11px;border-radius:12px;cursor:pointer}
-  .btn.add{background:#fff;color:#000;border-color:#fff}
-  .item.on .btn.add{background:none;color:#fff;border-color:#fff}
-  .tag{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.5px;text-transform:uppercase;border:1px solid var(--line);color:var(--soft);padding:4px 9px;border-radius:999px;margin-bottom:10px}
-  .tag.w{background:#fff;color:#000;border-color:#fff}
-  .pkg h3{font:700 22px "Space Grotesk";letter-spacing:-.4px}
-  .pkg .price{font-size:30px;margin:10px 0 2px}
-  .pkg .alt{color:var(--soft);font-size:13px;margin-bottom:12px}
-  .pkg ul{flex:1}
-  .game{background:linear-gradient(135deg,#151515,#0a0a0a);border:1px solid var(--line);border-radius:24px;padding:24px;display:grid;grid-template-columns:1.3fr 1fr;gap:20px;align-items:center}
-  .game h3{font:700 26px "Space Grotesk";margin:0 0 6px;letter-spacing:-.6px}
-  .game .price{font-size:34px}
-  .titles{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}
-  .titles span{border:1px solid var(--line);border-radius:999px;padding:7px 12px;font-size:13px;color:var(--muted)}
-  .rule{font-size:13px;color:var(--soft);border-left:2px solid #fff;padding-left:10px;margin-top:10px}
-  .info{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px}
-  .info div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;font-size:14px;color:var(--muted);line-height:1.5}
-  .info b{display:block;color:#fff;font-size:15px;margin-bottom:4px}
-  .bar{position:fixed;left:12px;right:12px;bottom:12px;max-width:1000px;margin:0 auto;background:rgba(14,14,14,.94);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid var(--line);border-radius:22px;padding:10px 10px 10px 18px;display:flex;align-items:center;justify-content:space-between;gap:12px;box-shadow:0 16px 40px rgba(0,0,0,.6);z-index:6}
-  .sum{min-width:0;font-size:13px;color:var(--soft)}
-  .sum b{display:block;color:#fff;font-size:15px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-  .bar .r{display:flex;align-items:center;gap:12px}
-  .total{font:700 24px "Space Grotesk";white-space:nowrap}
-  .go{border:0;background:#fff;color:#000;font:700 15px Inter;padding:14px 20px;border-radius:14px;cursor:pointer;white-space:nowrap}
-  .go:disabled{background:#262626;color:#777}
-  .modal{position:fixed;inset:0;background:rgba(0,0,0,.82);backdrop-filter:blur(8px);display:none;align-items:center;justify-content:center;padding:16px;z-index:9}
-  .modal.show{display:flex}
-  .sheet{background:#0d0d0d;border:1px solid var(--line);border-radius:26px;padding:26px;max-width:440px;width:100%;max-height:90vh;overflow:auto}
-  .sheet h3{font:700 24px "Space Grotesk";margin:0 0 4px}
-  .lines{background:#171717;border-radius:14px;padding:6px 14px;margin:16px 0}
-  .lines div{display:flex;justify-content:space-between;gap:10px;padding:9px 0;border-bottom:1px solid var(--line);font-size:14px}
-  .lines div:last-child{border:0;font-weight:700;font-size:17px}
-  footer{color:var(--soft);font-size:13px;text-align:center;margin-top:40px}
-  @media (max-width:640px){.game{grid-template-columns:1fr}.sum{display:none}.bar{padding-left:14px}}
+/* VOICE occasion: street-shop poster energy, kept black & white
+   IDEA a bold shop front: announcement strip, floating pill nav, tiled hero, giant script sign in the footer
+   PICTURE the black tiled hero with the huge condensed title; the giant "Barber" script footer
+   COLOUR pure white ground, black ink, black fields; grey only for quiet text
+   TYPE Anton display + Space Mono labels + Inter body; Shrikhand for the sign
+   LAYOUT strip, pill nav over hero, sticky section pills, card grids, black footer; phone stacks */
+:root{color-scheme:light;--bg:#fff;--ink:#000;--soft:#6b6b6b;--line:#000;--tint:#f2f2f2}
+*{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
+html{background:var(--ink);scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip;padding-bottom:110px}
+.g{padding-left:max(4vw,16px,env(safe-area-inset-left,0px));padding-right:max(4vw,16px,env(safe-area-inset-right,0px))}
+.mono{font-family:"Space Mono",ui-monospace,monospace;text-transform:uppercase;letter-spacing:.04em}
+
+.strip{background:var(--ink);color:#fff;padding-top:calc(env(safe-area-inset-top,0px) + 9px);padding-bottom:9px;display:flex;align-items:center;justify-content:space-between;gap:10px;font:14px "Space Mono",monospace}
+.strip button{background:none;border:0;color:#fff;font:16px "Space Mono";cursor:pointer;padding:4px 8px}
+.strip span{text-align:center;flex:1}
+.strip u{text-underline-offset:3px}
+
+.hero{position:relative;background:#0b0b0b;height:clamp(300px,38vw,420px);overflow:hidden;display:flex;flex-direction:column}
+.hero svg.tiles{position:absolute;inset:0;width:100%;height:100%}
+.navw{position:relative;z-index:3;padding-top:16px}
+.nav{background:#fff;border:2px solid var(--ink);border-radius:18px;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:10px 22px;gap:12px}
+.nav a,.nav button{font:700 15px "Space Mono",monospace;text-transform:uppercase;color:var(--ink);text-decoration:none;background:none;border:0;cursor:pointer;padding:6px 0}
+.nav .l{display:flex;gap:26px}
+.nav .logo{font:24px Shrikhand,cursive;line-height:1;transform:rotate(-4deg);color:var(--ink);text-decoration:none}
+.nav .r{display:flex;gap:18px;justify-content:flex-end;align-items:center}
+.cur{display:flex;border:2px solid var(--ink);border-radius:999px;overflow:hidden}
+.cur button{padding:4px 12px;font-size:13px}
+.cur button.on{background:var(--ink);color:#fff}
+.bag{display:flex;align-items:center;gap:6px}
+.bag i{font-style:normal;background:var(--ink);color:#fff;border-radius:999px;min-width:22px;height:22px;display:grid;place-items:center;font-size:12px}
+.hero h1{position:relative;z-index:2;margin:auto 0;text-align:center;font:clamp(48px,9vw,112px)/.95 Anton,Impact,sans-serif;text-transform:uppercase;color:#fff;letter-spacing:.005em}
+.hero p{position:relative;z-index:2;text-align:center;color:#d6d6d6;margin:-6px 0 28px;font:14px "Space Mono",monospace}
+
+.pills{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:#fff;border-bottom:2px solid var(--ink);display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding-block:12px}
+.pills a{flex:none;border:2px solid var(--ink);border-radius:999px;padding:7px 15px;color:var(--ink);text-decoration:none;font:700 13px "Space Mono",monospace;text-transform:uppercase}
+.pills a:hover{background:var(--ink);color:#fff}
+
+section{padding-block:44px 8px;scroll-margin-top:70px}
+.wrap{max-width:1240px;margin:0 auto}
+h2{font:clamp(38px,5vw,56px)/1 Anton,Impact,sans-serif;text-transform:uppercase;margin:0}
+.lead{color:var(--soft);margin:8px 0 22px;max-width:620px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:14px;align-items:start}
+.grid.pk{align-items:stretch}
+
+.card{border:2px solid var(--ink);border-radius:18px;padding:20px;background:#fff;display:flex;flex-direction:column;transition:background .15s,color .15s}
+.card.on{background:var(--ink);color:#fff}
+.card.on .d,.card.on li,.card.on .alt{color:#cfcfcf}
+.card.inc{opacity:.45}
+.row{display:flex;justify-content:space-between;gap:12px;align-items:flex-start}
+.card h3{margin:0;font:600 18px Inter}
+.d{color:var(--soft);font-size:14px;margin:4px 0 0;line-height:1.45}
+.price{font:26px Anton,Impact,sans-serif;white-space:nowrap;letter-spacing:.01em}
+.more{display:none;margin-top:14px;padding-top:12px;border-top:1px dashed currentColor}
+.card.open .more{display:block}
+ul{list-style:none;margin:0;padding:0}
+li{position:relative;padding:5px 0 5px 22px;font-size:14px;color:#333;line-height:1.45}
+li::before{content:"✦";position:absolute;left:0;top:5px;font-size:12px}
+li b{font-weight:600}
+.acts{display:flex;gap:8px;margin-top:16px}
+.btn{flex:1;border:2px solid currentColor;background:none;color:inherit;font:700 13px "Space Mono",monospace;text-transform:uppercase;padding:11px 8px;border-radius:999px;cursor:pointer}
+.btn.add{background:var(--ink);color:#fff;border-color:var(--ink)}
+.card.on .btn.add{background:#fff;color:#000;border-color:#fff}
+
+.pkg .top{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}
+.tag{font:700 11px "Space Mono",monospace;text-transform:uppercase;border:2px solid currentColor;border-radius:999px;padding:3px 10px}
+.tag.hot{background:var(--ink);color:#fff;border-color:var(--ink)}
+.card.on .tag.hot{background:#fff;color:#000;border-color:#fff}
+.pkg h3{font:clamp(30px,3vw,36px)/1 Anton,Impact,sans-serif;text-transform:uppercase;letter-spacing:.01em}
+.pkg .price{font-size:44px;margin:14px 0 0;line-height:1}
+.pkg .alt{color:var(--soft);font:12px "Space Mono",monospace;margin:4px 0 14px}
+.pkg ul{flex:1}
+
+.game{background:var(--ink);color:#fff;border-radius:24px;display:grid;grid-template-columns:1.4fr 1fr;gap:28px;padding:30px;align-items:center;position:relative;overflow:hidden}
+.game h3{font:clamp(40px,5vw,64px)/.95 Anton,Impact,sans-serif;text-transform:uppercase;margin:12px 0 10px}
+.game .d{color:#bdbdbd}
+.titles{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 12px}
+.titles span{border:2px solid #fff;border-radius:999px;padding:6px 13px;font:700 12px "Space Mono",monospace;text-transform:uppercase}
+.game .tag{color:#fff}
+.game .rule{font:12px "Space Mono",monospace;color:#bdbdbd}
+.game .price{font-size:64px;line-height:1}
+.game .go2{width:100%;margin-top:14px;background:#fff;color:#000;border:0;border-radius:999px;font:700 14px "Space Mono",monospace;text-transform:uppercase;padding:16px;cursor:pointer}
+.sticker{position:absolute;right:-18px;top:-18px;width:120px;height:120px;border-radius:50%;background:#fff;color:#000;display:grid;place-items:center;text-align:center;font:20px/1 Shrikhand,cursive;transform:rotate(12deg);padding:18px}
+
+.info{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:14px}
+.info div{border:2px solid var(--ink);border-radius:18px;padding:18px;font-size:14px;color:#333}
+.info b{display:block;font:20px Anton,Impact,sans-serif;text-transform:uppercase;color:#000;margin-bottom:6px;letter-spacing:.02em}
+
+footer{background:var(--ink);color:#fff;margin-top:56px;padding-top:56px;padding-bottom:30px;overflow:hidden}
+.fgrid{display:grid;grid-template-columns:1.3fr 1fr;gap:30px}
+.fgrid h4{font:clamp(28px,3.4vw,40px)/1.05 Anton,Impact,sans-serif;text-transform:uppercase;margin:0 0 18px}
+.fgrid nav{display:grid;grid-template-columns:1fr 1fr;gap:6px 20px;align-content:start}
+.fgrid nav b{font:700 14px "Space Mono",monospace;text-transform:uppercase;grid-column:1/-1;margin-bottom:6px}
+.fgrid nav a{color:#fff;text-decoration:none;font:12px "Space Mono",monospace;text-transform:uppercase;padding:3px 0}
+.fgrid .cta{display:inline-block;border:2px solid #fff;border-radius:999px;padding:12px 22px;color:#fff;text-decoration:none;font:700 14px "Space Mono",monospace;text-transform:uppercase}
+.sign{position:relative;margin-top:40px;text-align:center}
+.sign .word{font:clamp(90px,22vw,300px)/1 Shrikhand,cursive;transform:rotate(-4deg);display:block;letter-spacing:-.02em}
+.sign .s1,.sign .s2{position:absolute;z-index:2;background:#fff;color:#000;font:clamp(14px,1.8vw,22px)/1.05 Shrikhand,cursive;display:grid;place-items:center;text-align:center}
+.sign .s1{left:3%;top:2%;width:clamp(80px,11vw,130px);aspect-ratio:1;border-radius:50%;transform:rotate(-14deg)}
+.sign .s2{right:4%;bottom:6%;padding:12px 22px;border-radius:50%;transform:rotate(-10deg)}
+.copy{text-align:center;font:12px "Space Mono",monospace;color:#bdbdbd;margin-top:20px}
+
+.bar{position:fixed;left:max(4vw,12px);right:max(4vw,12px);bottom:calc(12px + env(safe-area-inset-bottom,0px));max-width:1240px;margin:0 auto;background:var(--ink);color:#fff;border-radius:999px;padding:8px 8px 8px 24px;display:flex;align-items:center;justify-content:space-between;gap:12px;z-index:6;box-shadow:0 0 0 2px #fff}
+.sum{font:12px "Space Mono",monospace;color:#bdbdbd;min-width:0;text-transform:uppercase}
+.sum b{display:block;color:#fff;font:600 14px Inter;text-transform:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .r{display:flex;align-items:center;gap:14px}
+.total{font:26px Anton,Impact,sans-serif;white-space:nowrap;letter-spacing:.02em}
+.go{border:0;background:#fff;color:#000;font:700 13px "Space Mono",monospace;text-transform:uppercase;padding:14px 22px;border-radius:999px;cursor:pointer}
+.go:disabled{background:#333;color:#888}
+
+.modal{position:fixed;inset:0;background:rgba(0,0,0,.6);display:none;align-items:center;justify-content:center;padding:16px;z-index:9}
+.modal.show{display:flex}
+.sheet{background:#fff;border:2px solid #000;border-radius:24px;padding:26px;max-width:440px;width:100%;max-height:90vh;overflow:auto}
+.sheet h3{font:40px/1 Anton,Impact,sans-serif;text-transform:uppercase;margin:0}
+.lines{border:2px solid #000;border-radius:16px;padding:4px 14px;margin:16px 0}
+.lines div{display:flex;justify-content:space-between;gap:10px;padding:10px 0;border-bottom:1px dashed #000;font-size:14px}
+.lines div span:last-child{white-space:nowrap}
+.lines div:last-child{border:0;font:22px Anton,Impact,sans-serif;text-transform:uppercase}
+.sheet .acts .btn{color:#000}
+
+@media(max-width:760px){
+  .nav{grid-template-columns:auto 1fr auto;padding:8px 14px}
+  .nav .l{display:none}
+  .nav .logo{grid-column:1}
+  .game,.fgrid{grid-template-columns:1fr}
+  .sum{display:none}
+  .bar{padding-left:20px}
+  .bar .r{flex:1;justify-content:space-between}
+}
 </style>
 </head>
 <body>
-<div class="wrap">
-  <header>
-    <div class="brand"><div class="logo">✂</div>Barber</div>
-    <div class="seg" id="cur"><button data-c="all" class="on">Lekë</button><button data-c="eur">€</button></div>
-  </header>
 
-  <div class="hero">
-    <h1>Stili juaj,<br><span>i bërë me kujdes.</span></h1>
-    <p>Zgjidhni një paketë ose ndërtoni vetë shërbimin. Prekni <b>Detaje</b> për të parë çfarë përfshin secili shërbim.</p>
-  </div>
+<div class="strip g">
+  <button id="prev" aria-label="Mesazhi i mëparshëm">‹</button>
+  <span id="msg"></span>
+  <button id="next" aria-label="Mesazhi tjetër">›</button>
 </div>
 
-<nav><div class="in">
-  <a href="#paketat">Paketat</a><a href="#floke">Flokë & mjekër</a><a href="#fytyra">Fytyra</a>
-  <a href="#analiza">Analiza</a><a href="#boje">Bojë</a><a href="#gaming">🎮 Gaming Zone</a><a href="#info">Info</a>
-</div></nav>
+<header class="hero">
+  <svg class="tiles" id="tiles" aria-hidden="true"></svg>
+  <div class="navw g"><div class="nav">
+    <div class="l"><a href="#paketat">Paketat</a><a href="#floke">Shërbimet</a><a href="#gaming">Gaming</a></div>
+    <a class="logo" href="#top">Barber!</a>
+    <div class="r">
+      <div class="cur" id="cur"><button data-c="all" class="on">L</button><button data-c="eur">€</button></div>
+      <button class="bag" id="bag">Zgjedhja <i id="count">0</i></button>
+    </div>
+  </div></div>
+  <h1 class="g">Zgjidh stilin tënd</h1>
+  <p class="g">Paketa · shërbime · gaming zone</p>
+</header>
 
-<div class="wrap" id="app"></div>
+<nav class="pills g" id="top">
+  <a href="#paketat">Paketat</a><a href="#floke">Flokë & mjekër</a><a href="#fytyra">Fytyra</a>
+  <a href="#analiza">Analiza</a><a href="#boje">Bojë</a><a href="#gaming">Gaming Zone</a><a href="#info">Info</a>
+</nav>
+
+<main class="g"><div class="wrap" id="app"></div></main>
+
+<footer class="g"><div class="wrap">
+  <div class="fgrid">
+    <div>
+      <h4>Nuk e di çfarë të zgjedhësh? Pyet berberin, konsulta është falas.</h4>
+      <a class="cta" href="#paketat">Shiko paketat</a>
+    </div>
+    <nav>
+      <b>Menu</b>
+      <a href="#paketat">Paketat</a><a href="#analiza">Analiza</a>
+      <a href="#floke">Flokë & mjekër</a><a href="#boje">Bojë</a>
+      <a href="#fytyra">Fytyra</a><a href="#gaming">Gaming Zone</a>
+    </nav>
+  </div>
+  <div class="sign" aria-hidden="true">
+    <span class="s1">Prerje<br>& Lojë</span>
+    <span class="word">Barber</span>
+    <span class="s2">Fresh<br>çdo ditë</span>
+  </div>
+  <div class="copy">Çmimet në lekë · 1 € = 1.000 L</div>
+</div></footer>
 
 <div class="bar">
-  <div class="sum" id="sum"><b>Asgjë e zgjedhur</b>Shtoni një paketë ose shërbim</div>
+  <div class="sum" id="sum"><b>Asgjë e zgjedhur</b>Shtoni paketë ose shërbim</div>
   <div class="r"><div class="total" id="total">0 L</div><button class="go" id="go" disabled>Shiko</button></div>
 </div>
 
 <div class="modal" id="modal"><div class="sheet">
-  <h3>Zgjedhja juaj</h3>
-  <p class="lead" style="margin:0">Tregojani berberit këtë listë ose bëni një screenshot.</p>
+  <h3>Zgjedhja jote</h3>
+  <p class="lead" style="margin:6px 0 0">Tregojani berberit këtë listë ose bëni screenshot.</p>
   <div class="lines" id="lines"></div>
-  <div style="display:flex;gap:8px">
-    <button class="btn" id="clear">Pastro</button>
-    <button class="go" id="close" style="flex:1">Mbyll</button>
-  </div>
+  <div class="acts"><button class="btn" id="clear">Pastro</button><button class="btn add" id="close">Mbyll</button></div>
 </div></div>
 
 <script>
+{
 // ================= ÇMIMET & TEKSTET (ndryshoni këtu) =================
-const LEK_PER_EUR = 1000;   // 12.000 L = 12 €
+const LEK_PER_EUR = 1000;
+
+const MSGS = [
+  "Gaming Zone: GTA 6 · FIFA 27 · Forza me timon",
+  "Paketa Clean Face vjen me <u>pije falas</u>",
+  "Konsulta me berberin është gjithmonë falas",
+];
 
 const SERVICES = [
  {sec:"floke", title:"Flokë & mjekër", lead:"Bazat e një pamjeje të rregullt.", items:[
-  {id:"prerje", name:"Prerje flokësh", l:7000, d:"Prerje e personalizuar sipas formës së kokës dhe tipit të flokut.",
+  {id:"prerje", name:"Prerje flokësh", l:7000, d:"E personalizuar sipas formës së kokës dhe tipit të flokut.",
    more:["<b>Konsultë:</b> shohim formën e kokës dhe fytyrës, që prerja t'ju rrijë në harmoni",
          "<b>Tipi i flokut:</b> i trashë, i hollë, kaçurrel apo i drejtë, secili pritet ndryshe",
          "<b>Drejtimi i rritjes:</b> kujdes te kurorat dhe qimet që ngrihen",
          "<b>Përfundim:</b> qafë dhe anë të pastruara me brisk",
-         "<b>Styling:</b> me produkt të përshtatshëm dhe këshilla si ta rregulloni vetë në shtëpi"]},
+         "<b>Styling:</b> me produkt të përshtatshëm dhe këshilla për shtëpi"]},
   {id:"mjeker", name:"Mjekër", l:3000, d:"Formësim i mjekrës me trajtim të veçantë.",
-   more:["Formë sipas fytyrës: e shkurtër, e mesme apo e gjatë",
-         "Linja të pastra në faqe dhe në qafë",
-         "Vaj mjekre që zbut qimet dhe ushqen lëkurën poshtë tyre",
-         "Pa acarim dhe pa qime të futura nën lëkurë"]},
+   more:["Formë sipas fytyrës: e shkurtër, e mesme apo e gjatë","Linja të pastra në faqe dhe në qafë","Vaj mjekre që zbut qimet dhe ushqen lëkurën","Pa acarim dhe pa qime të futura nën lëkurë"]},
   {id:"rroje", name:"Rroje e mjekrës", l:5000, d:"Rroje klasike me brisk dhe peshqir të nxehtë.",
-   more:["Peshqiri i nxehtë hap poret dhe zbut qimet",
-         "Shkumë rroje dhe brisk i ri për çdo klient",
-         "Losion freskues pas rrojes që qetëson lëkurën"]},
+   more:["Peshqiri i nxehtë hap poret dhe zbut qimet","Shkumë rroje dhe brisk i ri për çdo klient","Losion freskues që qetëson lëkurën"]},
   {id:"larje", name:"Larje koke", l:2000, d:"Larje me maskë ushqyese për flokun.",
-   more:["Shampo sipas tipit të skalpit",
-         "<b>Maskë ushqyese:</b> forcon flokun, i jep shkëlqim dhe e bën më të butë",
-         "Masazh i lehtë i skalpit gjatë larjes"]},
+   more:["Shampo sipas tipit të skalpit","<b>Maskë ushqyese:</b> forcon flokun, i jep shkëlqim dhe butësi","Masazh i lehtë i skalpit gjatë larjes"]},
   {id:"vetulla", name:"Vetulla", l:2000, d:"Pastrim dhe formësim natyral.",
    more:["Heqim qimet e tepërta mes dhe poshtë vetullave","Formë natyrale mashkullore, jo e tepruar"]},
   {id:"veshe", name:"Pastrim veshësh", l:2000, d:"Heqje e qimeve të veshëve.",
@@ -153,17 +238,17 @@ const SERVICES = [
   {id:"balte", name:"Maskë me baltë", l:5000, d:"Pastrim i thellë i poreve.",
    more:["Thith yndyrën e tepërt","Ngushton poret","Ideale për lëkurë të yndyrshme ose të përzier","Lëkura mbetet mat dhe e freskët"]},
   {id:"maskaZ", name:"Maskë e zezë", l:5000, d:"Heq pikat e zeza.",
-   more:["Me karbon aktiv që tërheq papastërtitë","Heq pikat e zeza në hundë dhe në ballë","Lëkura duket më e pastër që në përdorimin e parë"]},
+   more:["Me karbon aktiv që tërheq papastërtitë","Heq pikat e zeza në hundë dhe në ballë","Lëkura duket më e pastër që herën e parë"]},
   {id:"hidrat", name:"Hidratues", l:5000, d:"Lagështi dhe mbrojtje.",
-   more:["Rikthen lagështinë e lëkurës","Qetëson skuqjet pas rrojes ose maskës","Lëkurë e butë dhe elastike gjatë gjithë ditës"]},
+   more:["Rikthen lagështinë e lëkurës","Qetëson skuqjet pas rrojes ose maskës","Lëkurë e butë gjatë gjithë ditës"]},
  ]},
  {sec:"analiza", title:"Analiza", lead:"I shohim nga afër, që t'ju japim trajtimin e duhur.", items:[
   {id:"aSkalp", name:"Analizë e skalpit", l:2000, d:"Gjendja e lëkurës së kokës.",
    more:["Kontrollojmë për zbokth, thatësi ose yndyrë të tepërt","Shohim nëse ka acarim ose rënie flokësh","Ju këshillojmë shampon dhe trajtimin e duhur"]},
   {id:"aFlok", name:"Analizë e flokut", l:2000, d:"Tipi dhe shëndeti i flokut.",
-   more:["Trashësia, dendësia dhe drejtimi i rritjes","A është floku i thatë, i dëmtuar apo i yndyrshëm","Prerjen dhe produktet që ju përshtaten"]},
+   more:["Trashësia, dendësia dhe drejtimi i rritjes","A është floku i thatë, i dëmtuar apo i yndyrshëm","Prerja dhe produktet që ju përshtaten"]},
   {id:"aFyt", name:"Analizë e fytyrës", l:2000, d:"Tipi i lëkurës dhe forma e fytyrës.",
-   more:["Lëkurë e thatë, e yndyrshme, e përzier apo e ndjeshme","Pikat e zeza, poret dhe skuqjet","Cila maskë dhe cili stil mjekre ju shkojnë më shumë"]},
+   more:["Lëkurë e thatë, e yndyrshme, e përzier apo e ndjeshme","Pikat e zeza, poret dhe skuqjet","Cila maskë dhe cili stil mjekre ju shkojnë"]},
   {id:"aMaske", name:"Analizë fytyre + maskë", l:10000, d:"Analizë dhe maska e duhur për lëkurën tuaj.", covers:["aFyt"],
    more:["Analizë e plotë e lëkurës","Maskë e zgjedhur sipas rezultatit: baltë, e zezë ose hidratuese"]},
   {id:"full", name:"Full treatment fytyre", l:25000, d:"Trajtimi i plotë me të gjitha maskat.", covers:["aFyt","scrub","balte","maskaZ","hidrat","aMaske"],
@@ -179,18 +264,18 @@ const PACKAGES = [
   {id:"p1", name:"Fresh Start", tag:"Bazë", l:12000, sub:"Pamja e rregullt për çdo ditë.",
    inc:["prerje","mjeker","larje","vetulla"],
    list:["Prerje flokësh","Mjekër","Larje koke me maskë ushqyese","Pastrim vetullash"]},
-  {id:"p2", name:"Beard Master", tag:"Për mjekrën", l:12000, sub:"Për ata që e mbajnë mjekrën me krenari.",
+  {id:"p2", name:"Beard Master", tag:"Mjekër", l:12000, sub:"Për ata që e mbajnë mjekrën me krenari.",
    inc:["prerje","mjeker","larje"],
    list:["Prerje flokësh","Mjekër","Larje koke me maskë ushqyese","<b>Mirëmbajtje mjekre:</b> vaj + peshqir i nxehtë ose hidrofacial","Linja të sakta me brisk","Balsam mjekre për shkëlqim","Këshilla për kujdesin në shtëpi"]},
   {id:"p3", name:"Clean Face", tag:"Më e kërkuara", hot:true, l:15000, sub:"Prerje e freskët dhe fytyrë e pastër.",
    inc:["prerje","larje","mjeker","vetulla","scrub"],
-   list:["Prerje flokësh","Larje koke me maskë ushqyese","Mjekër","Vetulla","Scrub fytyre","🥤 Pije falas"]},
+   list:["Prerje flokësh","Larje koke me maskë ushqyese","Mjekër","Vetulla","Scrub fytyre","Pije falas"]},
   {id:"p4", name:"The Royal", tag:"Premium", l:25000, sub:"Eksperienca e plotë.",
    inc:["prerje","larje","mjeker","vetulla","scrub","balte"],
-   list:["Prerje flokësh","Larje koke me maskë ushqyese","Mjekër","Vetulla","Scrub fytyre","Maskë me baltë","🎁 Produkt falas për shtëpi"]},
+   list:["Prerje flokësh","Larje koke me maskë ushqyese","Mjekër","Vetulla","Scrub fytyre","Maskë me baltë","Produkt falas për shtëpi"]},
   {id:"p5", name:"Face & Relax", tag:"Relaks", l:15000, sub:"Trajtim fytyre dhe masazh relaksues.",
    inc:["scrub","hidrat"],
-   list:["Pastrim i thellë i fytyrës","Scrub","Maskë sipas tipit të lëkurës","Hidratues","💆 Masazh relaksues i fytyrës, kokës dhe qafës"]},
+   list:["Pastrim i thellë i fytyrës","Scrub","Maskë sipas tipit të lëkurës","Hidratues","Masazh relaksues i fytyrës, kokës dhe qafës"]},
 ];
 
 const GAMING = {id:"gaming", name:"Gaming Zone", l:5000};
@@ -198,23 +283,31 @@ const GAMING = {id:"gaming", name:"Gaming Zone", l:5000};
 // ================= LOGJIKA =================
 const S = {pkg:null, svc:new Set(), game:false, cur:"all", open:new Set()};
 const $ = id => document.getElementById(id);
-const money = l => S.cur==="all" ? l.toLocaleString("de-DE")+" L" : (l/LEK_PER_EUR).toLocaleString("de-DE")+" €";
+const fmt = n => n.toLocaleString("de-DE");
+const money = l => S.cur==="all" ? fmt(l)+" L" : fmt(l/LEK_PER_EUR)+" €";
+const other = l => S.cur==="all" ? fmt(l/LEK_PER_EUR)+" €" : fmt(l)+" L";
 const ALLSVC = SERVICES.flatMap(g=>g.items);
+const pkgOf = id => PACKAGES.find(p=>p.id===id);
 
 function included(){
   const s = new Set();
-  if(S.pkg) PACKAGES.find(p=>p.id===S.pkg).inc.forEach(x=>s.add(x));
+  if(S.pkg) pkgOf(S.pkg).inc.forEach(x=>s.add(x));
   ALLSVC.forEach(i=>{ if(S.svc.has(i.id) && i.covers) i.covers.forEach(x=>s.add(x)); });
   return s;
 }
+function clean(){
+  if(S.pkg) pkgOf(S.pkg).inc.forEach(x=>S.svc.delete(x));
+  ALLSVC.forEach(i=>{ if(S.svc.has(i.id) && i.covers) i.covers.forEach(x=>S.svc.delete(x)); });
+}
 
 function render(){
+  clean();
   const inc = included();
-  let h = `<section id="paketat"><h2>Paketat</h2><p class="lead">Kombinimet më të mira me një çmim të vetëm. Mund të zgjidhni një paketë.</p><div class="grid pkgs">`;
-  h += PACKAGES.map(p=>`<div class="item pkg ${S.pkg===p.id?"on":""}">
-      <div><span class="tag ${p.hot?"w":""}">${p.tag}</span></div>
+  let h = `<section id="paketat"><h2>Paketat</h2><p class="lead">Kombinimet më të mira me një çmim të vetëm. Zgjidhni një paketë dhe shtoni çfarë të doni mbi të.</p><div class="grid pk">`;
+  h += PACKAGES.map(p=>`<div class="card pkg ${S.pkg===p.id?"on":""}">
+      <div class="top"><span class="tag ${p.hot?"hot":""}">${p.tag}</span></div>
       <h3>${p.name}</h3><div class="d">${p.sub}</div>
-      <div class="price">${money(p.l)}</div><div class="alt">${S.cur==="all"?(p.l/LEK_PER_EUR)+" €":p.l.toLocaleString("de-DE")+" L"}</div>
+      <div class="price">${money(p.l)}</div><div class="alt">${other(p.l)}</div>
       <ul>${p.list.map(x=>`<li>${x}</li>`).join("")}</ul>
       <div class="acts"><button class="btn add" data-pkg="${p.id}">${S.pkg===p.id?"✓ E zgjedhur":"Zgjidh paketën"}</button></div></div>`).join("");
   h += `</div></section>`;
@@ -222,9 +315,8 @@ function render(){
   SERVICES.forEach(g=>{
     h += `<section id="${g.sec}"><h2>${g.title}</h2><p class="lead">${g.lead}</p><div class="grid">`;
     h += g.items.map(i=>{
-      const isInc = inc.has(i.id) && !S.svc.has(i.id);
-      const on = S.svc.has(i.id);
-      return `<div class="item ${on?"on":""} ${isInc?"inc":""} ${S.open.has(i.id)?"open":""}">
+      const isInc = inc.has(i.id), on = S.svc.has(i.id);
+      return `<div class="card ${on?"on":""} ${isInc?"inc":""} ${S.open.has(i.id)?"open":""}">
         <div class="row"><div><h3>${i.name}</h3><p class="d">${isInc?"✓ Përfshirë në zgjedhjen tuaj":i.d}</p></div>
         <div class="price">${money(i.l)}</div></div>
         <div class="more"><ul>${i.more.map(x=>`<li>${x}</li>`).join("")}</ul></div>
@@ -234,24 +326,27 @@ function render(){
     h += `</div></section>`;
   });
 
-  h += `<section id="gaming"><h2>Gaming Zone</h2><p class="lead">Luani ndërsa prisni radhën ose ndërsa qetheni.</p>
-    <div class="game"><div>
-      <span class="tag w">Vetëm individualisht</span>
-      <h3>🎮 Hyrje në Gaming Zone</h3>
-      <p class="d">Shtohet te çdo paketë ose shërbim. Zgjidhni lojën dhe filloni.</p>
-      <div class="titles"><span>GTA 6</span><span>FIFA 27</span><span>Forza Horizon 5 · timon, pedale & marsh</span></div>
-      <div class="rule">Hyrja vlen për një person. Nuk luhet në çift ose në grup.</div>
-    </div><div>
-      <div class="price">${money(GAMING.l)}</div><div class="alt" style="color:var(--soft);font-size:13px;margin:2px 0 14px">hyrja</div>
-      <button class="go" style="width:100%" data-game="1">${S.game?"✓ Shtuar":"+ Shto Gaming Zone"}</button>
-    </div></div></section>`;
+  h += `<section id="gaming"><div class="game">
+      <div class="sticker">Play<br>&amp; Cut</div>
+      <div>
+        <span class="tag">Vetëm individualisht</span>
+        <h3>Gaming Zone</h3>
+        <p class="d">Luani ndërsa prisni radhën ose ndërsa qetheni. Shtohet te çdo paketë ose shërbim.</p>
+        <div class="titles"><span>GTA 6</span><span>FIFA 27</span><span>Forza Horizon 5 · timon & pedale</span></div>
+        <div class="rule">Hyrja vlen për një person. Nuk luhet në çift ose grup.</div>
+      </div>
+      <div>
+        <div class="price">${money(GAMING.l)}</div>
+        <div class="rule" style="margin-top:6px">Hyrja · ${other(GAMING.l)}</div>
+        <button class="go2" data-game="1">${S.game?"✓ Shtuar":"+ Shto Gaming Zone"}</button>
+      </div></div></section>`;
 
   h += `<section id="info"><h2>Mirë të dini</h2><p class="lead">Disa informacione të shkurtra.</p><div class="info">
-    <div><b>⏱ Kohëzgjatja</b>Prerja zgjat 30–40 min. Paketat me trajtim fytyre zgjasin 60–75 min.</div>
-    <div><b>🧼 Higjiena</b>Brisk i ri dhe peshqir i pastër për çdo klient. Veglat dezinfektohen pas çdo përdorimi.</div>
-    <div><b>💬 Konsulta falas</b>Nuk e dini çfarë t'ju përshtatet? Pyesni berberin para se të zgjidhni.</div>
-    <div><b>💳 Pagesa</b>Pranojmë cash dhe kartë. Çmimet janë për një person.</div>
-  </div></section><footer>Çmimet në lekë · 1 € = 1.000 L</footer>`;
+    <div><b>Kohëzgjatja</b>Prerja zgjat 30–40 min. Paketat me trajtim fytyre zgjasin 60–75 min.</div>
+    <div><b>Higjiena</b>Brisk i ri dhe peshqir i pastër për çdo klient. Veglat dezinfektohen pas çdo përdorimi.</div>
+    <div><b>Konsulta falas</b>Nuk e dini çfarë t'ju përshtatet? Pyesni berberin para se të zgjidhni.</div>
+    <div><b>Pagesa</b>Pranojmë cash dhe kartë. Çmimet janë për një person.</div>
+  </div></section>`;
 
   $("app").innerHTML = h;
   document.querySelectorAll("#cur button").forEach(b=>b.classList.toggle("on",b.dataset.c===S.cur));
@@ -259,24 +354,26 @@ function render(){
 }
 
 function chosen(){
-  const inc = included(), out = [];
-  if(S.pkg){ const p=PACKAGES.find(x=>x.id===S.pkg); out.push({name:"Paketa "+p.name,l:p.l}); }
-  ALLSVC.forEach(i=>{ if(S.svc.has(i.id) && !(inc.has(i.id) && !coversSelf(i.id))) out.push(i); });
+  const out = [];
+  if(S.pkg){ const p=pkgOf(S.pkg); out.push({name:"Paketa "+p.name,l:p.l}); }
+  ALLSVC.forEach(i=>{ if(S.svc.has(i.id)) out.push(i); });
   if(S.game) out.push(GAMING);
   return out;
-}
-// a service selected manually is dropped only if a package or bigger treatment covers it
-function coversSelf(id){
-  const pk = S.pkg && PACKAGES.find(p=>p.id===S.pkg).inc.includes(id);
-  const big = ALLSVC.some(i=>i.id!==id && S.svc.has(i.id) && i.covers && i.covers.includes(id));
-  return !(pk||big);
 }
 
 function bar(){
   const c = chosen(), t = c.reduce((a,x)=>a+x.l,0);
-  $("sum").innerHTML = c.length?`<b>${c.map(x=>x.name).join(", ")}</b>${c.length} zgjedhje`:`<b>Asgjë e zgjedhur</b>Shtoni një paketë ose shërbim`;
+  $("sum").innerHTML = c.length?`<b>${c.map(x=>x.name).join(", ")}</b>${c.length} zgjedhje`:`<b>Asgjë e zgjedhur</b>Shtoni paketë ose shërbim`;
   $("total").textContent = money(t);
+  $("count").textContent = c.length;
   $("go").disabled = !c.length;
+}
+
+function openSheet(){
+  const c = chosen(); if(!c.length) return;
+  const t = c.reduce((a,x)=>a+x.l,0);
+  $("lines").innerHTML = c.map(x=>`<div><span>${x.name}</span><span>${money(x.l)}</span></div>`).join("")+`<div><span>Totali</span><span>${money(t)}</span></div>`;
+  $("modal").classList.add("show");
 }
 
 document.addEventListener("click", e=>{
@@ -284,29 +381,47 @@ document.addEventListener("click", e=>{
   const d = t.dataset;
   if(d.c) S.cur = d.c;
   if(d.pkg) S.pkg = S.pkg===d.pkg ? null : d.pkg;
-  if(d.svc){ S.svc.has(d.svc) ? S.svc.delete(d.svc) : S.svc.add(d.svc);
-    // pastro shërbimet që tani përfshihen në një trajtim më të madh
-    const it = ALLSVC.find(i=>i.id===d.svc);
-    if(S.svc.has(d.svc) && it.covers) it.covers.forEach(x=>S.svc.delete(x));
-  }
+  if(d.svc) S.svc.has(d.svc) ? S.svc.delete(d.svc) : S.svc.add(d.svc);
   if(d.open) S.open.has(d.open) ? S.open.delete(d.open) : S.open.add(d.open);
   if(d.game) S.game = !S.game;
   const y = scrollY; render(); scrollTo(0,y);
 });
-// shërbimet që përfshihen në paketë hiqen nga lista e shtuar
-const _render = render;
-render = function(){ if(S.pkg){ PACKAGES.find(p=>p.id===S.pkg).inc.forEach(x=>S.svc.delete(x)); } _render(); };
-
-$("go").onclick = ()=>{
-  const c = chosen(), t = c.reduce((a,x)=>a+x.l,0);
-  $("lines").innerHTML = c.map(x=>`<div><span>${x.name}</span><span>${money(x.l)}</span></div>`).join("")+`<div><span>Totali</span><span>${money(t)}</span></div>`;
-  $("modal").classList.add("show");
-};
+$("go").onclick = openSheet;
+$("bag").onclick = openSheet;
 $("close").onclick = ()=>$("modal").classList.remove("show");
 $("clear").onclick = ()=>{ S.pkg=null; S.svc.clear(); S.game=false; $("modal").classList.remove("show"); render(); };
 $("modal").onclick = e=>{ if(e.target.id==="modal") $("modal").classList.remove("show"); };
 
+// strip messages
+let mi = 0;
+const showMsg = ()=>{ $("msg").innerHTML = MSGS[mi]; };
+$("prev").onclick = ()=>{ mi=(mi+MSGS.length-1)%MSGS.length; showMsg(); };
+$("next").onclick = ()=>{ mi=(mi+1)%MSGS.length; showMsg(); };
+setInterval(()=>{ mi=(mi+1)%MSGS.length; showMsg(); }, 5000);
+showMsg();
+
+// hero tiles: white grout grid with scattered tools
+const svg = $("tiles");
+const drawTiles = ()=>{
+  const W = svg.clientWidth, H = svg.clientHeight, s = 64;
+  let seed = 7; const rnd = ()=>(seed = seed*16807 % 2147483647)/2147483647;
+  let o = `<rect width="${W}" height="${H}" fill="#0b0b0b"/>`;
+  for(let x=0;x<=W;x+=s) o += `<line x1="${x}" y1="0" x2="${x}" y2="${H}" stroke="#2a2a2a" stroke-width="3"/>`;
+  for(let y=0;y<=H;y+=s) o += `<line x1="0" y1="${y}" x2="${W}" y2="${y}" stroke="#2a2a2a" stroke-width="3"/>`;
+  const icons = ["✂","✂","◐","✦","✂","◐"];
+  for(let i=0;i<Math.round(W/90);i++){
+    const cx = Math.floor(rnd()*W/s)*s + s/2, cy = Math.floor(rnd()*H/s)*s + s/2;
+    const mid = Math.abs(cy-H*0.55) < 70 && Math.abs(cx-W/2) < W*0.32;
+    if(mid) continue;
+    o += `<rect x="${cx-s/2+2}" y="${cy-s/2+2}" width="${s-4}" height="${s-4}" fill="#161616"/>`;
+    o += `<text x="${cx}" y="${cy+11}" text-anchor="middle" font-size="30" fill="#5a5a5a" transform="rotate(${Math.round(rnd()*60-30)} ${cx} ${cy})">${icons[i%icons.length]}</text>`;
+  }
+  svg.innerHTML = o;
+};
+const ro = new ResizeObserver(drawTiles); ro.observe(svg);
+
 render();
+}
 </script>
 </body>
 </html>
