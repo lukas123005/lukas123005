@@ -325,7 +325,7 @@ footer{background:var(--ink);color:#fff;margin-top:clamp(64px,8vw,120px);padding
   <a href="#paketat" style="--i:0">Paketat</a><a href="#floke" style="--i:1">Flokë & mjekër</a><a href="#fytyra" style="--i:2">Fytyra</a>
   <a href="#analiza" style="--i:3">Analiza</a><a href="#boje" style="--i:4">Bojë</a><a href="#gaming" style="--i:5">Gaming Zone</a><a href="#info" style="--i:6">Info</a>
   <div class="cur" style="margin-top:28px;width:max-content"><button data-c="all" class="on" style="border:0;background:none;padding:8px 18px;border-radius:999px;font:500 14px Inter">Lekë</button><button data-c="eur" style="border:0;background:none;padding:8px 18px;border-radius:999px;font:500 14px Inter">Euro</button></div>
-  <small>Çmimet në lekë · 1 € = 1.000 L</small>
+  <small>Çmimet në lekë · 1 € = 100 L</small>
 </div>
 <header class="hero">
   <div class="g"><div class="hin">
@@ -361,7 +361,7 @@ footer{background:var(--ink);color:#fff;margin-top:clamp(64px,8vw,120px);padding
   <div class="sign" aria-hidden="true">
     <span class="word">Barber</span>
   </div>
-  <div class="copy">Çmimet në lekë · 1 € = 1.000 L</div>
+  <div class="copy">Çmimet në lekë · 1 € = 100 L</div>
 </div></footer>
 
 <div class="bar">
@@ -379,7 +379,7 @@ footer{background:var(--ink);color:#fff;margin-top:clamp(64px,8vw,120px);padding
 <script>
 {
 // ================= ÇMIMET & TEKSTET (ndryshoni këtu) =================
-const LEK_PER_EUR = 1000;
+const LEK_PER_EUR = 100;
 
 const MSGS = [
   "Gaming Zone: GTA 6 · FIFA 27 · Forza me timon",
@@ -389,70 +389,70 @@ const MSGS = [
 
 const SERVICES = [
  {sec:"floke", title:"Flokë & mjekër", lead:"Bazat e një pamjeje të rregullt.", items:[
-  {id:"prerje", name:"Prerje flokësh", l:7000, d:"E personalizuar sipas formës së kokës dhe tipit të flokut.",
+  {id:"prerje", name:"Prerje flokësh", l:700, d:"E personalizuar sipas formës së kokës dhe tipit të flokut.",
    more:["<b>Konsultë:</b> shohim formën e kokës dhe fytyrës, që prerja t'ju rrijë në harmoni",
          "<b>Tipi i flokut:</b> i trashë, i hollë, kaçurrel apo i drejtë, secili pritet ndryshe",
          "<b>Drejtimi i rritjes:</b> kujdes te kurorat dhe qimet që ngrihen",
          "<b>Përfundim:</b> qafë dhe anë të pastruara me brisk",
          "<b>Styling:</b> me produkt të përshtatshëm dhe këshilla për shtëpi"]},
-  {id:"mjeker", name:"Mjekër", l:3000, d:"Formësim i mjekrës me trajtim të veçantë.",
+  {id:"mjeker", name:"Mjekër", l:300, d:"Formësim i mjekrës me trajtim të veçantë.",
    more:["Formë sipas fytyrës: e shkurtër, e mesme apo e gjatë","Linja të pastra në faqe dhe në qafë","Vaj mjekre që zbut qimet dhe ushqen lëkurën","Pa acarim dhe pa qime të futura nën lëkurë"]},
-  {id:"rroje", name:"Rroje e mjekrës", l:5000, d:"Rroje klasike me brisk dhe peshqir të nxehtë.",
+  {id:"rroje", name:"Rroje e mjekrës", l:500, d:"Rroje klasike me brisk dhe peshqir të nxehtë.",
    more:["Peshqiri i nxehtë hap poret dhe zbut qimet","Shkumë rroje dhe brisk i ri për çdo klient","Losion freskues që qetëson lëkurën"]},
-  {id:"larje", name:"Larje koke", l:2000, d:"Larje me maskë ushqyese për flokun.",
+  {id:"larje", name:"Larje koke", l:200, d:"Larje me maskë ushqyese për flokun.",
    more:["Shampo sipas tipit të skalpit","<b>Maskë ushqyese:</b> forcon flokun, i jep shkëlqim dhe butësi","Masazh i lehtë i skalpit gjatë larjes"]},
-  {id:"vetulla", name:"Vetulla", l:2000, d:"Pastrim dhe formësim natyral.",
+  {id:"vetulla", name:"Vetulla", l:200, d:"Pastrim dhe formësim natyral.",
    more:["Heqim qimet e tepërta mes dhe poshtë vetullave","Formë natyrale mashkullore, jo e tepruar"]},
-  {id:"veshe", name:"Pastrim veshësh", l:2000, d:"Heqje e qimeve të veshëve.",
+  {id:"veshe", name:"Pastrim veshësh", l:200, d:"Heqje e qimeve të veshëve.",
    more:["Pastrim i shpejtë dhe higjienik","Pamje më e rregullt nga anash"]},
  ]},
  {sec:"fytyra", title:"Kujdesi i fytyrës", lead:"Lëkurë e pastër dhe e freskët.", items:[
-  {id:"scrub", name:"Scrub", l:5000, d:"Eksfolim që e lë lëkurën të lëmuar.",
+  {id:"scrub", name:"Scrub", l:500, d:"Eksfolim që e lë lëkurën të lëmuar.",
    more:["Heq qelizat e vdekura dhe papastërtitë","Lëkura duket më e ndritshme","Parandalon qimet e futura nën lëkurë pas rrojes","E përgatit lëkurën të thithë më mirë maskat"]},
-  {id:"balte", name:"Maskë me baltë", l:5000, d:"Pastrim i thellë i poreve.",
+  {id:"balte", name:"Maskë me baltë", l:500, d:"Pastrim i thellë i poreve.",
    more:["Thith yndyrën e tepërt","Ngushton poret","Ideale për lëkurë të yndyrshme ose të përzier","Lëkura mbetet mat dhe e freskët"]},
-  {id:"maskaZ", name:"Maskë e zezë", l:5000, d:"Heq pikat e zeza.",
+  {id:"maskaZ", name:"Maskë e zezë", l:500, d:"Heq pikat e zeza.",
    more:["Me karbon aktiv që tërheq papastërtitë","Heq pikat e zeza në hundë dhe në ballë","Lëkura duket më e pastër që herën e parë"]},
-  {id:"hidrat", name:"Hidratues", l:5000, d:"Lagështi dhe mbrojtje.",
+  {id:"hidrat", name:"Hidratues", l:500, d:"Lagështi dhe mbrojtje.",
    more:["Rikthen lagështinë e lëkurës","Qetëson skuqjet pas rrojes ose maskës","Lëkurë e butë gjatë gjithë ditës"]},
  ]},
  {sec:"analiza", title:"Analiza", lead:"I shohim nga afër, që t'ju japim trajtimin e duhur.", items:[
-  {id:"aSkalp", name:"Analizë e skalpit", l:2000, d:"Gjendja e lëkurës së kokës.",
+  {id:"aSkalp", name:"Analizë e skalpit", l:200, d:"Gjendja e lëkurës së kokës.",
    more:["Kontrollojmë për zbokth, thatësi ose yndyrë të tepërt","Shohim nëse ka acarim ose rënie flokësh","Ju këshillojmë shampon dhe trajtimin e duhur"]},
-  {id:"aFlok", name:"Analizë e flokut", l:2000, d:"Tipi dhe shëndeti i flokut.",
+  {id:"aFlok", name:"Analizë e flokut", l:200, d:"Tipi dhe shëndeti i flokut.",
    more:["Trashësia, dendësia dhe drejtimi i rritjes","A është floku i thatë, i dëmtuar apo i yndyrshëm","Prerja dhe produktet që ju përshtaten"]},
-  {id:"aFyt", name:"Analizë e fytyrës", l:2000, d:"Tipi i lëkurës dhe forma e fytyrës.",
+  {id:"aFyt", name:"Analizë e fytyrës", l:200, d:"Tipi i lëkurës dhe forma e fytyrës.",
    more:["Lëkurë e thatë, e yndyrshme, e përzier apo e ndjeshme","Pikat e zeza, poret dhe skuqjet","Cila maskë dhe cili stil mjekre ju shkojnë"]},
-  {id:"aMaske", name:"Analizë fytyre + maskë", l:10000, d:"Analizë dhe maska e duhur për lëkurën tuaj.", covers:["aFyt"],
+  {id:"aMaske", name:"Analizë fytyre + maskë", l:1000, d:"Analizë dhe maska e duhur për lëkurën tuaj.", covers:["aFyt"],
    more:["Analizë e plotë e lëkurës","Maskë e zgjedhur sipas rezultatit: baltë, e zezë ose hidratuese"]},
-  {id:"full", name:"Full treatment fytyre", l:25000, d:"Trajtimi i plotë me të gjitha maskat.", covers:["aFyt","scrub","balte","maskaZ","hidrat","aMaske"],
+  {id:"full", name:"Full treatment fytyre", l:2500, d:"Trajtimi i plotë me të gjitha maskat.", covers:["aFyt","scrub","balte","maskaZ","hidrat","aMaske"],
    more:["Analizë e fytyrës","Scrub","Maskë me baltë","Maskë e zezë","Hidratues","Rezultati: lëkurë e pastër, e freskët dhe e ushqyer"]},
  ]},
  {sec:"boje", title:"Bojë", lead:"Ngjyrë uniforme dhe e natyrshme.", items:[
-  {id:"bojaM", name:"Bojë për mjekrën", l:5000, d:"Mbulon qimet e bardha.", more:["Ngjyrë që përputhet me flokun","Pamje e natyrshme, jo artificiale"]},
-  {id:"bojaF", name:"Bojë për flokët", l:10000, d:"Ngjyrosje sipas nevojës.", more:["Mbulim i flokëve të bardhë ose ndryshim ngjyre","Produkte që nuk e dëmtojnë flokun"]},
+  {id:"bojaM", name:"Bojë për mjekrën", l:500, d:"Mbulon qimet e bardha.", more:["Ngjyrë që përputhet me flokun","Pamje e natyrshme, jo artificiale"]},
+  {id:"bojaF", name:"Bojë për flokët", l:1000, d:"Ngjyrosje sipas nevojës.", more:["Mbulim i flokëve të bardhë ose ndryshim ngjyre","Produkte që nuk e dëmtojnë flokun"]},
  ]},
 ];
 
 const PACKAGES = [
-  {id:"p1", name:"Fresh Start", tag:"Bazë", l:12000, sub:"Pamja e rregullt për çdo ditë.",
+  {id:"p1", name:"Fresh Start", tag:"Bazë", l:1200, sub:"Pamja e rregullt për çdo ditë.",
    inc:["prerje","mjeker","larje","vetulla"],
    list:["Prerje flokësh","Mjekër","Larje koke me maskë ushqyese","Pastrim vetullash"]},
-  {id:"p2", name:"Beard Master", tag:"Mjekër", l:12000, sub:"Për ata që e mbajnë mjekrën me krenari.",
+  {id:"p2", name:"Beard Master", tag:"Mjekër", l:1200, sub:"Për ata që e mbajnë mjekrën me krenari.",
    inc:["prerje","mjeker","larje"],
    list:["Prerje flokësh","Mjekër","Larje koke me maskë ushqyese","<b>Mirëmbajtje mjekre:</b> vaj + peshqir i nxehtë ose hidrofacial","Linja të sakta me brisk","Balsam mjekre për shkëlqim","Këshilla për kujdesin në shtëpi"]},
-  {id:"p3", name:"Clean Face", tag:"Më e kërkuara", hot:true, l:15000, sub:"Prerje e freskët dhe fytyrë e pastër.",
+  {id:"p3", name:"Clean Face", tag:"Më e kërkuara", hot:true, l:1500, sub:"Prerje e freskët dhe fytyrë e pastër.",
    inc:["prerje","larje","mjeker","vetulla","scrub"],
    list:["Prerje flokësh","Larje koke me maskë ushqyese","Mjekër","Vetulla","Scrub fytyre","Pije falas"]},
-  {id:"p4", name:"The Royal", tag:"Premium", l:25000, sub:"Eksperienca e plotë.",
+  {id:"p4", name:"The Royal", tag:"Premium", l:2500, sub:"Eksperienca e plotë.",
    inc:["prerje","larje","mjeker","vetulla","scrub","balte"],
    list:["Prerje flokësh","Larje koke me maskë ushqyese","Mjekër","Vetulla","Scrub fytyre","Maskë me baltë","Produkt falas për shtëpi"]},
-  {id:"p5", name:"Face & Relax", tag:"Relaks", l:15000, sub:"Trajtim fytyre dhe masazh relaksues.",
+  {id:"p5", name:"Face & Relax", tag:"Relaks", l:1500, sub:"Trajtim fytyre dhe masazh relaksues.",
    inc:["scrub","hidrat"],
    list:["Pastrim i thellë i fytyrës","Scrub","Maskë sipas tipit të lëkurës","Hidratues","Masazh relaksues i fytyrës, kokës dhe qafës"]},
 ];
 
-const GAMING = {id:"gaming", name:"Gaming Zone", l:5000};
+const GAMING = {id:"gaming", name:"Gaming Zone", l:500};
 
 // ================= LOGJIKA =================
 const S = {pkg:null, svc:new Set(), game:false, cur:"all", open:new Set()};
