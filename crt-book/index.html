@@ -1,0 +1,655 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Candle Range Theory – Libri i Plotë i Tregtimit me CRT</title>
+<style>
+  :root{
+    --ink:#14161a; --muted:#5b6270; --line:#d9dde3; --paper:#fbfaf7;
+    --gold:#b08a3e; --green:#1f8a5b; --red:#c0392b; --blue:#2b5c9e; --soft:#f1eee6;
+  }
+  *{box-sizing:border-box}
+  html{font-size:16px}
+  body{margin:0;background:#e9e6df;color:var(--ink);font-family:Georgia,"Times New Roman",serif;line-height:1.65}
+  .page{max-width:820px;margin:32px auto;background:var(--paper);padding:72px 84px;box-shadow:0 2px 18px rgba(0,0,0,.08)}
+  h1,h2,h3,h4{font-family:"Helvetica Neue",Arial,sans-serif;line-height:1.25;color:var(--ink)}
+  h2{font-size:1.9rem;margin:0 0 .3em;letter-spacing:-.01em}
+  h3{font-size:1.2rem;margin:1.8em 0 .4em}
+  h4{font-size:1rem;margin:1.4em 0 .3em;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+  p{margin:.6em 0 .9em;text-align:justify;hyphens:auto}
+  .kicker{font-family:"Helvetica Neue",Arial,sans-serif;text-transform:uppercase;letter-spacing:.2em;font-size:.75rem;color:var(--gold);font-weight:700}
+  .chapter-head{border-bottom:2px solid var(--ink);padding-bottom:14px;margin-bottom:24px}
+  .lead{font-size:1.1rem;color:#2b2f36;font-style:italic}
+  ul,ol{padding-left:1.3em} li{margin:.3em 0}
+  .box{border-left:4px solid var(--gold);background:var(--soft);padding:14px 18px;margin:1.2em 0;border-radius:0 6px 6px 0}
+  .box.rule{border-color:var(--blue);background:#eef3fa}
+  .box.warn{border-color:var(--red);background:#fbefed}
+  .box.ok{border-color:var(--green);background:#ecf6f0}
+  .box b.t{display:block;font-family:"Helvetica Neue",Arial,sans-serif;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;margin-bottom:4px}
+  table{width:100%;border-collapse:collapse;margin:1em 0 1.4em;font-family:"Helvetica Neue",Arial,sans-serif;font-size:.88rem}
+  th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+  th{background:#20242b;color:#fff;font-weight:600}
+  tr:nth-child(even) td{background:#f6f4ef}
+  figure{margin:1.4em 0;text-align:center}
+  figure svg{width:100%;height:auto;background:#fff;border:1px solid var(--line);border-radius:6px}
+  figcaption{font-family:"Helvetica Neue",Arial,sans-serif;font-size:.8rem;color:var(--muted);margin-top:6px}
+  .formula{font-family:"Courier New",monospace;background:#20242b;color:#f3e9cf;padding:12px 16px;border-radius:6px;font-size:.92rem;margin:1em 0}
+  .check li{list-style:none;margin-left:-1.3em}
+  .check li::before{content:"☐  ";font-family:Arial}
+  .chapter{page-break-before:always}
+  /* Cover */
+  .cover{min-height:1000px;display:flex;flex-direction:column;justify-content:space-between;background:#121418;color:#f5f1e6;padding:90px 84px}
+  .cover h1{color:#f5f1e6;font-size:3.4rem;margin:.2em 0 .1em;letter-spacing:-.02em}
+  .cover .sub{font-size:1.35rem;color:#d8c9a3;font-style:italic}
+  .cover .meta{font-family:"Helvetica Neue",Arial,sans-serif;font-size:.85rem;color:#9aa0a9;letter-spacing:.08em}
+  .cover .rule-line{height:3px;width:120px;background:var(--gold);margin:28px 0}
+  .toc ol{counter-reset:item;padding:0}
+  .toc li{list-style:none;display:flex;justify-content:space-between;border-bottom:1px dotted #bbb;padding:6px 0;font-family:"Helvetica Neue",Arial,sans-serif}
+  .toc li span:first-child b{color:var(--gold);margin-right:10px}
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+  .small{font-size:.85rem;color:var(--muted)}
+  @media print{
+    body{background:#fff}
+    .page{box-shadow:none;margin:0;max-width:none;padding:0 6mm;background:#fff}
+    .cover{background:#121418;height:296mm;min-height:0;padding:28mm 22mm;page-break-after:always;overflow:hidden}
+    .cover svg{max-width:420px!important}
+    .toc li{padding:4px 0}
+    .toc{page-break-before:always}
+    figure,table,.box,.formula{page-break-inside:avoid}
+    h3,h4{page-break-after:avoid}
+  }
+  @page{size:A4;margin:18mm 16mm 20mm}
+  @page :first{margin:0}
+  @media (max-width:700px){.page{padding:36px 22px}.two{grid-template-columns:1fr}.cover h1{font-size:2.4rem}}
+</style>
+</head>
+<body>
+
+<!-- ===================== KOPERTINA ===================== -->
+<section class="page cover">
+  <div>
+    <div class="kicker" style="color:#d8b46a">Libër udhëzues profesional</div>
+    <h1>Candle Range Theory</h1>
+    <div class="sub">Tregtimi me CRT sipas qasjes së Romeo TPT —<br>nga qiriri i parë deri te plani i plotë i tregtimit</div>
+    <div class="rule-line"></div>
+    <p style="color:#c9c3b4;max-width:520px;text-align:left">Një manual i strukturuar për të kuptuar se si çdo qiri është një range likuiditeti, si ta lexosh modelin me tre qirinj, si ta lidhësh kohën e lartë me atë të ulët dhe si ta tregtosh me disiplinë dhe menaxhim profesional të riskut.</p>
+  </div>
+  <svg viewBox="0 0 520 220" style="max-width:520px;background:transparent;border:none">
+    <line x1="20" y1="50" x2="500" y2="50" stroke="#d8b46a" stroke-dasharray="6 6" stroke-width="1.5"/>
+    <line x1="20" y1="180" x2="500" y2="180" stroke="#d8b46a" stroke-dasharray="6 6" stroke-width="1.5"/>
+    <line x1="120" y1="50" x2="120" y2="180" stroke="#3fbf86" stroke-width="2"/><rect x="100" y="70" width="40" height="95" fill="#3fbf86"/>
+    <line x1="250" y1="15" x2="250" y2="120" stroke="#e05a4a" stroke-width="2"/><rect x="230" y="75" width="40" height="30" fill="#e05a4a"/>
+    <line x1="380" y1="95" x2="380" y2="200" stroke="#e05a4a" stroke-width="2"/><rect x="360" y="105" width="40" height="80" fill="#e05a4a"/>
+    <text x="505" y="45" fill="#d8b46a" font-family="Arial" font-size="12" text-anchor="end">CRT HIGH</text>
+    <text x="505" y="197" fill="#d8b46a" font-family="Arial" font-size="12" text-anchor="end">CRT LOW</text>
+  </svg>
+  <div class="meta">EDICIONI I PARË · 2026<br>Material edukativ i pavarur · Nuk është këshillë financiare</div>
+</section>
+
+<!-- ===================== PARATHËNIE + PËRMBAJTJA ===================== -->
+<section class="page">
+  <div class="chapter-head"><div class="kicker">Para se të fillosh</div><h2>Parathënie</h2></div>
+  <p>Shumica e traderëve të rinj e humbasin kohën duke kërkuar indikatorin e përsosur. Candle Range Theory (CRT) bën të kundërtën: i heq pothuajse të gjitha mjetet nga grafiku dhe të kërkon të shohësh vetëm gjënë më themelore që ekziston në treg — <b>qiririn</b>. Çdo qiri ka një maksimum (high), një minimum (low), një hapje dhe një mbyllje. Mbi atë maksimum dhe nën atë minimum grumbullohen urdhrat stop dhe urdhrat në pritje. Pra, çdo qiri është në vetvete një <b>range likuiditeti</b>.</p>
+  <p>Ky koncept është popullarizuar gjerësisht në komunitetin e tregtimit nga Romeo (TPT), i cili e ka bërë CRT-në një nga modelet më të diskutuara të “price action”-it institucional. Ky libër është një <b>udhëzues i pavarur edukativ</b>, i shkruar në shqip, që i shpjegon këto parime në mënyrë të strukturuar, me diagrame, rregulla, lista kontrolli dhe shembuj. Ai nuk është material zyrtar i Romeo TPT dhe nuk ka lidhje me të; qëllimi është të të japë një bazë të qartë për të studiuar dhe testuar modelin vetë.</p>
+  <div class="box warn"><b class="t">Paralajmërim rreziku</b>Tregtimi i forex-it, indekseve, kriptovalutave dhe instrumenteve me levë mbart rrezik të lartë humbjeje. Asnjë model, përfshirë CRT-në, nuk fiton në çdo tregti. Përmbajtja e këtij libri është vetëm për qëllime edukative dhe nuk përbën këshillë financiare. Testo gjithçka në llogari demo përpara se të rrezikosh para reale.</div>
+
+  <div class="toc" style="margin-top:36px">
+    <h3>Përmbajtja</h3>
+    <ol>
+      <li><span><b>01</b>Anatomia e qiririt dhe range-i</span></li>
+      <li><span><b>02</b>Likuiditeti: karburanti i tregut</span></li>
+      <li><span><b>03</b>Modeli CRT me tre qirinj</span></li>
+      <li><span><b>04</b>Llojet e CRT-së</span></li>
+      <li><span><b>05</b>Përputhja e kornizave kohore</span></li>
+      <li><span><b>06</b>Kohët kyçe dhe seancat</span></li>
+      <li><span><b>07</b>Nivelet kyçe: ku CRT ka vlerë</span></li>
+      <li><span><b>08</b>Modelet e hyrjes në kohën e ulët</span></li>
+      <li><span><b>09</b>Stop loss, objektivat dhe menaxhimi i tregtisë</span></li>
+      <li><span><b>10</b>Menaxhimi i riskut</span></li>
+      <li><span><b>11</b>Psikologjia e traderit CRT</span></li>
+      <li><span><b>12</b>Plani i tregtimit dhe lista kontrolli</span></li>
+      <li><span><b>13</b>Shembuj të zbërthyer hap pas hapi</span></li>
+      <li><span><b>14</b>Gabimet më të shpeshta</span></li>
+      <li><span><b>15</b>Backtesting dhe ditari i tregtimit</span></li>
+      <li><span><b>16</b>Fjalori i termave</span></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ===================== KAPITULLI 1 ===================== -->
+<section class="page chapter">
+  <div class="chapter-head"><div class="kicker">Kapitulli 01</div><h2>Anatomia e qiririt dhe range-i</h2></div>
+  <p class="lead">Para se të kuptosh CRT-në, duhet ta shohësh qiririn jo si një vizatim ngjyrash, por si një përmbledhje të një beteje mes blerësve dhe shitësve brenda një periudhe kohe.</p>
+  <h3>1.1 Katër çmimet e qiririt (OHLC)</h3>
+  <ul>
+    <li><b>Open (Hapja)</b> – çmimi në momentin kur fillon periudha.</li>
+    <li><b>High (Maksimumi)</b> – çmimi më i lartë i arritur gjatë periudhës.</li>
+    <li><b>Low (Minimumi)</b> – çmimi më i ulët i arritur gjatë periudhës.</li>
+    <li><b>Close (Mbyllja)</b> – çmimi në momentin kur periudha përfundon.</li>
+  </ul>
+  <p>Trupi i qiririt (body) është distanca mes hapjes dhe mbylljes. Hijet (wicks) janë pjesët jashtë trupit deri te maksimumi dhe minimumi. Në CRT, <b>hijet janë po aq të rëndësishme sa trupi</b>, sepse ato tregojnë ku çmimi u shty, mori likuiditet dhe u refuzua.</p>
+
+  <h3>1.2 Range-i i qiririt</h3>
+  <p>Range-i është distanca e plotë nga maksimumi te minimumi. Në CRT, çdo qiri i kohës së lartë (p.sh. ditor, 4-orësh) trajtohet si një <b>kuti</b> me tre nivele kryesore:</p>
+  <table>
+    <tr><th>Niveli</th><th>Emri në CRT</th><th>Roli</th></tr>
+    <tr><td>Maksimumi</td><td>CRT High</td><td>Zonë likuiditeti sipër (buy-side liquidity)</td></tr>
+    <tr><td>50% e range-it</td><td>Equilibrium (EQ)</td><td>Ndarja mes zonës “premium” dhe “discount”, objektiv i parë</td></tr>
+    <tr><td>Minimumi</td><td>CRT Low</td><td>Zonë likuiditeti poshtë (sell-side liquidity)</td></tr>
+  </table>
+  <figure>
+    <svg viewBox="0 0 520 260">
+      <rect x="150" y="40" width="220" height="180" fill="#f6f4ef" stroke="#bbb"/>
+      <line x1="260" y1="40" x2="260" y2="220" stroke="#1f8a5b" stroke-width="3"/>
+      <rect x="235" y="70" width="50" height="120" fill="#1f8a5b"/>
+      <line x1="60" y1="40" x2="470" y2="40" stroke="#2b5c9e" stroke-dasharray="6 5"/>
+      <line x1="60" y1="130" x2="470" y2="130" stroke="#b08a3e" stroke-dasharray="3 4"/>
+      <line x1="60" y1="220" x2="470" y2="220" stroke="#2b5c9e" stroke-dasharray="6 5"/>
+      <g font-family="Arial" font-size="12">
+        <text x="65" y="34" fill="#2b5c9e">CRT HIGH – maksimumi</text>
+        <text x="65" y="124" fill="#b08a3e">EQ 50% – equilibrium</text>
+        <text x="65" y="238" fill="#2b5c9e">CRT LOW – minimumi</text>
+        <text x="300" y="75" fill="#333">Close</text><text x="300" y="192" fill="#333">Open</text>
+        <text x="385" y="90" fill="#777">Zona Premium</text><text x="385" y="185" fill="#777">Zona Discount</text>
+      </g>
+    </svg>
+    <figcaption>Figura 1 – Çdo qiri i kohës së lartë është një range me maksimum, minimum dhe 50%.</figcaption>
+  </figure>
+
+  <h3>1.3 Pse qiriri dhe jo indikatori?</h3>
+  <p>Indikatorët llogariten nga çmimi dhe vijnë gjithmonë me vonesë. Qiriri është vetë çmimi. Kur e lexon qiririn si range, nuk pyet “a është RSI mbi 70?”, por “ku ndodhet likuiditeti dhe a është marrë ai?”. Kjo është pyetja që lëviz tregun.</p>
+  <div class="box rule"><b class="t">Parimi themelor</b>Çdo qiri krijon një range. Çmimi në të ardhmen do të kërkojë likuiditetin mbi maksimumin ose nën minimumin e këtij range-i. CRT na mëson të parashikojmë <i>cilën anë</i> dhe të tregtojmë lëvizjen drejt anës tjetër.</div>
+</section>
+
+<!-- ===================== KAPITULLI 2 ===================== -->
+<section class="page chapter">
+  <div class="chapter-head"><div class="kicker">Kapitulli 02</div><h2>Likuiditeti: karburanti i tregut</h2></div>
+  <p class="lead">Tregu lëviz atje ku ka urdhra. Pa likuiditet, pjesëmarrësit e mëdhenj nuk mund të hyjnë ose të dalin nga pozicionet e tyre.</p>
+  <h3>2.1 Çfarë është likuiditeti?</h3>
+  <p>Likuiditeti janë urdhrat që presin të ekzekutohen: stop loss-et e traderëve, urdhrat “buy stop” të atyre që duan të blejnë në thyerje, urdhrat “sell stop” të atyre që duan të shesin në thyerje. Këta urdhra grumbullohen në vende të parashikueshme:</p>
+  <ul>
+    <li>Mbi maksimumet e mëparshme (Buy-Side Liquidity – BSL)</li>
+    <li>Nën minimumet e mëparshme (Sell-Side Liquidity – SSL)</li>
+    <li>Mbi/nën maksimumet dhe minimumet e barabarta (equal highs / equal lows)</li>
+    <li>Te maksimumi/minimumi i ditës, javës ose muajit të kaluar</li>
+    <li>Te maksimumet/minimumet e seancave (Azia, Londra, New York)</li>
+  </ul>
+  <h3>2.2 Marrja e likuiditetit (Sweep)</h3>
+  <p>Një <b>sweep</b> ndodh kur çmimi kalon përtej një maksimumi ose minimumi, aktivizon urdhrat që ndodhen aty dhe më pas kthehet mbrapsht. Në grafik, kjo zakonisht duket si një hije e gjatë përtej nivelit, me mbyllje brenda range-it të mëparshëm.</p>
+  <div class="two">
+    <div class="box ok"><b class="t">Sweep (refuzim)</b>Çmimi kalon nivelin me hije, por <b>mbyll brenda</b> range-it. Sinjal që likuiditeti u mor dhe lëvizja mund të kthehet.</div>
+    <div class="box warn"><b class="t">Thyerje (breakout)</b>Çmimi kalon nivelin dhe <b>mbyll jashtë</b> me trup të fortë. Range-i është pranuar; CRT në atë drejtim zakonisht nuk është i vlefshëm.</div>
+  </div>
+  <h3>2.3 Ideja e “Turtle Soup”</h3>
+  <p>Turtle Soup është emri që përdoret për një thyerje të rreme: tregu duket sikur po thyen një maksimum ose minimum, traderët e thyerjeve hyjnë, stop-et aktivizohen, dhe pastaj çmimi kthehet fort në drejtimin e kundërt. Modeli CRT është, në thelb, një <b>Turtle Soup i parë në një kohë më të lartë</b>: qiriri i dytë bën thyerjen e rreme të qiririt të parë.</p>
+  <h3>2.4 Likuiditeti i brendshëm dhe i jashtëm</h3>
+  <p><b>Likuiditeti i jashtëm</b> ndodhet te maksimumi dhe minimumi i range-it. <b>Likuiditeti i brendshëm</b> ndodhet brenda tij: boshllëqe të çmimit (Fair Value Gaps), order block-e dhe nivele të ndërmjetme. Tregu zakonisht lëviz nga njëri te tjetri: merr likuiditet të jashtëm, rikthehet te i brendshmi, pastaj synon likuiditetin e jashtëm në anën tjetër. CRT e shfrytëzon pikërisht këtë ritëm.</p>
+</section>
+
+<!-- ===================== KAPITULLI 3 ===================== -->
+<section class="page chapter">
+  <div class="chapter-head"><div class="kicker">Kapitulli 03</div><h2>Modeli CRT me tre qirinj</h2></div>
+  <p class="lead">Zemra e Candle Range Theory është një sekuencë e thjeshtë: Range → Manipulim → Distribuim.</p>
+  <h3>3.1 Tre fazat</h3>
+  <table>
+    <tr><th>Qiriri</th><th>Faza</th><th>Çfarë ndodh</th></tr>
+    <tr><td><b>Qiriri 1</b></td><td>Range (Akumulim)</td><td>Krijon maksimumin dhe minimumin që do të shërbejnë si referencë. Ky është “qiriri CRT”.</td></tr>
+    <tr><td><b>Qiriri 2</b></td><td>Manipulim</td><td>Kalon maksimumin ose minimumin e qiririt 1 (merr likuiditet) dhe <b>mbyll përsëri brenda range-it</b> të qiririt 1.</td></tr>
+    <tr><td><b>Qiriri 3</b></td><td>Distribuim (Ekspansion)</td><td>Lëviz drejt anës së kundërt të range-it të qiririt 1. Këtu ndodh fitimi.</td></tr>
+  </table>
+  <p>Kjo sekuencë lidhet ngushtë me konceptin e njohur si <b>AMD</b> (Accumulation – Manipulation – Distribution) ose “Power of Three”. Dallimi është se CRT e shikon këtë proces <b>në nivel qirinjsh të kohës së lartë</b>, gjë që e bën shumë të qartë dhe objektiv.</p>
+
+  <figure>
+    <svg viewBox="0 0 540 300">
+      <line x1="30" y1="60" x2="520" y2="60" stroke="#2b5c9e" stroke-dasharray="6 5"/>
+      <line x1="30" y1="140" x2="520" y2="140" stroke="#b08a3e" stroke-dasharray="3 4"/>
+      <line x1="30" y1="220" x2="520" y2="220" stroke="#2b5c9e" stroke-dasharray="6 5"/>
+      <!-- C1 bullish -->
+      <line x1="120" y1="60" x2="120" y2="220" stroke="#1f8a5b" stroke-width="3"/><rect x="95" y="80" width="50" height="110" fill="#1f8a5b"/>
+      <!-- C2 bearish sweep high -->
+      <line x1="240" y1="28" x2="240" y2="140" stroke="#c0392b" stroke-width="3"/><rect x="215" y="88" width="50" height="32" fill="#c0392b"/>
+      <!-- C3 bearish expansion -->
+      <line x1="360" y1="110" x2="360" y2="238" stroke="#c0392b" stroke-width="3"/><rect x="335" y="120" width="50" height="106" fill="#c0392b"/>
+      <circle cx="240" cy="40" r="16" fill="none" stroke="#c0392b" stroke-width="1.5"/>
+      <path d="M400 130 L460 214" stroke="#333" stroke-width="1.5" marker-end="url(#a)"/>
+      <defs><marker id="a" markerWidth="10" markerHeight="10" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#333"/></marker></defs>
+      <g font-family="Arial" font-size="12">
+        <text x="35" y="54" fill="#2b5c9e">CRT HIGH</text><text x="35" y="134" fill="#b08a3e">EQ 50%</text><text x="35" y="214" fill="#2b5c9e">CRT LOW = Objektivi</text>
+        <text x="262" y="34" fill="#c0392b">Sweep i BSL</text>
+        <text x="120" y="270" text-anchor="middle" font-weight="bold">1. Range</text>
+        <text x="240" y="270" text-anchor="middle" font-weight="bold">2. Manipulim</text>
+        <text x="360" y="270" text-anchor="middle" font-weight="bold">3. Distribuim</text>
+        <text x="240" y="288" text-anchor="middle" fill="#777">mbyll brenda range-it</text>
+      </g>
+    </svg>
+    <figcaption>Figura 2 – CRT Bearish: qiriri 2 merr maksimumin e qiririt 1, mbyll brenda, qiriri 3 synon minimumin.</figcaption>
+  </figure>
+
+  <figure>
+    <svg viewBox="0 0 540 300">
+      <line x1="30" y1="60" x2="520" y2="60" stroke="#2b5c9e" stroke-dasharray="6 5"/>
+      <line x1="30" y1="140" x2="520" y2="140" stroke="#b08a3e" stroke-dasharray="3 4"/>
+      <line x1="30" y1="220" x2="520" y2="220" stroke="#2b5c9e" stroke-dasharray="6 5"/>
+      <line x1="120" y1="60" x2="120" y2="220" stroke="#c0392b" stroke-width="3"/><rect x="95" y="90" width="50" height="110" fill="#c0392b"/>
+      <line x1="240" y1="140" x2="240" y2="252" stroke="#1f8a5b" stroke-width="3"/><rect x="215" y="160" width="50" height="32" fill="#1f8a5b"/>
+      <line x1="360" y1="42" x2="360" y2="170" stroke="#1f8a5b" stroke-width="3"/><rect x="335" y="54" width="50" height="106" fill="#1f8a5b"/>
+      <circle cx="240" cy="240" r="16" fill="none" stroke="#1f8a5b" stroke-width="1.5"/>
+      <path d="M400 150 L460 70" stroke="#333" stroke-width="1.5" marker-end="url(#a2)"/>
+      <defs><marker id="a2" markerWidth="10" markerHeight="10" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#333"/></marker></defs>
+      <g font-family="Arial" font-size="12">
+        <text x="35" y="54" fill="#2b5c9e">CRT HIGH = Objektivi</text><text x="35" y="134" fill="#b08a3e">EQ 50%</text><text x="35" y="214" fill="#2b5c9e">CRT LOW</text>
+        <text x="262" y="262" fill="#1f8a5b">Sweep i SSL</text>
+        <text x="120" y="285" text-anchor="middle" font-weight="bold">1. Range</text>
+        <text x="240" y="285" text-anchor="middle" font-weight="bold">2. Manipulim</text>
+        <text x="360" y="285" text-anchor="middle" font-weight="bold">3. Distribuim</text>
+      </g>
+    </svg>
+    <figcaption>Figura 3 – CRT Bullish: qiriri 2 merr minimumin e qiririt 1, mbyll brenda, qiriri 3 synon maksimumin.</figcaption>
+  </figure>
+
+  <h3>3.2 Rregullat e vlefshmërisë</h3>
+  <ol>
+    <li>Qiriri 2 duhet të <b>kalojë</b> maksimumin ose minimumin e qiririt 1 (sweep i vërtetë, jo vetëm prekje).</li>
+    <li>Qiriri 2 duhet të <b>mbyllë brenda</b> range-it të qiririt 1. Nëse mbyll jashtë, kemi thyerje, jo manipulim.</li>
+    <li>Objektivi kryesor është <b>ana e kundërt</b> e range-it të qiririt 1; objektivi i parë i ndërmjetëm është <b>50%</b>.</li>
+    <li>Sa më i qartë dhe i pastër qiriri 1 (range i dukshëm, jo qiri i vogël doji pa kuptim), aq më i besueshëm modeli.</li>
+    <li>CRT ka vlerë më të madhe kur qiriri 2 e bën sweep-in <b>në një nivel kyç</b> të kohës më të lartë (kapitulli 7).</li>
+  </ol>
+  <div class="box"><b class="t">Shënim praktik</b>Nuk ke nevojë të presësh që qiriri 2 të mbyllet për të vepruar. Traderët e avancuar hyjnë <i>brenda</i> qiririt 2, në kohën e ulët, kur shohin që sweep-i u refuzua. Mbyllja e qiririt 2 brenda range-it është konfirmimi përfundimtar; hyrja në kohën e ulët është mënyra për të marrë çmim më të mirë.</div>
+</section>
+
+<!-- ===================== KAPITULLI 4 ===================== -->
+<section class="page chapter">
+  <div class="chapter-head"><div class="kicker">Kapitulli 04</div><h2>Llojet e CRT-së</h2></div>
+  <h3>4.1 CRT klasik (tre qirinj)</h3>
+  <p>Ky është modeli i kapitullit 3: qiriri 1 range, qiriri 2 sweep dhe mbyllje brenda, qiriri 3 ekspansion. Është forma më e pastër dhe ajo që duhet mësuar e para.</p>
+  <h3>4.2 CRT me dy qirinj</h3>
+  <p>Ndonjëherë qiriri 2 bën gjithçka vetë: merr likuiditetin në njërën anë dhe brenda të njëjtit qiri lëviz deri në anën tjetër të range-it të qiririt 1. Në këtë rast, manipulimi dhe distribuimi ndodhin në një qiri të vetëm. Në kohën e ulët, ky është ende i njëjti proces; thjesht ndodh më shpejt.</p>
+  <h3>4.3 CRT me shumë qirinj (Multi-Candle)</h3>
+  <p>Range-i nuk duhet të jetë gjithmonë një qiri i vetëm. Disa qirinj radhazi mund të formojnë një range të përbashkët. Maksimumi më i lartë dhe minimumi më i ulët i grupit formojnë “CRT High” dhe “CRT Low”. Rregullat mbeten të njëjta: sweep i njërës anë, mbyllje brenda, synim i anës tjetër.</p>
+  <h3>4.4 Inside Bar CRT</h3>
+  <p>Kur pas qiririt 1 vijnë një ose më shumë qirinj që qëndrojnë plotësisht <b>brenda</b> range-it të tij (inside bars), tregu po komprimohet. Likuiditeti grumbullohet në të dyja anët. Qiriri që më në fund del me hije jashtë range-it dhe mbyll brenda është qiriri i manipulimit.</p>
+  <figure>
+    <svg viewBox="0 0 540 270">
+      <line x1="30" y1="50" x2="520" y2="50" stroke="#2b5c9e" stroke-dasharray="6 5"/>
+      <line x1="30" y1="210" x2="520" y2="210" stroke="#2b5c9e" stroke-dasharray="6 5"/>
+      <line x1="90" y1="50" x2="90" y2="210" stroke="#1f8a5b" stroke-width="3"/><rect x="70" y="70" width="40" height="120" fill="#1f8a5b"/>
+      <line x1="160" y1="80" x2="160" y2="175" stroke="#c0392b" stroke-width="3"/><rect x="142" y="95" width="36" height="55" fill="#c0392b"/>
+      <line x1="225" y1="100" x2="225" y2="170" stroke="#1f8a5b" stroke-width="3"/><rect x="207" y="115" width="36" height="35" fill="#1f8a5b"/>
+      <line x1="290" y1="95" x2="290" y2="160" stroke="#c0392b" stroke-width="3"/><rect x="272" y="110" width="36" height="30" fill="#c0392b"/>
+      <line x1="360" y1="105" x2="360" y2="235" stroke="#1f8a5b" stroke-width="3"/><rect x="340" y="120" width="40" height="30" fill="#1f8a5b"/>
+      <line x1="440" y1="35" x2="440" y2="130" stroke="#1f8a5b" stroke-width="3"/><rect x="420" y="45" width="40" height="75" fill="#1f8a5b"/>
+      <rect x="135" y="75" width="185" height="105" fill="none" stroke="#b08a3e" stroke-dasharray="4 4"/>
+      <g font-family="Arial" font-size="12">
+        <text x="35" y="44" fill="#2b5c9e">CRT HIGH</text><text x="35" y="228" fill="#2b5c9e">CRT LOW</text>
+        <text x="228" y="196" text-anchor="middle" fill="#b08a3e">Inside bars – komprimim</text>
+        <text x="360" y="252" text-anchor="middle" fill="#1f8a5b">Sweep + mbyllje brenda</text>
+        <text x="90" y="252" text-anchor="middle" font-weight="bold">Qiriri 1</text>
+      </g>
+    </svg>
+    <figcaption>Figura 4 – Inside Bar CRT: komprimimi brenda qiririt 1, sweep-i i minimumit dhe ekspansioni drejt maksimumit.</figcaption>
+  </figure>
+  <h3>4.5 CRT në vazhdim të trendit kundrejt atij në kthesë</h3>
+  <table>
+    <tr><th>Tipi</th><th>Përshkrimi</th><th>Kur preferohet</th></tr>
+    <tr><td>Në drejtim të trendit</td><td>Në trend rritës, kërkon sweep të minimumit të qiririt 1 dhe synon maksimumin.</td><td>Më i sigurt; probabilitet më i lartë. Ideal për fillestarët.</td></tr>
+    <tr><td>Kundër trendit (reversal)</td><td>Sweep i maksimumit në trend rritës, synim minimumi.</td><td>Vetëm kur sweep-i ndodh te një nivel kyç i fortë i kohës së lartë (p.sh. FVG javor, maksimumi i muajit).</td></tr>
+  </table>
+</section>
+
+<!-- ===================== KAPITULLI 5 ===================== -->
+<section class="page chapter">
+  <div class="chapter-head"><div class="kicker">Kapitulli 05</div><h2>Përputhja e kornizave kohore</h2></div>
+  <p class="lead">CRT-ja identifikohet në kohën e lartë (HTF) dhe ekzekutohet në kohën e ulët (LTF). Këto dy duhet të jenë në raport të arsyeshëm me njëra-tjetrën.</p>
+  <h3>5.1 Çiftet e rekomanduara</h3>
+  <table>
+    <tr><th>Qiriri CRT (HTF)</th><th>Koha e hyrjes (LTF)</th><th>Profili i traderit</th><th>Kohëzgjatja tipike</th></tr>
+    <tr><td>Mujor</td><td>Ditor / 4H</td><td>Position trader</td><td>Javë</td></tr>
+    <tr><td>Javor</td><td>4H / 1H</td><td>Swing trader</td><td>Disa ditë</td></tr>
+    <tr><td>Ditor</td><td>1H / 15m</td><td>Swing / intraday</td><td>1–3 ditë</td></tr>
+    <tr><td>4 orë</td><td>15m / 5m</td><td>Day trader</td><td>Disa orë</td></tr>
+    <tr><td>1 orë</td><td>5m / 1m</td><td>Scalper</td><td>Minuta deri në 1–2 orë</td></tr>
+  </table>
+  <div class="box rule"><b class="t">Rregulli i raportit</b>Koha e hyrjes duhet të jetë rreth 1/4 deri në 1/16 e kohës së qiririt CRT. Brenda një qiriri 4H ke 16 qirinj 15-minutësh: mjaftueshëm për të parë strukturën pa u humbur në zhurmë.</div>
+  <h3>5.2 Analiza nga lart poshtë</h3>
+  <ol>
+    <li><b>Kontekst (HTF+1)</b> – Një kohë mbi qiririn CRT: ku është trendi dhe cili është objektivi i madh i likuiditetit? (p.sh. për CRT ditor, shiko javorin.)</li>
+    <li><b>Qiriri CRT (HTF)</b> – Shëno maksimumin, minimumin dhe 50% të qiririt 1. Prit që qiriri 2 të bëjë sweep.</li>
+    <li><b>Ekzekutimi (LTF)</b> – Brenda qiririt 2, kërko modelin e hyrjes (kapitulli 8).</li>
+  </ol>
+  <figure>
+    <svg viewBox="0 0 560 280">
+      <text x="20" y="22" font-family="Arial" font-size="13" font-weight="bold">HTF (4H)</text>
+      <line x1="20" y1="60" x2="200" y2="60" stroke="#2b5c9e" stroke-dasharray="5 4"/>
+      <line x1="20" y1="200" x2="200" y2="200" stroke="#2b5c9e" stroke-dasharray="5 4"/>
+      <line x1="60" y1="60" x2="60" y2="200" stroke="#1f8a5b" stroke-width="3"/><rect x="45" y="80" width="30" height="95" fill="#1f8a5b"/>
+      <line x1="120" y1="35" x2="120" y2="130" stroke="#c0392b" stroke-width="3"/><rect x="105" y="85" width="30" height="25" fill="#c0392b"/>
+      <rect x="95" y="28" width="50" height="110" fill="none" stroke="#b08a3e" stroke-width="1.5"/>
+      <path d="M145 40 L280 40" stroke="#b08a3e" stroke-dasharray="3 3"/>
+      <text x="300" y="22" font-family="Arial" font-size="13" font-weight="bold">LTF (15m) brenda qiririt 2</text>
+      <line x1="290" y1="70" x2="550" y2="70" stroke="#2b5c9e" stroke-dasharray="5 4"/>
+      <polyline points="295,150 320,120 335,135 360,95 375,110 395,48 410,82 425,70 440,120 455,105 470,100 490,165 520,215" fill="none" stroke="#14161a" stroke-width="2"/>
+      <line x1="300" y1="135" x2="460" y2="135" stroke="#c0392b" stroke-dasharray="2 3"/>
+      <rect x="452" y="98" width="40" height="18" fill="#b08a3e" opacity=".25"/>
+      <g font-family="Arial" font-size="11">
+        <text x="395" y="40" text-anchor="middle" fill="#c0392b">Sweep</text>
+        <text x="545" y="64" text-anchor="end" fill="#2b5c9e">CRT HIGH (4H)</text>
+        <text x="300" y="150" fill="#c0392b">Minimumi i fundit</text>
+        <text x="445" y="152" fill="#c0392b">MSS ↓</text>
+        <text x="497" y="104" fill="#8a6a2a">FVG = hyrja</text>
+        <text x="525" y="232" text-anchor="end" fill="#333">Drejt 50% / CRT LOW</text>
+      </g>
+    </svg>
+    <figcaption>Figura 5 – Sweep-i në 4H shihet në 15m si: marrje e maksimumit → thyerje strukture (MSS) → rikthim në FVG → hyrje.</figcaption>
+  </figure>
+</section>
+
+<!-- ===================== KAPITULLI 6 ===================== -->
+<section class="page chapter">
+  <div class="chapter-head"><div class="kicker">Kapitulli 06</div><h2>Kohët kyçe dhe seancat</h2></div>
+  <p class="lead">Në CRT, <b>koha</b> është po aq e rëndësishme sa çmimi. Jo çdo qiri 4H ka të njëjtën peshë.</p>
+  <h3>6.1 Qirinjtë 4-orësh në orarin e New York-ut</h3>
+  <p>Në shumicën e platformave, kur grafiku vendoset në orën e New York-ut (UTC-5 në dimër, UTC-4 në verë), qirinjtë 4H hapen në: <b>01:00, 05:00, 09:00, 13:00, 17:00 dhe 21:00</b>. Në komunitetin CRT, tre prej tyre konsiderohen veçanërisht të rëndësishëm:</p>
+  <table>
+    <tr><th>Qiriri 4H (ora NY)</th><th>Çfarë mbulon</th><th>Përse ka rëndësi</th></tr>
+    <tr><td><b>01:00 – 05:00</b></td><td>Fundi i Azisë dhe hapja e Londrës</td><td>Shpesh krijon ose merr range-in e Azisë; manipulimi i Londrës ndodh këtu.</td></tr>
+    <tr><td><b>05:00 – 09:00</b></td><td>Seanca e Londrës</td><td>Lëvizja kryesore e Londrës; shpesh vendos maksimumin ose minimumin e ditës.</td></tr>
+    <tr><td><b>09:00 – 13:00</b></td><td>Hapja e New York-ut dhe mbivendosja me Londrën</td><td>Volumi më i lartë i ditës; shpesh qiriri i distribuimit ose i kthesës.</td></tr>
+  </table>
+  <p>Logjika: një qiri i rëndësishëm (p.sh. 01:00) krijon range-in; qiriri pasues (05:00) e manipulon; qiriri i tretë (09:00) bën ekspansionin. Kur kjo sekuencë përputhet me drejtimin ditor, ke një nga setup-et më të pastra të CRT-së.</p>
+  <div class="box"><b class="t">Ora e Shqipërisë / Kosovës</b>Ora qendrore evropiane (CET) është zakonisht 6 orë përpara New York-ut. Pra 01:00 NY = 07:00 CET, 05:00 NY = 11:00 CET, 09:00 NY = 15:00 CET. Kujdes: SHBA dhe Evropa ndryshojnë orën verore në data të ndryshme, prandaj për disa javë në mars dhe tetor/nëntor diferenca bëhet 5 orë. Vendose grafikun gjithmonë në orën e New York-ut për të shmangur gabimet.</div>
+  <h3>6.2 Killzones (dritaret e aktivitetit)</h3>
+  <table>
+    <tr><th>Dritarja</th><th>Ora NY</th><th>Ora CET (zakonisht)</th></tr>
+    <tr><td>Asia</td><td>20:00 – 00:00</td><td>02:00 – 06:00</td></tr>
+    <tr><td>London Open</td><td>02:00 – 05:00</td><td>08:00 – 11:00</td></tr>
+    <tr><td>New York AM</td><td>07:00 – 10:00 (indekset 09:30 – 11:00)</td><td>13:00 – 16:00</td></tr>
+    <tr><td>London Close</td><td>10:00 – 12:00</td><td>16:00 – 18:00</td></tr>
+  </table>
+  <h3>6.3 Qirinjtë ditorë, javorë dhe mujorë</h3>
+  <p>Qiriri ditor në forex fillon zakonisht në 17:00 (ora NY). Për CRT ditor, e hëna shpesh krijon range-in, e marta ose e mërkura bëjnë manipulimin dhe pjesa tjetër e javës bën ekspansionin. Në kohët javore dhe mujore logjika është identike: vetëm shkalla ndryshon.</p>
+  <div class="box warn"><b class="t">Lajmet ekonomike</b>Publikime si NFP, CPI, FOMC mund të krijojnë sweep-e të forta që duken si CRT, por që mund të vazhdojnë pa kthim. Kontrollo kalendarin ekonomik çdo mëngjes dhe shmang hyrjet në minutat para publikimeve me ndikim të lartë.</div>
+</section>
+
+<!-- ===================== KAPITULLI 7 ===================== -->
+<section class="page chapter">
+  <div class="chapter-head"><div class="kicker">Kapitulli 07</div><h2>Nivelet kyçe: ku CRT ka vlerë</h2></div>
+  <p class="lead">Një CRT në mes të askundit është zhurmë. Një CRT që merr likuiditet te një nivel kyç i kohës më të lartë është një setup.</p>
+  <h3>7.1 Çfarë quhet nivel kyç (Key Level)</h3>
+  <ul>
+    <li><b>Maksimumet/minimumet e mëparshme</b> – i ditës (PDH/PDL), i javës (PWH/PWL), i muajit (PMH/PML).</li>
+    <li><b>Fair Value Gap (FVG)</b> – boshllëk mes hijes së qiririt 1 dhe hijes së qiririt 3 në një lëvizje të fortë; çmimi shpesh rikthehet për ta “mbushur”.</li>
+    <li><b>Order Block (OB)</b> – qiriri i fundit i kundërt para një lëvizjeje impulsive që thyen strukturën.</li>
+    <li><b>Breaker Block</b> – një order block i dështuar që, pasi thyhet, ndryshon rolin.</li>
+    <li><b>Equal highs / equal lows</b> – maksimume ose minimume pothuajse të barabarta: magnet i qartë likuiditeti.</li>
+    <li><b>Range-i i seancave</b> – maksimumi dhe minimumi i Azisë ose i Londrës.</li>
+  </ul>
+  <h3>7.2 Kombinimi CRT + Nivel kyç</h3>
+  <p>Setup-i ideal: qiriri 2 bën sweep të qiririt 1 <b>dhe njëkohësisht</b> prek një nivel kyç të kohës më të lartë. Për shembull, në një CRT 4H bearish, hija e qiririt 2 hyn në një FVG ditor bearish ose merr maksimumin e djeshëm (PDH). Kjo do të thotë që likuiditeti merret në dy shkallë kohore në të njëjtin moment.</p>
+  <table>
+    <tr><th>Qiriri CRT</th><th>Nivelet kyçe për t’u kontrolluar</th></tr>
+    <tr><td>4H</td><td>FVG/OB ditor, PDH/PDL, maksimumi/minimumi i Londrës ose Azisë</td></tr>
+    <tr><td>Ditor</td><td>FVG/OB javor, PWH/PWL, equal highs/lows ditore</td></tr>
+    <tr><td>Javor</td><td>FVG/OB mujor, PMH/PML, nivele vjetore</td></tr>
+  </table>
+  <h3>7.3 Premium dhe Discount</h3>
+  <p>Merr range-in e trendit aktual të kohës së lartë dhe ndaje në mes. Blerjet kanë probabilitet më të mirë kur ndodhen në gjysmën e poshtme (discount); shitjet në gjysmën e sipërme (premium). Një CRT bullish që ndodh thellë në discount, pas sweep-it të një minimumi kyç, është shumë më cilësor se një CRT bullish në premium.</p>
+  <div class="box ok"><b class="t">Rregull i artë</b>Bias-i (drejtimi) vjen nga koha e lartë dhe nivelet kyçe. CRT të tregon <i>kur</i>. Modeli i LTF të tregon <i>ku saktësisht</i> të hysh.</div>
+</section>
+
+<!-- ===================== KAPITULLI 8 ===================== -->
+<section class="page chapter">
+  <div class="chapter-head"><div class="kicker">Kapitulli 08</div><h2>Modelet e hyrjes në kohën e ulët</h2></div>
+  <p class="lead">Pasi qiriri 2 i HTF ka marrë likuiditet, kalon në kohën e ulët dhe pret konfirmim. Kurrë mos hyj thjesht sepse çmimi preku nivelin.</p>
+  <h3>8.1 Hyrja me Market Structure Shift (MSS) + FVG</h3>
+  <ol>
+    <li>Në LTF, çmimi merr CRT High (ose CRT Low) të HTF.</li>
+    <li>Çmimi thyen me trup qiriri minimumin e fundit që krijoi sweep-in (për shitje) – kjo është <b>MSS</b>.</li>
+    <li>Lëvizja e thyerjes lë një <b>FVG</b>.</li>
+    <li>Vendos urdhër limit te FVG (ose te 50% e tij). Stop mbi maksimumin e sweep-it.</li>
+  </ol>
+  <h3>8.2 Hyrja me CISD (Change in State of Delivery)</h3>
+  <p>CISD ndodh kur çmimi mbyll përtej hapjes së serisë së qirinjve që e shtynë drejt sweep-it. Për shembull, pas disa qirinjsh rritës që marrin maksimumin, një qiri mbyll nën hapjen e qiririt të parë rritës të asaj serie. Ky është sinjal i hershëm që “dorëzimi” i çmimit ka ndryshuar drejtim. Është më i shpejtë se MSS-ja, por jep më shumë sinjale të rreme.</p>
+  <h3>8.3 Hyrja me Order Block</h3>
+  <p>Pas MSS-së, identifiko qiririn e fundit të kundërt para lëvizjes që theu strukturën. Hyrja vendoset te trupi i tij ose te 50% e tij, me stop përtej hijes së tij ose përtej sweep-it.</p>
+  <h3>8.4 Hyrja agresive në Turtle Soup</h3>
+  <p>Traderët me përvojë hyjnë direkt sapo qiriri i LTF mbyll përsëri brenda range-it pas sweep-it, pa pritur MSS. Stop-i është shumë i vogël (mbi hijen e sweep-it), por përqindja e humbjeve është më e lartë. Përdore vetëm kur nivelet kyçe dhe koha janë të përsosura.</p>
+  <table>
+    <tr><th>Modeli</th><th>Shpejtësia</th><th>Saktësia</th><th>R:R tipik</th></tr>
+    <tr><td>Turtle Soup agresiv</td><td>Shumë e shpejtë</td><td>Më e ulët</td><td>Shumë i lartë</td></tr>
+    <tr><td>CISD</td><td>E shpejtë</td><td>Mesatare</td><td>I lartë</td></tr>
+    <tr><td>MSS + FVG</td><td>Mesatare</td><td>E lartë</td><td>I mirë</td></tr>
+    <tr><td>MSS + Order Block</td><td>Mesatare</td><td>E lartë</td><td>I mirë</td></tr>
+  </table>
+  <div class="box rule"><b class="t">Rekomandim për fillestarët</b>Fillo vetëm me <b>MSS + FVG</b>. Mëso një model hyrjeje deri sa ta njohësh në gjumë, pastaj shto të tjerët një nga një.</div>
+</section>
+
+<!-- ===================== KAPITULLI 9 ===================== -->
+<section class="page chapter">
+  <div class="chapter-head"><div class="kicker">Kapitulli 09</div><h2>Stop loss, objektivat dhe menaxhimi i tregtisë</h2></div>
+  <h3>9.1 Ku vendoset stop loss-i</h3>
+  <ul>
+    <li><b>Stop konservativ:</b> përtej ekstremit të qiririt 2 të HTF (maksimumi i sweep-it për shitje, minimumi i sweep-it për blerje).</li>
+    <li><b>Stop i ngushtë:</b> përtej maksimumit/minimumit të LTF që krijoi MSS-në. Jep R:R më të madh, por goditet më shpesh.</li>
+    <li>Shto gjithmonë një marzh të vogël (spread + disa pips/pikë) që të mos të nxjerrë jashtë një lëkundje e thjeshtë.</li>
+  </ul>
+  <div class="box warn"><b class="t">Logjika e invalidimit</b>Nëse çmimi kalon ekstremin e sweep-it dhe mbyll përtej tij në HTF, ideja e CRT-së është e pavlefshme. Stop-i nuk është ndëshkim; është pika ku ideja jote rezultoi e gabuar.</div>
+  <h3>9.2 Objektivat (Take Profit)</h3>
+  <table>
+    <tr><th>Objektivi</th><th>Niveli</th><th>Veprimi i sugjeruar</th></tr>
+    <tr><td>TP1</td><td>50% e range-it të qiririt 1 (EQ)</td><td>Merr 30–50% të pozicionit, kalo stop-in në breakeven.</td></tr>
+    <tr><td>TP2</td><td>Ana e kundërt e qiririt 1 (CRT Low / CRT High)</td><td>Objektivi kryesor i modelit. Mbyll pjesën më të madhe.</td></tr>
+    <tr><td>TP3 (opsional)</td><td>Niveli tjetër kyç i likuiditetit përtej range-it</td><td>Lëre një pjesë të vogël me stop ndjekës (trailing) nëse bias-i HTF e mbështet.</td></tr>
+  </table>
+  <h3>9.3 Kur të mos hysh</h3>
+  <ul>
+    <li>Kur distanca nga hyrja deri te TP2 jep më pak se <b>1:2</b> raport rrezik/shpërblim.</li>
+    <li>Kur çmimi ka arritur tashmë 50% të range-it para se të hysh.</li>
+    <li>Kur qiriri 2 mbyll jashtë range-it të qiririt 1.</li>
+    <li>Kur ka lajm me ndikim të lartë në 30 minutat e ardhshme.</li>
+    <li>Kur bias-i i HTF është në kundërshtim dhe nuk ka nivel kyç të fortë.</li>
+  </ul>
+  <h3>9.4 Menaxhimi gjatë tregtisë</h3>
+  <p>Vendos planin <b>para</b> se të hysh: ku merr fitim të pjesshëm, kur e kalon stop-in në breakeven dhe çfarë të bën të dalësh herët. Pasi hyn, mos e ndrysho planin me emocion. Lëvizja e stop-it më larg “për t’i dhënë hapësirë” është një nga zakonet më shkatërruese në tregtim.</p>
+</section>
+
+<!-- ===================== KAPITULLI 10 ===================== -->
+<section class="page chapter">
+  <div class="chapter-head"><div class="kicker">Kapitulli 10</div><h2>Menaxhimi i riskut</h2></div>
+  <p class="lead">Modeli të jep avantazhin. Menaxhimi i riskut të mban gjallë sa për ta shfrytëzuar atë.</p>
+  <h3>10.1 Rregulli i përqindjes fikse</h3>
+  <p>Rrezikoni një përqindje të vogël dhe fikse të llogarisë në çdo tregti: zakonisht <b>0.5% deri në 1%</b>. Në llogari financimi (prop firms), shpesh 0.25%–0.5% për shkak të kufijve ditorë.</p>
+  <h3>10.2 Llogaritja e madhësisë së pozicionit</h3>
+  <div class="formula">Madhësia e pozicionit = (Kapitali × Risku %) ÷ (Distanca e stop-it × Vlera për njësi)</div>
+  <p><b>Shembull (forex):</b> Llogari 10 000 $, risk 1% = 100 $. Stop 20 pips në EURUSD, ku 1 lot standard ≈ 10 $ për pip.</p>
+  <div class="formula">100 $ ÷ (20 pips × 10 $) = 0.50 lot</div>
+  <h3>10.3 Pse ka rëndësi raporti R:R</h3>
+  <table>
+    <tr><th>R:R mesatar</th><th>Përqindja minimale e fitores për të qenë në barazim</th></tr>
+    <tr><td>1 : 1</td><td>50%</td></tr>
+    <tr><td>1 : 2</td><td>33.3%</td></tr>
+    <tr><td>1 : 3</td><td>25%</td></tr>
+    <tr><td>1 : 4</td><td>20%</td></tr>
+  </table>
+  <p>CRT, kur ekzekutohet në LTF, ofron shpesh R:R 1:3 ose më shumë deri te ana e kundërt e range-it. Kjo do të thotë që edhe me 40% fitore mund të jesh në fitim afatgjatë.</p>
+  <h3>10.4 Kufijtë e disiplinës</h3>
+  <ul>
+    <li><b>Humbje maksimale ditore:</b> 2% (ose 2 tregti humbëse radhazi) → ndalo për ditën.</li>
+    <li><b>Humbje maksimale javore:</b> 4–5% → ndalo, rishiko ditarin.</li>
+    <li><b>Maksimumi i tregtive në ditë:</b> 2–3. CRT nuk është model për të tregtuar gjithë ditën.</li>
+    <li>Mos rrit kurrë riskun për të “rikuperuar” një humbje.</li>
+  </ul>
+  <div class="box"><b class="t">Matematika e rikuperimit</b>Një humbje prej 10% kërkon +11% për t’u rikuperuar; 20% kërkon +25%; 50% kërkon +100%. Mbrojtja e kapitalit është gjithmonë më e lehtë se rikuperimi i tij.</div>
+</section>
+
+<!-- ===================== KAPITULLI 11 ===================== -->
+<section class="page chapter">
+  <div class="chapter-head"><div class="kicker">Kapitulli 11</div><h2>Psikologjia e traderit CRT</h2></div>
+  <h3>11.1 Durimi është avantazhi</h3>
+  <p>CRT-ja është një model pritjeje. Ka ditë kur qiriri 2 nuk bën sweep të qartë, ose e bën në kohën e gabuar. Në ato ditë, tregtia më e mirë është <b>asnjë tregti</b>. Profesionisti paguhet për të pritur setup-in A+, jo për të qenë aktiv.</p>
+  <h3>11.2 Mendimi në probabilitete</h3>
+  <p>Çdo tregti individuale është e rastësishme; vetëm seria e 50–100 tregtive tregon avantazhin tënd. Mos e gjyko modelin nga 3 humbje radhazi dhe mos u bëj mendjemadh nga 3 fitore radhazi.</p>
+  <h3>11.3 Emocionet më të rrezikshme</h3>
+  <table>
+    <tr><th>Emocioni</th><th>Si shfaqet</th><th>Kundërhelmi</th></tr>
+    <tr><td>FOMO</td><td>Hyrje pa sweep ose pa MSS, sepse “çmimi po ikën”.</td><td>Lista kontrolli e detyrueshme para çdo hyrjeje.</td></tr>
+    <tr><td>Hakmarrja</td><td>Tregti e menjëhershme pas humbjes, me lot më të madh.</td><td>Kufiri i humbjes ditore; largohu nga ekrani 30 minuta.</td></tr>
+    <tr><td>Frika</td><td>Mbyllje e parakohshme para TP1.</td><td>Plan i shkruar i daljes; urdhra TP të vendosur paraprakisht.</td></tr>
+    <tr><td>Mendjemadhësia</td><td>Rritje e riskut pas një serie fitoresh.</td><td>Risk fiks; rritje vetëm sipas planit mujor.</td></tr>
+  </table>
+  <h3>11.4 Rutina e përditshme</h3>
+  <ol>
+    <li>Rishiko kalendarin ekonomik.</li>
+    <li>Shëno bias-in javor dhe ditor.</li>
+    <li>Shëno qirinjtë kyçë 4H (01:00, 05:00, 09:00 NY) dhe nivelet kyçe.</li>
+    <li>Prit sweep-in; mos parashiko.</li>
+    <li>Ekzekuto vetëm sipas listës kontrolli.</li>
+    <li>Plotëso ditarin pas çdo tregtie dhe në fund të ditës.</li>
+  </ol>
+</section>
+
+<!-- ===================== KAPITULLI 12 ===================== -->
+<section class="page chapter">
+  <div class="chapter-head"><div class="kicker">Kapitulli 12</div><h2>Plani i tregtimit dhe lista kontrolli</h2></div>
+  <h3>12.1 Shablloni i planit</h3>
+  <table>
+    <tr><th style="width:35%">Elementi</th><th>Vendimi yt</th></tr>
+    <tr><td>Instrumentet</td><td>p.sh. EURUSD, GBPUSD, XAUUSD, NAS100 (maksimumi 2–4)</td></tr>
+    <tr><td>Qiriri CRT (HTF)</td><td>p.sh. 4H</td></tr>
+    <tr><td>Koha e kontekstit</td><td>p.sh. Ditor + Javor</td></tr>
+    <tr><td>Koha e hyrjes (LTF)</td><td>p.sh. 15m (konfirmim në 5m)</td></tr>
+    <tr><td>Seancat që tregtoj</td><td>p.sh. Londra dhe New York AM</td></tr>
+    <tr><td>Modeli i hyrjes</td><td>p.sh. MSS + FVG</td></tr>
+    <tr><td>Risku për tregti</td><td>p.sh. 0.5% – 1%</td></tr>
+    <tr><td>R:R minimal</td><td>1 : 2</td></tr>
+    <tr><td>Humbja maksimale ditore / javore</td><td>2% / 5%</td></tr>
+    <tr><td>Rregulli i lajmeve</td><td>Asnjë hyrje 30 min para/pas lajmeve me ndikim të lartë</td></tr>
+  </table>
+  <h3>12.2 Lista kontrolli para hyrjes</h3>
+  <ul class="check">
+    <li>Bias-i i HTF+1 (ditor/javor) është i qartë dhe përputhet me drejtimin e tregtisë.</li>
+    <li>Qiriri 1 ka një range të qartë; kam shënuar High, Low dhe 50%.</li>
+    <li>Qiriri 2 ka bërë sweep të High ose Low të qiririt 1.</li>
+    <li>Sweep-i ndodhi te një nivel kyç i kohës më të lartë.</li>
+    <li>Sweep-i ndodhi në një kohë kyçe (qiri 4H i rëndësishëm / killzone).</li>
+    <li>Në LTF kam MSS (ose CISD) të qartë me trup qiriri.</li>
+    <li>Kam një FVG ose OB të qartë për hyrje.</li>
+    <li>Çmimi nuk ka arritur ende 50% të range-it.</li>
+    <li>R:R deri te TP2 është të paktën 1:2.</li>
+    <li>Madhësia e pozicionit është llogaritur sipas riskut fiks.</li>
+    <li>Nuk ka lajme me ndikim të lartë në dritaren e tregtisë.</li>
+    <li>Jam emocionalisht i qetë dhe brenda kufijve ditorë.</li>
+  </ul>
+  <div class="box ok"><b class="t">Vlerësimi i setup-it</b>12/12 = A+ (risk i plotë) · 10–11 = A (gjysmë risku) · më pak se 10 = mos tregto.</div>
+</section>
+
+<!-- ===================== KAPITULLI 13 ===================== -->
+<section class="page chapter">
+  <div class="chapter-head"><div class="kicker">Kapitulli 13</div><h2>Shembuj të zbërthyer hap pas hapi</h2></div>
+  <p class="small">Shembujt më poshtë janë skenarë ilustrues me çmime të rrumbullakosura për qëllime mësimore; nuk janë tregti reale.</p>
+
+  <h3>Shembulli 1 – CRT 4H bearish në EURUSD</h3>
+  <ol>
+    <li><b>Konteksti:</b> Ditori është në rënie; çmimi ndodhet në premium, nën një FVG ditor bearish në 1.0920–1.0940.</li>
+    <li><b>Qiriri 1 (01:00 NY):</b> High 1.0925, Low 1.0865 → EQ = 1.0895.</li>
+    <li><b>Qiriri 2 (05:00 NY):</b> Londra shtyn çmimin në 1.0938 (merr High-in dhe hyn në FVG ditor).</li>
+    <li><b>LTF 15m:</b> Pas sweep-it, një qiri bearish mbyll nën minimumin e fundit 1.0910 → MSS. Lë FVG 1.0915–1.0922.</li>
+    <li><b>Hyrja:</b> Sell limit 1.0918. <b>Stop:</b> 1.0942 (24 pips). <b>TP1:</b> 1.0895 (+23 pips). <b>TP2:</b> 1.0865 (+53 pips).</li>
+    <li><b>Rezultati teorik:</b> R:R deri në TP2 ≈ 1 : 2.2. Qiriri 2 mbyll në 1.0908, brenda range-it → konfirmim. Qiriri 3 (09:00 NY) arrin 1.0862.</li>
+  </ol>
+
+  <h3>Shembulli 2 – CRT ditor bullish në XAUUSD</h3>
+  <ol>
+    <li><b>Konteksti:</b> Javori në rritje; çmimi është në discount të range-it javor.</li>
+    <li><b>Qiriri 1 (e hëna):</b> High 2 410, Low 2 380 → EQ = 2 395.</li>
+    <li><b>Qiriri 2 (e marta):</b> Bie në 2 371, merr Low-in e së hënës dhe minimumin e javës së kaluar (PWL), mbyll në 2 392.</li>
+    <li><b>LTF 1H:</b> Gjatë New York-ut të së martës, çmimi thyen maksimumin e fundit 2 384 → MSS; FVG në 2 378–2 381.</li>
+    <li><b>Hyrja:</b> Buy 2 380. <b>Stop:</b> 2 369. <b>TP1:</b> 2 395. <b>TP2:</b> 2 410. R:R ≈ 1 : 2.7.</li>
+  </ol>
+
+  <h3>Shembulli 3 – Setup që duhej injoruar</h3>
+  <p>Qiriri 2 kaloi maksimumin e qiririt 1 në NAS100, por mbylli <b>mbi</b> të me trup të plotë, gjatë publikimit të CPI-së, kundër bias-it ditor bullish. Tre arsye për të mos tregtuar: mbyllje jashtë range-it (thyerje, jo manipulim), lajm me ndikim të lartë dhe mospërputhje me bias-in. Çmimi vazhdoi lart edhe 300 pikë. Disiplina për të mos tregtuar këtë setup ishte “fitorja” e ditës.</p>
+</section>
+
+<!-- ===================== KAPITULLI 14 ===================== -->
+<section class="page chapter">
+  <div class="chapter-head"><div class="kicker">Kapitulli 14</div><h2>Gabimet më të shpeshta</h2></div>
+  <table>
+    <tr><th>#</th><th>Gabimi</th><th>Zgjidhja</th></tr>
+    <tr><td>1</td><td>Tregtimi i çdo qiriri si CRT.</td><td>Vetëm qirinj në kohë kyçe dhe te nivele kyçe.</td></tr>
+    <tr><td>2</td><td>Hyrje vetëm sepse çmimi preku maksimumin/minimumin.</td><td>Prit refuzimin dhe MSS në LTF.</td></tr>
+    <tr><td>3</td><td>Injorimi i bias-it të kohës më të lartë.</td><td>Analizë nga lart poshtë çdo ditë.</td></tr>
+    <tr><td>4</td><td>Ngatërrimi i breakout-it me sweep.</td><td>Kontrollo mbylljen e qiririt 2: brenda apo jashtë?</td></tr>
+    <tr><td>5</td><td>Korniza kohore të papërputhura (p.sh. CRT mujor me hyrje 1m).</td><td>Përdor çiftet e tabelës në kapitullin 5.</td></tr>
+    <tr><td>6</td><td>Hyrje pasi çmimi ka arritur 50%.</td><td>Nëse e humbe hyrjen, lëre. Do të ketë setup tjetër.</td></tr>
+    <tr><td>7</td><td>Stop shumë i ngushtë brenda zhurmës.</td><td>Stop përtej ekstremit strukturor + marzh.</td></tr>
+    <tr><td>8</td><td>Shumë instrumente njëkohësisht.</td><td>2–4 instrumente që i njeh mirë.</td></tr>
+    <tr><td>9</td><td>Mungesa e ditarit.</td><td>Regjistro çdo tregti me screenshot para dhe pas.</td></tr>
+    <tr><td>10</td><td>Kalimi në para reale pa backtest.</td><td>Minimumi 100 setup-e të testuara dhe 1 muaj demo.</td></tr>
+  </table>
+</section>
+
+<!-- ===================== KAPITULLI 15 ===================== -->
+<section class="page chapter">
+  <div class="chapter-head"><div class="kicker">Kapitulli 15</div><h2>Backtesting dhe ditari i tregtimit</h2></div>
+  <h3>15.1 Si të bësh backtest të CRT-së</h3>
+  <ol>
+    <li>Zgjidh një instrument dhe një çift kohësh (p.sh. 4H → 15m).</li>
+    <li>Përdor funksionin “Replay” në platformën e grafikëve dhe kthehu 6–12 muaj pas.</li>
+    <li>Për çdo qiri kyç, pyet: a u krijua CRT sipas rregullave? Regjistro edhe rastet kur <i>nuk</i> u krijua.</li>
+    <li>Ekzekuto sipas planit, pa e parë të ardhmen. Regjistro hyrjen, stop-in, TP-të dhe rezultatin në R.</li>
+    <li>Pas 100 setup-eve, llogarit statistikat.</li>
+  </ol>
+  <h3>15.2 Statistikat që duhet të ndjekësh</h3>
+  <table>
+    <tr><th>Metrika</th><th>Formula</th></tr>
+    <tr><td>Win rate</td><td>Tregti fituese ÷ Totali i tregtive</td></tr>
+    <tr><td>R mesatar fitues</td><td>Shuma e R të fituara ÷ Numri i fitoreve</td></tr>
+    <tr><td>Expectancy (pritshmëria)</td><td>(Win rate × R mesatar fitues) − (Loss rate × R mesatar humbës)</td></tr>
+    <tr><td>Drawdown maksimal</td><td>Rënia më e madhe nga një kulm i kapitalit</td></tr>
+    <tr><td>Seria më e gjatë humbëse</td><td>Numri maksimal i humbjeve radhazi</td></tr>
+  </table>
+  <div class="formula">Shembull: Win rate 45%, R mesatar fitues 2.5, R humbës 1<br>Expectancy = 0.45×2.5 − 0.55×1 = 0.575 R për tregti</div>
+  <h3>15.3 Shablloni i ditarit</h3>
+  <table>
+    <tr><th>Data</th><th>Instr.</th><th>HTF / LTF</th><th>Bull/Bear</th><th>Nivel kyç</th><th>Hyrja</th><th>Stop</th><th>TP</th><th>Rezultati (R)</th><th>Shënime / emocione</th></tr>
+    <tr><td>&nbsp;</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+    <tr><td>&nbsp;</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+    <tr><td>&nbsp;</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+    <tr><td>&nbsp;</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+  </table>
+  <p>Për çdo tregti ruaj dy screenshot-e: një të HTF me qiririn CRT të shënuar dhe një të LTF me hyrjen. Në fund të çdo jave, shiko vetëm tregtitë humbëse dhe pyet: <i>a ishte gabim i modelit apo gabim i ekzekutimit?</i></p>
+</section>
+
+<!-- ===================== KAPITULLI 16 ===================== -->
+<section class="page chapter">
+  <div class="chapter-head"><div class="kicker">Kapitulli 16</div><h2>Fjalori i termave</h2></div>
+  <table>
+    <tr><th style="width:30%">Termi</th><th>Shpjegimi</th></tr>
+    <tr><td>CRT (Candle Range Theory)</td><td>Teoria që çdo qiri formon një range likuiditeti që çmimi do ta kërkojë.</td></tr>
+    <tr><td>CRT High / CRT Low</td><td>Maksimumi dhe minimumi i qiririt 1 (range-it referues).</td></tr>
+    <tr><td>EQ / Equilibrium</td><td>Niveli 50% i range-it.</td></tr>
+    <tr><td>HTF / LTF</td><td>Higher / Lower Time Frame – korniza kohore e lartë / e ulët.</td></tr>
+    <tr><td>Sweep</td><td>Kalim i shkurtër përtej një niveli për të marrë likuiditet, i ndjekur nga kthim.</td></tr>
+    <tr><td>BSL / SSL</td><td>Buy-Side / Sell-Side Liquidity – likuiditet mbi maksimume / nën minimume.</td></tr>
+    <tr><td>Turtle Soup</td><td>Thyerje e rreme e një maksimumi ose minimumi, e ndjekur nga kthim i fortë.</td></tr>
+    <tr><td>AMD / Power of Three</td><td>Akumulim – Manipulim – Distribuim: tre fazat e një qiriri ose seance.</td></tr>
+    <tr><td>MSS</td><td>Market Structure Shift – thyerje e strukturës që sinjalizon ndryshim drejtimi.</td></tr>
+    <tr><td>CISD</td><td>Change in State of Delivery – mbyllje përtej hapjes së serisë së fundit të qirinjve.</td></tr>
+    <tr><td>FVG</td><td>Fair Value Gap – boshllëk çmimi mes hijeve të qirinjve 1 dhe 3 në një lëvizje të fortë.</td></tr>
+    <tr><td>Order Block</td><td>Qiriri i fundit i kundërt para një lëvizjeje impulsive.</td></tr>
+    <tr><td>Premium / Discount</td><td>Gjysma e sipërme / e poshtme e një range-i.</td></tr>
+    <tr><td>PDH / PDL, PWH / PWL</td><td>Maksimumi/minimumi i ditës së kaluar; i javës së kaluar.</td></tr>
+    <tr><td>Killzone</td><td>Dritare kohore me aktivitet dhe volum të lartë.</td></tr>
+    <tr><td>R (Risk unit)</td><td>Njësia e riskut; 1R = shuma e rrezikuar në një tregti.</td></tr>
+    <tr><td>Drawdown</td><td>Rënia e kapitalit nga një kulm.</td></tr>
+    <tr><td>Bias</td><td>Drejtimi i pritur i tregut bazuar në kohën e lartë.</td></tr>
+  </table>
+
+  <div class="box" style="margin-top:36px"><b class="t">Fjala e fundit</b>CRT është i thjeshtë për t’u kuptuar dhe i vështirë për t’u zotëruar, sepse kërkon durim, disiplinë dhe vëmendje ndaj kohës. Mëso modelin bazë, testoje në qindra shembuj, mbaj ditar dhe mbro kapitalin. Avantazhi nuk vjen nga një tregti e madhe, por nga qindra tregti të ekzekutuara mirë.</div>
+  <p class="small" style="margin-top:28px">© 2026 · Udhëzues edukativ i pavarur mbi Candle Range Theory. “Romeo TPT” përmendet si referencë për popullarizuesin e konceptit; ky libër nuk është i miratuar nga ai dhe nuk ka lidhje me të. Asgjë në këtë libër nuk përbën këshillë investimi.</p>
+</section>
+
+</body>
+</html>
