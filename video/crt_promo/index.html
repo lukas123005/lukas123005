@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+<meta charset="utf-8">
+<title>CRT – video prezantuese</title>
+<style>
+  html,body{margin:0;width:1920px;height:1080px;overflow:hidden;background:#000}
+  #gl{position:absolute;inset:0;width:1920px;height:1080px;display:block}
+  #ui{position:absolute;inset:0;pointer-events:none;text-shadow:0 2px 24px rgba(0,0,0,.85);font-family:Inter,"Inter Display",Arial,sans-serif;color:#f4efe3}
+  .cue{position:absolute;opacity:0;will-change:transform,opacity,filter}
+  .kick{font-size:22px;font-weight:700;letter-spacing:.42em;color:#d8b46a;text-transform:uppercase;margin-bottom:18px}
+  .big{font-family:"Inter Display",Inter,sans-serif;font-size:92px;font-weight:800;letter-spacing:-.025em;line-height:1.02;text-shadow:0 0 40px rgba(216,180,106,.25)}
+  .mid{font-family:"Inter Display",Inter,sans-serif;font-size:66px;font-weight:800;letter-spacing:-.02em;line-height:1.05}
+  .sub{font-size:30px;font-weight:400;color:#cfc8b8;margin-top:18px;letter-spacing:.01em}
+  .num{font-family:"Inter Display",Inter,sans-serif;font-size:150px;font-weight:900;line-height:.9;color:transparent;-webkit-text-stroke:2px #d8b46a;margin-right:26px}
+  .row{display:flex;align-items:flex-end}
+  .gold{color:#e9c983}
+  .green{color:#3fe0a0}.red{color:#ff6b6b}
+  .bar{height:3px;background:linear-gradient(90deg,#d8b46a,rgba(216,180,106,0));margin:22px 0 0;transform-origin:left}
+  .chip{display:inline-block;border:1px solid rgba(216,180,106,.6);color:#e9c983;padding:10px 18px;border-radius:40px;font-size:22px;font-weight:600;letter-spacing:.08em;margin-right:12px;margin-top:22px}
+  .fine{font-size:18px;letter-spacing:.22em;color:#8f8a7e;text-transform:uppercase}
+  .ch{display:inline-block;white-space:pre}
+  #shade{position:absolute;left:0;right:0;bottom:0;height:420px;background:linear-gradient(0deg,rgba(0,0,0,.78),rgba(0,0,0,0));opacity:0}
+</style>
+<script type="importmap">
+{"imports":{"three":"./node_modules/three/build/three.module.js","three/addons/":"./node_modules/three/examples/jsm/"}}
+</script>
+</head>
+<body>
+<canvas id="gl" width="1920" height="1080"></canvas>
+<div id="ui">
+  <div id="shade"></div>
+
+  <div class="cue" data-t="1.1,5.7" style="left:0;right:0;bottom:150px;text-align:center">
+    <div class="kick split">Candle Range Theory</div>
+    <div class="big split">Çdo qiri është një range.</div>
+  </div>
+
+  <div class="cue" data-t="5.9,8.0" style="left:120px;top:150px">
+    <div class="row"><div class="num">01</div><div><div class="kick split">Qiriri i parë</div><div class="mid split">RANGE</div></div></div>
+    <div class="sub split">Vendos CRT High dhe CRT Low.</div><div class="bar"></div>
+  </div>
+
+  <div class="cue" data-t="8.2,11.9" style="left:120px;top:150px">
+    <div class="row"><div class="num">02</div><div><div class="kick split">Qiriri i dytë</div><div class="mid split red">MANIPULIM</div></div></div>
+    <div class="sub split">Merr likuiditetin dhe mbyll brenda range-it.</div><div class="bar"></div>
+  </div>
+
+  <div class="cue" data-t="12.1,16.6" style="left:120px;top:150px">
+    <div class="row"><div class="num">03</div><div><div class="kick split">Qiriri i tretë</div><div class="mid split gold">DISTRIBUIM</div></div></div>
+    <div class="sub split">Çmimi synon anën tjetër të range-it.</div><div class="bar"></div>
+  </div>
+
+  <div class="cue" data-t="16.8,18.85" style="left:0;right:0;top:120px;text-align:center">
+    <div class="mid split">Range <span class="gold">→</span> Manipulim <span class="gold">→</span> Distribuim</div>
+  </div>
+
+  <div class="cue" data-t="19.7,23.3" style="left:120px;bottom:140px">
+    <div class="kick split">Likuiditeti</div>
+    <div class="big split">Karburanti i tregut.</div>
+  </div>
+
+  <div class="cue" data-t="23.6,26.8" style="left:120px;top:130px">
+    <div class="mid split">Kohë e lartë për drejtimin.</div>
+    <div class="mid split gold">Kohë e ulët për hyrjen.</div>
+  </div>
+
+  <div class="cue" data-t="27.6,32.75" style="left:110px;top:0;bottom:0;display:flex;flex-direction:column;justify-content:center;width:640px">
+    <div class="kick split">Kohët kyçe</div>
+    <div class="big split">Koha është çelësi.</div>
+    <div class="sub split">Qirinjtë 4H të New York-ut</div>
+    <div><span class="chip">01:00</span><span class="chip">05:00</span><span class="chip">09:00</span></div>
+  </div>
+
+  <div class="cue" data-t="35.6,41.0" style="left:1060px;top:0;bottom:0;display:flex;flex-direction:column;justify-content:center;width:780px">
+    <div class="kick split">Libri i ri · Në shqip</div>
+    <div class="big split">Candle Range</div>
+    <div class="big split gold">Theory</div>
+    <div class="sub split">Udhëzuesi i plotë i tregtimit me CRT —<br>nga qiriri i parë deri te plani i tregtimit.</div>
+    <div><span class="chip">16 kapituj</span><span class="chip">33 faqe</span><span class="chip">Diagrame</span></div>
+  </div>
+
+  <div class="cue" data-t="41.4,46.5" style="left:0;right:0;bottom:90px;text-align:center">
+    <div class="mid split">Lexo. Testo. Tregto me disiplinë.</div>
+    <div class="fine split" style="margin-top:26px">Material edukativ · Nuk është këshillë financiare</div>
+  </div>
+</div>
+<script type="module" src="./scene.js"></script>
+</body>
+</html>

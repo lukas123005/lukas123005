@@ -2,3 +2,8 @@ video/laptop_thinkpad.mp4
 video/book_ad/_work/
 video/book_ad/*.mp4
 __pycache__/
+video/crt_promo/frames/
+video/crt_promo/node_modules/
+video/crt_promo/stills/
+video/crt_promo/*.mp4
+video/crt_promo/*.log
