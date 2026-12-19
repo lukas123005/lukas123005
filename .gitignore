@@ -7,3 +7,4 @@ video/crt_promo/node_modules/
 video/crt_promo/stills/
 video/crt_promo/*.mp4
 video/crt_promo/*.log
+video/crt_promo/vo/*.wav
