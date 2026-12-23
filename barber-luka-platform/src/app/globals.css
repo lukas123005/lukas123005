@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #0b0b0b;
+  --color-paper: #f6f5f2;
+  --color-stone-1: #e9e7e2;
+  --color-stone-2: #c9c6bf;
+  --color-stone-3: #8a8780;
+  --color-stone-4: #4a4844;
+  --font-display: var(--font-cormorant), "Times New Roman", serif;
+  --font-sans: var(--font-inter), system-ui, sans-serif;
+}
+
+html { background: var(--color-paper); color: var(--color-ink); }
+body { font-family: var(--font-sans); -webkit-font-smoothing: antialiased; }
+.display { font-family: var(--font-display); font-weight: 400; letter-spacing: -0.01em; font-variant-numeric: lining-nums; }
+.eyebrow { font-size: 11px; letter-spacing: 0.28em; text-transform: uppercase; color: var(--color-stone-3); }
+.rule { border-top: 1px solid var(--color-ink); }
+.hair { border-color: var(--color-stone-2); }
+.btn { display: inline-flex; align-items: center; gap: .6rem; padding: .95rem 1.6rem; background: var(--color-ink); color: var(--color-paper);
+  font-size: 12px; letter-spacing: .22em; text-transform: uppercase; transition: opacity .2s; }
+.btn:hover { opacity: .85; }
+.btn-ghost { background: transparent; color: var(--color-ink); border: 1px solid var(--color-ink); }
+.chip { border: 1px solid var(--color-stone-2); padding: .7rem 1rem; font-size: 14px; text-align: left; transition: all .15s; background: white; }
+.chip[aria-pressed="true"] { background: var(--color-ink); color: var(--color-paper); border-color: var(--color-ink); }
+
+@media print {
+  .no-print { display: none !important; }
+  html, body { background: white; }
+  section { break-inside: avoid; }
+}
