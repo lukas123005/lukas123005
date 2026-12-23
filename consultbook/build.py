@@ -79,7 +79,7 @@ T = {
             "Këshillat për larjen dhe zbokthin ndjekin udhëzimet e përgjithshme dermatologjike (p.sh. American Academy of Dermatology, aad.org). Përbërësit aktivë kundër zbokthit janë ata që shkruhen në paketimin e produktit.",
             "Ky libër nuk zëvendëson mjekun. Për rënie flokësh, plagë, skuqje ose kruajtje që nuk ikën, shko te dermatologu.",
             "Markat përmenden vetëm si shembuj; zgjidh produktin sipas llojit, jo sipas markës."],
-        contact="Pyetje? Instagram @barber_luka__",
+        contact="Pyetje? Instagram @barber_luka__", see_photo="SHIKO FOTON", photo_k="SHEMBULL FOTO", every="Te berberi çdo",
     ),
     "en": dict(
         brand="BARBER LUKA", folio="PERSONAL CONSULTATION", title="Your<br>personal<br><i>consultation.</i>",
@@ -132,7 +132,7 @@ T = {
             "Washing and dandruff advice follows general dermatology guidance (e.g. the American Academy of Dermatology, aad.org). Active anti-dandruff ingredients are those listed on the product pack.",
             "This book does not replace a doctor. For hair loss, sores, redness or itching that won't go away, see a dermatologist.",
             "Brands are mentioned as examples only; choose by product type, not by brand."],
-        contact="Questions? Instagram @barber_luka__",
+        contact="Questions? Instagram @barber_luka__", see_photo="SEE PHOTO", photo_k="EXAMPLE PHOTO", every="Barber every",
     ),
 }
 
@@ -209,7 +209,25 @@ td b{font-weight:600}
 .next a{display:block;background:#111;color:#fff;text-align:center;font-size:7.8pt;font-weight:600;letter-spacing:.16em;padding:10pt}
 .mini{display:flex;gap:10pt;align-items:center;margin-bottom:10pt}
 .mini svg{height:.85in;width:auto}
+.dlrow{display:grid;grid-template-columns:1fr .95in;gap:9pt}
+.thumb{display:block}.thumb img{width:.95in;height:.95in;object-fit:cover;border-radius:2pt;border:1px solid var(--g4)}
+.thumb small{display:block;font-size:6pt;letter-spacing:.12em;color:var(--g2);margin-top:2pt;text-align:center}
+.ph{padding:0}.ph img{width:6in;height:6in;object-fit:cover;display:block}
+.ph .cap{padding:.22in .5in 0}.ph .cap h2{font-size:26pt;margin:0 0 3pt}
+.ph .tag{display:inline-block;background:#111;color:#fff;font-size:6.6pt;font-weight:600;letter-spacing:.2em;padding:3pt 7pt;margin-bottom:6pt}
+.ph ul{font-size:8.2pt;line-height:1.5;color:var(--g1);padding-left:12pt}
 """
+
+
+PHOTOS = os.path.join(HERE, "photos")
+
+
+def photo(key):
+    for ext in ("png", "jpg", "jpeg", "webp"):
+        p = os.path.join(PHOTOS, f"{key}.{ext}")
+        if os.path.exists(p):
+            return "photos/" + os.path.basename(p)
+    return None
 
 
 def face(f, size=140, **kw):
@@ -309,9 +327,11 @@ class Book:
             c = CUT[ln["id"]]
             st = "".join(f"<li>{E(self.x(s))}</li>" for s in c["stylingSteps"])
             cv = "".join(f"<div>· {E(self.x(x))}</div>" for x in ln["cautions"][:2])
-            out += (f'<div class="dl"><div class="k" style="margin-bottom:2pt">{L["lanes"][k]}</div><h3>{E(self.x(c["name"]))}</h3>'
+            ph = photo("cut-" + c["id"])
+            th = f'<a class="thumb" href="#ph-cut-{c["id"]}"><img src="{ph}"><small>{L["see_photo"]} →</small></a>' if ph else ""
+            out += (f'<div class="dl{" dlrow" if ph else ""}"><div><div class="k" style="margin-bottom:2pt">{L["lanes"][k]}</div><h3>{E(self.x(c["name"]))}</h3>'
                     f'<div class="bn"><i>{L["show"]}</i>{E(self.x(c["barberNotes"]))}</div>'
-                    + (f'<ol>{st}</ol>' if st else "") + self.prod_how(ln) + (f'<div class="cv">{cv}</div>' if cv else "") + "</div>")
+                    + (f'<ol>{st}</ol>' if st else "") + self.prod_how(ln) + (f'<div class="cv">{cv}</div>' if cv else "") + f"</div>{th}</div>")
         th = r["thin"]
         thin_prod = " + ".join(E(self.x(PROD[i]["name"])) for i in (th["styling"], th["finishing"]) if i)
         out += (f'<div class="box fill"><div class="k" style="margin-bottom:3pt">{L["thin_k"]}</div><p style="font-size:8pt;margin:0">{L["thin"]} '
@@ -361,7 +381,7 @@ class Book:
         for r in D["beards"][d]:
             e = BEARD[r["easy"]] if r["easy"] else None
             fu = BEARD[r["full"]] if r["full"] else None
-            cell = lambda b: f'<b>{E(self.x(b["name"]))}</b><br><span style="color:#7a7a7a">{E(self.x(b["length"]))}</span>' if b else "—"
+            cell = lambda b: (f'<a href="#ph-beard-{b["id"]}" style="border-bottom:1px solid #111"><b>{E(self.x(b["name"]))}</b></a><br>' if photo("beard-" + b["id"]) else f'<b>{E(self.x(b["name"]))}</b><br>') + f'<span style="color:#7a7a7a">{E(self.x(b["length"]))}</span>' if b else "—"
             tr += f'<tr><td><b>{E(self.x(FACEINFO[r["face"]]["name"]))}</b></td><td>{cell(e)}</td><td>{cell(fu)}</td></tr>'
         fb = BEARD["full-beard"]
         extra = ""
@@ -388,6 +408,23 @@ class Book:
                  f'<div class="box fill" style="margin-top:10pt"><div class="k">{L["fin_rules_k"]}</div><ol class="nums" style="margin:0">{rules}</ol></div>'
                  f'<div class="k" style="margin-top:16pt">{L["method_k"]}</div>' + "".join(f'<p style="font-size:7.8pt;color:#3a3a3a">{E(s)}</p>' for s in L["method"]), back="q1")
 
+    def gallery(self):
+        L = self.L
+        for c in KB["haircuts"]:
+            ph = photo("cut-" + c["id"])
+            if not ph:
+                continue
+            pts = [self.x(c["recommendedLength"]), f'{L["every"]} {c["barberWeeks"][0]}–{c["barberWeeks"][1]} {L["weeks"]}', self.x(c["barberNotes"])]
+            self.add(f"ph-cut-{c['id']}", f'<img src="{ph}"><div class="cap"><div class="k">{L["photo_k"]}</div><h2>{E(self.x(c["name"]))}</h2>'
+                     f'<div class="tag">{E(self.x(c["description"]).split(".")[0]).upper()}</div><ul>' + "".join(f"<li>{E(p)}</li>" for p in pts) + "</ul></div>", "ph")
+        for b in KB["beards"]:
+            ph = photo("beard-" + b["id"])
+            if not ph:
+                continue
+            pts = [self.x(b["description"]), self.x(b["trimming"]), self.x(b["styling"])]
+            self.add(f"ph-beard-{b['id']}", f'<img src="{ph}"><div class="cap"><div class="k">{L["photo_k"]}</div><h2>{E(self.x(b["name"]))}</h2>'
+                     f'<div class="tag">{E(self.x(b["length"]))}</div><ul>' + "".join(f"<li>{E(p)}</li>" for p in pts) + "</ul></div>", "ph")
+
     def back_cover(self):
         L = self.L
         self.add("end", f'<div style="position:absolute;left:.6in;bottom:.9in"><div class="brand" style="font-size:8pt;letter-spacing:.42em;color:#bbb;font-weight:600">{L["brand"]}</div>'
@@ -410,6 +447,7 @@ class Book:
         for d in ("patchy", "low", "medium", "high"):
             self.beard(d)
         self.fin()
+        self.gallery()
         self.back_cover()
         num = {pid: i + 1 for i, (pid, *_r) in enumerate(self.pages)}
         out = []
