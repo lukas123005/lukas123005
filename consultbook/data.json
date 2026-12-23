@@ -1,0 +1,5810 @@
+{
+ "results": {
+  "oval-straight": {
+   "lanes": {
+    "pro": {
+     "id": "crew-cut",
+     "score": 100,
+     "reasons": [
+      {
+       "sq": "I shkon shumë mirë fytyrë ovale.",
+       "en": "Works very well with an oval face."
+      },
+      {
+       "sq": "Funksionon natyrshëm me flokë të drejtë.",
+       "en": "Works naturally with straight hair."
+      },
+      {
+       "sq": "E mbështet mirë dendësi mesatare.",
+       "en": "Suits medium density."
+      },
+      {
+       "sq": "Stilohet në rreth 1 minutë, brenda kohës që ke.",
+       "en": "Styles in about 1 minute, within your time."
+      },
+      {
+       "sq": "Përputhet me pamjen që kërkon.",
+       "en": "Matches the look you want."
+      }
+     ],
+     "cautions": [],
+     "alt": "low-fade",
+     "styling": "matte-paste",
+     "finishing": null
+    },
+    "modern": {
+     "id": "french-crop",
+     "score": 100,
+     "reasons": [
+      {
+       "sq": "I shkon shumë mirë fytyrë ovale.",
+       "en": "Works very well with an oval face."
+      },
+      {
+       "sq": "Funksionon natyrshëm me flokë të drejtë.",
+       "en": "Works naturally with straight hair."
+      },
+      {
+       "sq": "E mbështet mirë dendësi mesatare.",
+       "en": "Suits medium density."
+      },
+      {
+       "sq": "Stilohet në rreth 3 minuta, brenda kohës që ke.",
+       "en": "Styles in about 3 minutes, within your time."
+      },
+      {
+       "sq": "Përputhet me pamjen që kërkon.",
+       "en": "Matches the look you want."
+      }
+     ],
+     "cautions": [],
+     "alt": "textured-crop",
+     "styling": "matte-paste",
+     "finishing": "powder"
+    },
+    "minimal": {
+     "id": "buzz-cut",
+     "score": 100,
+     "reasons": [
+      {
+       "sq": "I shkon shumë mirë fytyrë ovale.",
+       "en": "Works very well with an oval face."
+      },
+      {
+       "sq": "Funksionon natyrshëm me flokë të drejtë.",
+       "en": "Works naturally with straight hair."
+      },
+      {
+       "sq": "E mbështet mirë dendësi mesatare.",
+       "en": "Suits medium density."
+      },
+      {
+       "sq": "Nuk ka nevojë për stilim.",
+       "en": "No styling needed."
+      },
+      {
+       "sq": "Përputhet me pamjen që kërkon.",
+       "en": "Matches the look you want."
+      }
+     ],
+     "cautions": [],
+     "alt": "textured-crop",
+     "styling": null,
+     "finishing": null
+    }
+   },
+   "thin": {
+    "id": "crew-cut",
+    "styling": "matte-paste",
+    "finishing": "powder"
+   },
+   "excluded": []
+  },
+  "oval-wavy": {
+   "lanes": {
+    "pro": {
+     "id": "crew-cut",
+     "score": 100,
+     "reasons": [
+      {
+       "sq": "I shkon shumë mirë fytyrë ovale.",
+       "en": "Works very well with an oval face."
+      },
+      {
+       "sq": "Funksionon natyrshëm me flokë me valë.",
+       "en": "Works naturally with wavy hair."
+      },
+      {
+       "sq": "E mbështet mirë dendësi mesatare.",
+       "en": "Suits medium density."
+      },
+      {
+       "sq": "Stilohet në rreth 1 minutë, brenda kohës që ke.",
+       "en": "Styles in about 1 minute, within your time."
+      },
+      {
+       "sq": "Përputhet me pamjen që kërkon.",
+       "en": "Matches the look you want."
+      }
+     ],
+     "cautions": [],
+     "alt": "low-fade",
+     "styling": "matte-paste",
+     "finishing": null
+    },
+    "modern": {
+     "id": "french-crop",
+     "score": 100,
+     "reasons": [
+      {
+       "sq": "I shkon shumë mirë fytyrë ovale.",
+       "en": "Works very well with an oval face."
+      },
+      {
+       "sq": "Funksionon natyrshëm me flokë me valë.",
+       "en": "Works naturally with wavy hair."
+      },
+      {
+       "sq": "E mbështet mirë dendësi mesatare.",
+       "en": "Suits medium density."
+      },
+      {
+       "sq": "Stilohet në rreth 3 minuta, brenda kohës që ke.",
+       "en": "Styles in about 3 minutes, within your time."
+      },
+      {
+       "sq": "Përputhet me pamjen që kërkon.",
+       "en": "Matches the look you want."
+      }
+     ],
+     "cautions": [],
+     "alt": "textured-crop",
+     "styling": "matte-paste",
+     "finishing": "powder"
+    },
+    "minimal": {
+     "id": "buzz-cut",
+     "score": 100,
+     "reasons": [
+      {
+       "sq": "I shkon shumë mirë fytyrë ovale.",
+       "en": "Works very well with an oval face."
+      },
+      {
+       "sq": "Funksionon natyrshëm me flokë me valë.",
+       "en": "Works naturally with wavy hair."
+      },
+      {
+       "sq": "E mbështet mirë dendësi mesatare.",
+       "en": "Suits medium density."
+      },
+      {
+       "sq": "Nuk ka nevojë për stilim.",
+       "en": "No styling needed."
+      },
+      {
+       "sq": "Përputhet me pamjen që kërkon.",
+       "en": "Matches the look you want."
+      }
+     ],
+     "cautions": [],
+     "alt": "textured-crop",
+     "styling": null,
+     "finishing": null
+    }
+   },
+   "thin": {
+    "id": "crew-cut",
+    "styling": "matte-paste",
+    "finishing": "powder"
+   },
+   "excluded": []
+  },
+  "oval-curly": {
+   "lanes": {
+    "pro": {
+     "id": "low-fade",
+     "score": 100,
+     "reasons": [
+      {
+       "sq": "I shkon shumë mirë fytyrë ovale.",
+       "en": "Works very well with an oval face."
+      },
+      {
+       "sq": "Funksionon natyrshëm me kaçurrela.",
+       "en": "Works naturally with curly hair."
+      },
+      {
+       "sq": "E mbështet mirë dendësi mesatare.",
+       "en": "Suits medium density."
+      },
+      {
+       "sq": "Stilohet në rreth 4 minuta, brenda kohës që ke.",
+       "en": "Styles in about 4 minutes, within your time."
+      },
+      {
+       "sq": "Përputhet me pamjen që kërkon.",
+       "en": "Matches the look you want."
+      }
+     ],
+     "cautions": [],
+     "alt": "taper-fade",
+     "styling": "cream",
+     "finishing": null
+    },
+    "modern": {
+     "id": "textured-crop",
+     "score": 100,
+     "reasons": [
+      {
+       "sq": "I shkon shumë mirë fytyrë ovale.",
+       "en": "Works very well with an oval face."
+      },
+      {
+       "sq": "Funksionon natyrshëm me kaçurrela.",
+       "en": "Works naturally with curly hair."
+      },
+      {
+       "sq": "E mbështet mirë dendësi mesatare.",
+       "en": "Suits medium density."
+      },
+      {
+       "sq": "Stilohet në rreth 4 minuta, brenda kohës që ke.",
+       "en": "Styles in about 4 minutes, within your time."
+      },
+      {
+       "sq": "Përputhet me pamjen që kërkon.",
+       "en": "Matches the look you want."
+      }
+     ],
+     "cautions": [],
+     "alt": "mid-fade",
+     "styling": "matte-paste",
+     "finishing": "sea-salt-spray"
+    },
+    "minimal": {
+     "id": "buzz-cut",
+     "score": 100,
+     "reasons": [
+      {
+       "sq": "I shkon shumë mirë fytyrë ovale.",
+       "en": "Works very well with an oval face."
+      },
+      {
+       "sq": "Funksionon natyrshëm me kaçurrela.",
+       "en": "Works naturally with curly hair."
+      },
+      {
+       "sq": "E mbështet mirë dendësi mesatare.",
+       "en": "Suits medium density."
+      },
+      {
+       "sq": "Nuk ka nevojë për stilim.",
+       "en": "No styling needed."
+      },
+      {
+       "sq": "Përputhet me pamjen që kërkon.",
+       "en": "Matches the look you want."
+      }
+     ],
+     "cautions": [],
+     "alt": "crew-cut",
+     "styling": null,
+     "finishing": null
+    }
+   },
+   "thin": {
+    "id": "taper-fade",
+    "styling": "matte-paste",
+    "finishing": null
+   },
+   "excluded": []
+  },
+  "oval-coily": {
+   "lanes": {
+    "pro": {
+     "id": "low-fade",
+     "score": 100,
+     "reasons": [
+      {
+       "sq": "I shkon shumë mirë fytyrë ovale.",
+       "en": "Works very well with an oval face."
+      },
+      {
+       "sq": "Funksionon natyrshëm me flokë shumë kaçurrela.",
+       "en": "Works naturally with coily hair."
+      },
+      {
+       "sq": "E mbështet mirë dendësi mesatare.",
+       "en": "Suits medium density."
+      },
+      {
+       "sq": "Stilohet në rreth 4 minuta, brenda kohës që ke.",
+       "en": "Styles in about 4 minutes, within your time."
+      },
+      {
+       "sq": "Përputhet me pamjen që kërkon.",
+       "en": "Matches the look you want."
+      }
+     ],
+     "cautions": [],
+     "alt": "taper-fade",
+     "styling": "cream",
+     "finishing": null
+    },
+    "modern": {
+     "id": "mid-fade",
+     "score": 100,
+     "reasons": [
+      {
+       "sq": "I shkon shumë mirë fytyrë ovale.",
+       "en": "Works very well with an oval face."
+      },
+      {
+       "sq": "Funksionon natyrshëm me flokë shumë kaçurrela.",
+       "en": "Works naturally with coily hair."
+      },
+      {
+       "sq": "E mbështet mirë dendësi mesatare.",
+       "en": "Suits medium density."
+      },
+      {
+       "sq": "Stilohet në rreth 5 minuta, brenda kohës që ke.",
+       "en": "Styles in about 5 minutes, within your time."
+      },
+      {
+       "sq": "Përputhet me pamjen që kërkon.",
+       "en": "Matches the look you want."
+      }
+     ],
+     "cautions": [],
+     "alt": "skin-fade",
+     "styling": "matte-paste",
+     "finishing": null
+    },
+    "minimal": {
+     "id": "buzz-cut",
+     "score": 100,
+     "reasons": [
+      {
+       "sq": "I shkon shumë mirë fytyrë ovale.",
+       "en": "Works very well with an oval face."
+      },
+      {
+       "sq": "Funksionon natyrshëm me flokë shumë kaçurrela.",
+       "en": "Works naturally with coily hair."
+      },
+      {
+       "sq": "E mbështet mirë dendësi mesatare.",
+       "en": "Suits medium density."
+      },
+      {
+       "sq": "Nuk ka nevojë për stilim.",
+       "en": "No styling needed."
+      },
+      {
+       "sq": "Përputhet me pamjen që kërkon.",
+       "en": "Matches the look you want."
+      }
+     ],
+     "cautions": [],
+     "alt": "crew-cut",
+     "styling": null,
+     "finishing": null
+    }
+   },
+   "thin": {
+    "id": "taper-fade",
+    "styling": "cream",
+    "finishing": null
+   },
+   "excluded": [
+    {
+     "id": "side-part",
+     "reason": {
+      "sq": "Nuk përshtatet me flokë shumë kaçurrela.",
+      "en": "Not suited to coily hair."
+     }
+    },
+    {
+     "id": "slick-back",
+     "reason": {
+      "sq": "Nuk përshtatet me flokë shumë kaçurrela.",
+      "en": "Not suited to coily hair."
+     }
+    },
+    {
+     "id": "pompadour",
+     "reason": {
+      "sq": "Nuk përshtatet me flokë shumë kaçurrela.",
+      "en": "Not suited to coily hair."
+     }
+    },
+    {
+     "id": "quiff",
+     "reason": {
+      "sq": "Nuk përshtatet me flokë shumë kaçurrela.",
+      "en": "Not suited to coily hair."
+     }
+    }
+   ]
+  },
+  "round-straight": {
+   "lanes": {
+    "pro": {
+     "id": "mid-fade",
+     "score": 95,
+     "reasons": [
+      {
+       "sq": "I shkon shumë mirë fytyrë të rrumbullakët.",
+       "en": "Works very well with a round face."
+      },
+      {
+       "sq": "Funksionon natyrshëm me flokë të drejtë.",
+       "en": "Works naturally with straight hair."
+      },
+      {
+       "sq": "E mbështet mirë dendësi mesatare.",
+       "en": "Suits medium density."
+      },
+      {
+       "sq": "Stilohet në rreth 5 minuta, brenda kohës që ke.",
+       "en": "Styles in about 5 minutes, within your time."
+      }
+     ],
+     "cautions": [],
+     "alt": "quiff",
+     "styling": "matte-clay",
+     "finishing": null
+    },
+    "modern": {
+     "id": "quiff",
+     "score": 100,
+     "reasons": [
+      {
+       "sq": "I shkon shumë mirë fytyrë të rrumbullakët.",
+       "en": "Works very well with a round face."
+      },
+      {
+       "sq": "Funksionon natyrshëm me flokë të drejtë.",
+       "en": "Works naturally with straight hair."
+      },
+      {
+       "sq": "E mbështet mirë dendësi mesatare.",
+       "en": "Suits medium density."
+      },
+      {
+       "sq": "Stilohet në rreth 6 minuta, brenda kohës që ke.",
+       "en": "Styles in about 6 minutes, within your time."
+      },
+      {
+       "sq": "Përputhet me pamjen që kërkon.",
+       "en": "Matches the look you want."
+      }
+     ],
+     "cautions": [],
+     "alt": "skin-fade",
+     "styling": "matte-clay",
+     "finishing": "hairspray"
+    },
+    "minimal": {
+     "id": "crew-cut",
+     "score": 91,
+     "reasons": [
+      {
+       "sq": "Funksionon natyrshëm me flokë të drejtë.",
+       "en": "Works naturally with straight hair."
+      },
+      {
+       "sq": "E mbështet mirë dendësi mesatare.",
+       "en": "Suits medium density."
+      },
+      {
+       "sq": "Stilohet në rreth 1 minutë, brenda kohës që ke.",
+       "en": "Styles in about 1 minute, within your time."
+      },
+      {
+       "sq": "Përputhet me pamjen që kërkon.",
+       "en": "Matches the look you want."
+      }
+     ],
+     "cautions": [],
+     "alt": "textured-crop",
+     "styling": "matte-paste",
+     "finishing": null
+    }
+   },
+   "thin": {
+    "id": "mid-fade",
+    "styling": "matte-clay",
+    "finishing": "powder"
+   },
+   "excluded": []
+  },
+  "round-wavy": {
+   "lanes": {
+    "pro": {
+     "id": "mid-fade",
+     "score": 95,
+     "reasons": [
+      {
+       "sq": "I shkon shumë mirë fytyrë të rrumbullakët.",
+       "en": "Works very well with a round face."
+      },
+      {
+       "sq": "Funksionon natyrshëm me flokë me valë.",
+       "en": "Works naturally with wavy hair."
+      },
+      {
+       "sq": "E mbështet mirë dendësi mesatare.",
+       "en": "Suits medium density."
+      },
+      {
+       "sq": "Stilohet në rreth 5 minuta, brenda kohës që ke.",
+       "en": "Styles in about 5 minutes, within your time."
+      }
+     ],
+     "cautions": [],
+     "alt": "quiff",
+     "styling": "matte-clay",
+     "finishing": null
+    },
+    "modern": {
+     "id": "quiff",
+     "score": 100,
+     "reasons": [
+      {
+       "sq": "I shkon shumë mirë fytyrë të rrumbullakët.",
+       "en": "Works very well with a round face."
+      },
+      {
+       "sq": "Funksionon natyrshëm me flokë me valë.",
+       "en": "Works naturally with wavy hair."
+      },
+      {
+       "sq": "E mbështet mirë dendësi mesatare.",
+       "en": "Suits medium density."
+      },
+      {
+       "sq": "Stilohet në rreth 6 minuta, brenda kohës që ke.",
+       "en": "Styles in about 6 minutes, within your time."
+      },
+      {
+       "sq": "Përputhet me pamjen që kërkon.",
+       "en": "Matches the look you want."
+      }
+     ],
+     "cautions": [],
+     "alt": "skin-fade",
+     "styling": "matte-clay",
+     "finishing": "hairspray"
+    },
+    "minimal": {
+     "id": "crew-cut",
+     "score": 91,
+     "reasons": [
+      {
+       "sq": "Funksionon natyrshëm me flokë me valë.",
+       "en": "Works naturally with wavy hair."
+      },
+      {
+       "sq": "E mbështet mirë dendësi mesatare.",
+       "en": "Suits medium density."
+      },
+      {
+       "sq": "Stilohet në rreth 1 minutë, brenda kohës që ke.",
+       "en": "Styles in about 1 minute, within your time."
+      },
+      {
+       "sq": "Përputhet me pamjen që kërkon.",
+       "en": "Matches the look you want."
+      }
+     ],
+     "cautions": [],
+     "alt": "textured-crop",
+     "styling": "matte-paste",
+     "finishing": null
+    }
+   },
+   "thin": {
+    "id": "mid-fade",
+    "styling": "matte-clay",
+    "finishing": "powder"
+   },
+   "excluded": []
+  },
+  "round-curly": {
+   "lanes": {
+    "pro": {
+     "id": "mid-fade",
+     "score": 95,
+     "reasons": [
+      {
+       "sq": "I shkon shumë mirë fytyrë të rrumbullakët.",
+       "en": "Works very well with a round face."
+      },
+      {
+       "sq": "Funksionon natyrshëm me kaçurrela.",
+       "en": "Works naturally with curly hair."
+      },
+      {
+       "sq": "E mbështet mirë dendësi mesatare.",
+       "en": "Suits medium density."
+      },
+      {
+       "sq": "Stilohet në rreth 5 minuta, brenda kohës që ke.",
+       "en": "Styles in about 5 minutes, within your time."
+      }
+     ],
+     "cautions": [],
+     "alt": "skin-fade",
+     "styling": "matte-paste",
+     "finishing": null
+    },
+    "modern": {
+     "id": "skin-fade",
+     "score": 100,
+     "reasons": [
+      {
+       "sq": "I shkon shumë mirë fytyrë të rrumbullakët.",
+       "en": "Works very well with a round face."
+      },
+      {
+       "sq": "Funksionon natyrshëm me kaçurrela.",
+       "en": "Works naturally with curly hair."
+      },
+      {
+       "sq": "E mbështet mirë dendësi mesatare.",
+       "en": "Suits medium density."
+      },
+      {
+       "sq": "Stilohet në rreth 4 minuta, brenda kohës që ke.",
+       "en": "Styles in about 4 minutes, within your time."
+      },
+      {
+       "sq": "Përputhet me pamjen që kërkon.",
+       "en": "Matches the look you want."
+      }
+     ],
+     "cautions": [],
+     "alt": "high-fade",
+     "styling": "matte-paste",
+     "finishing": null
+    },
+    "minimal": {
+     "id": "textured-crop",
+     "score": 84,
+     "reasons": [
+      {
+       "sq": "Funksionon natyrshëm me kaçurrela.",
+       "en": "Works naturally with curly hair."
+      },
+      {
+       "sq": "E mbështet mirë dendësi mesatare.",
+       "en": "Suits medium density."
+      },
+      {
+       "sq": "Përputhet me pamjen që kërkon.",
+       "en": "Matches the look you want."
+      }
+     ],
+     "cautions": [
+      {
+       "sq": "Kërkon rreth 4 minuta stilim, më shumë se sa ke zgjedhur.",
+       "en": "Needs about 4 minutes of styling, more than you chose."
+      }
+     ],
+     "alt": "crew-cut",
+     "styling": "matte-paste",
+     "finishing": "sea-salt-spray"
+    }
+   },
+   "thin": {
+    "id": "mid-fade",
+    "styling": "matte-paste",
+    "finishing": null
+   },
+   "excluded": []
+  },
+  "round-coily": {
+   "lanes": {
+    "pro": {
+     "id": "mid-fade",
+     "score": 95,
+     "reasons": [
+      {
+       "sq": "I shkon shumë mirë fytyrë të rrumbullakët.",
+       "en": "Works very well with a round face."
+      },
+      {
+       "sq": "Funksionon natyrshëm me flokë shumë kaçurrela.",
+       "en": "Works naturally with coily hair."
+      },
+      {
+       "sq": "E mbështet mirë dendësi mesatare.",
+       "en": "Suits medium density."
+      },
+      {
+       "sq": "Stilohet në rreth 5 minuta, brenda kohës që ke.",
+       "en": "Styles in about 5 minutes, within your time."
+      }
+     ],
+     "cautions": [],
+     "alt": "skin-fade",
+     "styling": "matte-paste",
+     "finishing": null
+    },
+    "modern": {
+     "id": "skin-fade",
+     "score": 100,
+     "reasons": [
+      {
+       "sq": "I shkon shumë mirë fytyrë të rrumbullakët.",
+       "en": "Works very well with a round face."
+      },
+      {
+       "sq": "Funksionon natyrshëm me flokë shumë kaçurrela.",
+       "en": "Works naturally with coily hair."
+      },
+      {
+       "sq": "E mbështet mirë dendësi mesatare.",
+       "en": "Suits medium density."
+      },
+      {
+       "sq": "Stilohet në rreth 4 minuta, brenda kohës që ke.",
+       "en": "Styles in about 4 minutes, within your time."
+      },
+      {
+       "sq": "Përputhet me pamjen që kërkon.",
+       "en": "Matches the look you want."
+      }
+     ],
+     "cautions": [],
+     "alt": "high-fade",
+     "styling": "matte-paste",
+     "finishing": null
+    },
+    "minimal": {
+     "id": "crew-cut",
+     "score": 83,
+     "reasons": [
+      {
+       "sq": "E mbështet mirë dendësi mesatare.",
+       "en": "Suits medium density."
+      },
+      {
+       "sq": "Stilohet në rreth 1 minutë, brenda kohës që ke.",
+       "en": "Styles in about 1 minute, within your time."
+      },
+      {
+       "sq": "Përputhet me pamjen që kërkon.",
+       "en": "Matches the look you want."
+      }
+     ],
+     "cautions": [],
+     "alt": "buzz-cut",
+     "styling": "cream",
+     "finishing": null
+    }
+   },
+   "thin": {
+    "id": "mid-fade",
+    "styling": "matte-paste",
+    "finishing": null
+   },
+   "excluded": [
+    {
+     "id": "side-part",
+     "reason": {
+      "sq": "Nuk përshtatet me flokë shumë kaçurrela.",
+      "en": "Not suited to coily hair."
+     }
+    },
+    {
+     "id": "slick-back",
+     "reason": {
+      "sq": "Nuk përshtatet me flokë shumë kaçurrela.",
+      "en": "Not suited to coily hair."
+     }
+    },
+    {
+     "id": "pompadour",
+     "reason": {
+      "sq": "Nuk përshtatet me flokë shumë kaçurrela.",
+      "en": "Not suited to coily hair."
+     }
+    },
+    {
+     "id": "quiff",
+     "reason": {
+      "sq": "Nuk përshtatet me flokë shumë kaçurrela.",
+      "en": "Not suited to coily hair."
+     }
+    }
+   ]
+  },
+  "square-straight": {
+   "lanes": {
+    "pro": {
+     "id": "crew-cut",
+     "score": 100,
+     "reasons": [
+      {
+       "sq": "I shkon shumë mirë fytyrë katrore.",
+       "en": "Works very well with a square face."
+      },
+      {
+       "sq": "Funksionon natyrshëm me flokë të drejtë.",
+       "en": "Works naturally with straight hair."
+      },
+      {
+       "sq": "E mbështet mirë dendësi mesatare.",
+       "en": "Suits medium density."
+      },
+      {
+       "sq": "Stilohet në rreth 1 minutë, brenda kohës që ke.",
+       "en": "Styles in about 1 minute, within your time."
+      },
+      {
+       "sq": "Përputhet me pamjen që kërkon.",
+       "en": "Matches the look you want."
+      }
+     ],
+     "cautions": [],
+     "alt": "low-fade",
+     "styling": "matte-paste",
+     "finishing": null
+    },
+    "modern": {
+     "id": "textured-crop",
+     "score": 100,
+     "reasons": [
+      {
+       "sq": "I shkon shumë mirë fytyrë katrore.",
+       "en": "Works very well with a square face."
+      },
+      {
+       "sq": "Funksionon natyrshëm me flokë të drejtë.",
+       "en": "Works naturally with straight hair."
+      },
+      {
+       "sq": "E mbështet mirë dendësi mesatare.",
+       "en": "Suits medium density."
+      },
+      {
+       "sq": "Stilohet në rreth 4 minuta, brenda kohës që ke.",
+       "en": "Styles in about 4 minutes, within your time."
+      },
+      {
+       "sq": "Përputhet me pamjen që kërkon.",
+       "en": "Matches the look you want."
+      }
+     ],
+     "cautions": [],
+     "alt": "mid-fade",
+     "styling": "matte-clay",
+     "finishing": "sea-salt-spray"
+    },
+    "minimal": {
+     "id": "buzz-cut",
+     "score": 100,
+     "reasons": [
+      {
+       "sq": "I shkon shumë mirë fytyrë katrore.",
+       "en": "Works very well with a square face."
+      },
+      {
+       "sq": "Funksionon natyrshëm me flokë të drejtë.",
+       "en": "Works naturally with straight hair."
+      },
+      {
+       "sq": "E mbështet mirë dendësi mesatare.",
+       "en": "Suits medium density."
+      },
+      {
+       "sq": "Nuk ka nevojë për stilim.",
+       "en": "No styling needed."
+      },
+      {
+       "sq": "Përputhet me pamjen që kërkon.",
+       "en": "Matches the look you want."
+      }
+     ],
+     "cautions": [],
+     "alt": "low-fade",
+     "styling": null,
+     "finishing": null
+    }
+   },
+   "thin": {
+    "id": "crew-cut",
+    "styling": "matte-paste",
+    "finishing": "powder"
+   },
+   "excluded": []
+  },
+  "square-wavy": {
+   "lanes": {
+    "pro": {
+     "id": "crew-cut",
+     "score": 100,
+     "reasons": [
+      {
+       "sq": "I shkon shumë mirë fytyrë katrore.",
+       "en": "Works very well with a square face."
+      },
+      {
+       "sq": "Funksionon natyrshëm me flokë me valë.",
+       "en": "Works naturally with wavy hair."
+      },
+      {
+       "sq": "E mbështet mirë dendësi mesatare.",
+       "en": "Suits medium density."
+      },
+      {
+       "sq": "Stilohet në rreth 1 minutë, brenda kohës që ke.",
+       "en": "Styles in about 1 minute, within your time."
+      },
+      {
+       "sq": "Përputhet me pamjen që kërkon.",
+       "en": "Matches the look you want."
+      }
+     ],
+     "cautions": [],
+     "alt": "low-fade",
+     "styling": "matte-paste",
+     "finishing": null
+    },
+    "modern": {
+     "id": "textured-crop",
+     "score": 100,
+     "reasons": [
+      {
+       "sq": "I shkon shumë mirë fytyrë katrore.",
+       "en": "Works very well with a square face."
+      },
+      {
+       "sq": "Funksionon natyrshëm me flokë me valë.",
+       "en": "Works naturally with wavy hair."
+      },
+      {
+       "sq": "E mbështet mirë dendësi mesatare.",
+       "en": "Suits medium density."
+      },
+      {
+       "sq": "Stilohet në rreth 4 minuta, brenda kohës që ke.",
+       "en": "Styles in about 4 minutes, within your time."
+      },
+      {
+       "sq": "Përputhet me pamjen që kërkon.",
+       "en": "Matches the look you want."
+      }
+     ],
+     "cautions": [],
+     "alt": "mid-fade",
+     "styling": "matte-clay",
+     "finishing": "sea-salt-spray"
+    },
+    "minimal": {
+     "id": "buzz-cut",
+     "score": 100,
+     "reasons": [
+      {
+       "sq": "I shkon shumë mirë fytyrë katrore.",
+       "en": "Works very well with a square face."
+      },
+      {
+       "sq": "Funksionon natyrshëm me flokë me valë.",
+       "en": "Works naturally with wavy hair."
+      },
+      {
+       "sq": "E mbështet mirë dendësi mesatare.",
+       "en": "Suits medium density."
+      },
+      {
+       "sq": "Nuk ka nevojë për stilim.",
+       "en": "No styling needed."
+      },
+      {
+       "sq": "Përputhet me pamjen që kërkon.",
+       "en": "Matches the look you want."
+      }
+     ],
+     "cautions": [],
+     "alt": "low-fade",
+     "styling": null,
+     "finishing": null
+    }
+   },
+   "thin": {
+    "id": "crew-cut",
+    "styling": "matte-paste",
+    "finishing": "powder"
+   },
+   "excluded": []
+  },
+  "square-curly": {
+   "lanes": {
+    "pro": {
+     "id": "low-fade",
+     "score": 100,
+     "reasons": [
+      {
+       "sq": "I shkon shumë mirë fytyrë katrore.",
+       "en": "Works very well with a square face."
+      },
+      {
+       "sq": "Funksionon natyrshëm me kaçurrela.",
+       "en": "Works naturally with curly hair."
+      },
+      {
+       "sq": "E mbështet mirë dendësi mesatare.",
+       "en": "Suits medium density."
+      },
+      {
+       "sq": "Stilohet në rreth 4 minuta, brenda kohës që ke.",
+       "en": "Styles in about 4 minutes, within your time."
+      },
+      {
+       "sq": "Përputhet me pamjen që kërkon.",
+       "en": "Matches the look you want."
+      }
+     ],
+     "cautions": [],
+     "alt": "taper-fade",
+     "styling": "cream",
+     "finishing": null
+    },
+    "modern": {
+     "id": "textured-crop",
+     "score": 100,
+     "reasons": [
+      {
+       "sq": "I shkon shumë mirë fytyrë katrore.",
+       "en": "Works very well with a square face."
+      },
+      {
+       "sq": "Funksionon natyrshëm me kaçurrela.",
+       "en": "Works naturally with curly hair."
+      },
+      {
+       "sq": "E mbështet mirë dendësi mesatare.",
+       "en": "Suits medium density."
+      },
+      {
+       "sq": "Stilohet në rreth 4 minuta, brenda kohës që ke.",
+       "en": "Styles in about 4 minutes, within your time."
+      },
+      {
+       "sq": "Përputhet me pamjen që kërkon.",
+       "en": "Matches the look you want."
+      }
+     ],
+     "cautions": [],
+     "alt": "mid-fade",
+     "styling": "matte-paste",
+     "finishing": "sea-salt-spray"
+    },
+    "minimal": {
+     "id": "buzz-cut",
+     "score": 100,
+     "reasons": [
+      {
+       "sq": "I shkon shumë mirë fytyrë katrore.",
+       "en": "Works very well with a square face."
+      },
+      {
+       "sq": "Funksionon natyrshëm me kaçurrela.",
+       "en": "Works naturally with curly hair."
+      },
+      {
+       "sq": "E mbështet mirë dendësi mesatare.",
+       "en": "Suits medium density."
+      },
+      {
+       "sq": "Nuk ka nevojë për stilim.",
+       "en": "No styling needed."
+      },
+      {
+       "sq": "Përputhet me pamjen që kërkon.",
+       "en": "Matches the look you want."
+      }
+     ],
+     "cautions": [],
+     "alt": "crew-cut",
+     "styling": null,
+     "finishing": null
+    }
+   },
+   "thin": {
+    "id": "taper-fade",
+    "styling": "matte-paste",
+    "finishing": null
+   },
+   "excluded": []
+  },
+  "square-coily": {
+   "lanes": {
+    "pro": {
+     "id": "low-fade",
+     "score": 100,
+     "reasons": [
+      {
+       "sq": "I shkon shumë mirë fytyrë katrore.",
+       "en": "Works very well with a square face."
+      },
+      {
+       "sq": "Funksionon natyrshëm me flokë shumë kaçurrela.",
+       "en": "Works naturally with coily hair."
+      },
+      {
+       "sq": "E mbështet mirë dendësi mesatare.",
+       "en": "Suits medium density."
+      },
+      {
+       "sq": "Stilohet në rreth 4 minuta, brenda kohës që ke.",
+       "en": "Styles in about 4 minutes, within your time."
+      },
+      {
+       "sq": "Përputhet me pamjen që kërkon.",
+       "en": "Matches the look you want."
+      }
+     ],
+     "cautions": [],
+     "alt": "taper-fade",
+     "styling": "cream",
+     "finishing": null
+    },
+    "modern": {
+     "id": "mid-fade",
+     "score": 100,
+     "reasons": [
+      {
+       "sq": "I shkon shumë mirë fytyrë katrore.",
+       "en": "Works very well with a square face."
+      },
+      {
+       "sq": "Funksionon natyrshëm me flokë shumë kaçurrela.",
+       "en": "Works naturally with coily hair."
+      },
+      {
+       "sq": "E mbështet mirë dendësi mesatare.",
+       "en": "Suits medium density."
+      },
+      {
+       "sq": "Stilohet në rreth 5 minuta, brenda kohës që ke.",
+       "en": "Styles in about 5 minutes, within your time."
+      },
+      {
+       "sq": "Përputhet me pamjen që kërkon.",
+       "en": "Matches the look you want."
+      }
+     ],
+     "cautions": [],
+     "alt": "skin-fade",
+     "styling": "matte-paste",
+     "finishing": null
+    },
+    "minimal": {
+     "id": "buzz-cut",
+     "score": 100,
+     "reasons": [
+      {
+       "sq": "I shkon shumë mirë fytyrë katrore.",
+       "en": "Works very well with a square face."
+      },
+      {
+       "sq": "Funksionon natyrshëm me flokë shumë kaçurrela.",
+       "en": "Works naturally with coily hair."
+      },
+      {
+       "sq": "E mbështet mirë dendësi mesatare.",
+       "en": "Suits medium density."
+      },
+      {
+       "sq": "Nuk ka nevojë për stilim.",
+       "en": "No styling needed."
+      },
+      {
+       "sq": "Përputhet me pamjen që kërkon.",
+       "en": "Matches the look you want."
+      }
+     ],
+     "cautions": [],
+     "alt": "crew-cut",
+     "styling": null,
+     "finishing": null
+    }
+   },
+   "thin": {
+    "id": "taper-fade",
+    "styling": "cream",
+    "finishing": null
+   },
+   "excluded": [
+    {
+     "id": "side-part",
+     "reason": {
+      "sq": "Nuk përshtatet me flokë shumë kaçurrela.",
+      "en": "Not suited to coily hair."
+     }
+    },
+    {
+     "id": "slick-back",
+     "reason": {
+      "sq": "Nuk përshtatet me flokë shumë kaçurrela.",
+      "en": "Not suited to coily hair."
+     }
+    },
+    {
+     "id": "pompadour",
+     "reason": {
+      "sq": "Nuk përshtatet me flokë shumë kaçurrela.",
+      "en": "Not suited to coily hair."
+     }
+    },
+    {
+     "id": "quiff",
+     "reason": {
+      "sq": "Nuk përshtatet me flokë shumë kaçurrela.",
+      "en": "Not suited to coily hair."
+     }
+    }
+   ]
+  },
+  "rectangle-straight": {
+   "lanes": {
+    "pro": {
+     "id": "low-fade",
+     "score": 100,
+     "reasons": [
+      {
+       "sq": "I shkon shumë mirë fytyrë të zgjatur.",
+       "en": "Works very well with a rectangle face."
+      },
+      {
+       "sq": "Funksionon natyrshëm me flokë të drejtë.",
+       "en": "Works naturally with straight hair."
+      },
+      {
+       "sq": "E mbështet mirë dendësi mesatare.",
+       "en": "Suits medium density."
+      },
+      {
+       "sq": "Stilohet në rreth 4 minuta, brenda kohës që ke.",
+       "en": "Styles in about 4 minutes, within your time."
+      },
+      {
+       "sq": "Përputhet me pamjen që kërkon.",
+       "en": "Matches the look you want."
+      }
+     ],
+     "cautions": [],
+     "alt": "taper-fade",
+     "styling": "matte-paste",
+     "finishing": null
+    },
+    "modern": {
+     "id": "french-crop",
+     "score": 100,
+     "reasons": [
+      {
+       "sq": "I shkon shumë mirë fytyrë të zgjatur.",
+       "en": "Works very well with a rectangle face."
+      },
+      {
+       "sq": "Funksionon natyrshëm me flokë të drejtë.",
+       "en": "Works naturally with straight hair."
+      },
+      {
+       "sq": "E mbështet mirë dendësi mesatare.",
+       "en": "Suits medium density."
+      },
+      {
+       "sq": "Stilohet në rreth 3 minuta, brenda kohës që ke.",
+       "en": "Styles in about 3 minutes, within your time."
+      },
+      {
+       "sq": "Përputhet me pamjen që kërkon.",
+       "en": "Matches the look you want."
+      }
+     ],
+     "cautions": [],
+     "alt": "taper-fade",
+     "styling": "matte-paste",
+     "finishing": "powder"
+    },
+    "minimal": {
+     "id": "buzz-cut",
+     "score": 91,
+     "reasons": [
+      {
+       "sq": "Funksionon natyrshëm me flokë të drejtë.",
+       "en": "Works naturally with straight hair."
+      },
+      {
+       "sq": "E mbështet mirë dendësi mesatare.",
+       "en": "Suits medium density."
+      },
+      {
+       "sq": "Nuk ka nevojë për stilim.",
+       "en": "No styling needed."
+      },
+      {
+       "sq": "Përputhet me pamjen që kërkon.",
+       "en": "Matches the look you want."
+      }
+     ],
+     "cautions": [],
+     "alt": "crew-cut",
+     "styling": null,
+     "finishing": null
+    }
+   },
+   "thin": {
+    "id": "taper-fade",
+    "styling": "matte-paste",
+    "finishing": "powder"
+   },
+   "excluded": [
+    {
+     "id": "high-fade",
+     "reason": {
+      "sq": "Zakonisht nuk i shkon fytyrë të zgjatur.",
+      "en": "Usually not flattering on a rectangle face."
+     }
+    },
+    {
+     "id": "pompadour",
+     "reason": {
+      "sq": "Zakonisht nuk i shkon fytyrë të zgjatur.",
+      "en": "Usually not flattering on a rectangle face."
+     }
+    }
+   ]
+  },
+  "rectangle-wavy": {
+   "lanes": {
+    "pro": {
+     "id": "low-fade",
+     "score": 100,
+     "reasons": [
+      {
+       "sq": "I shkon shumë mirë fytyrë të zgjatur.",
+       "en": "Works very well with a rectangle face."
+      },
+      {
+       "sq": "Funksionon natyrshëm me flokë me valë.",
+       "en": "Works naturally with wavy hair."
+      },
+      {
+       "sq": "E mbështet mirë dendësi mesatare.",
+       "en": "Suits medium density."
+      },
+      {
+       "sq": "Stilohet në rreth 4 minuta, brenda kohës që ke.",
+       "en": "Styles in about 4 minutes, within your time."
+      },
+      {
+       "sq": "Përputhet me pamjen që kërkon.",
+       "en": "Matches the look you want."
+      }
+     ],
+     "cautions": [],
+     "alt": "taper-fade",
+     "styling": "matte-paste",
+     "finishing": null
+    },
+    "modern": {
+     "id": "french-crop",
+     "score": 100,
+     "reasons": [
+      {
+       "sq": "I shkon shumë mirë fytyrë të zgjatur.",
+       "en": "Works very well with a rectangle face."
+      },
+      {
+       "sq": "Funksionon natyrshëm me flokë me valë.",
+       "en": "Works naturally with wavy hair."
+      },
+      {
+       "sq": "E mbështet mirë dendësi mesatare.",
+       "en": "Suits medium density."
+      },
+      {
+       "sq": "Stilohet në rreth 3 minuta, brenda kohës që ke.",
+       "en": "Styles in about 3 minutes, within your time."
+      },
+      {
+       "sq": "Përputhet me pamjen që kërkon.",
+       "en": "Matches the look you want."
+      }
+     ],
+     "cautions": [],
+     "alt": "taper-fade",
+     "styling": "matte-paste",
+     "finishing": "powder"
+    },
+    "minimal": {
+     "id": "buzz-cut",
+     "score": 91,
+     "reasons": [
+      {
+       "sq": "Funksionon natyrshëm me flokë me valë.",
+       "en": "Works naturally with wavy hair."
+      },
+      {
+       "sq": "E mbështet mirë dendësi mesatare.",
+       "en": "Suits medium density."
+      },
+      {
+       "sq": "Nuk ka nevojë për stilim.",
+       "en": "No styling needed."
+      },
+      {
+       "sq": "Përputhet me pamjen që kërkon.",
+       "en": "Matches the look you want."
+      }
+     ],
+     "cautions": [],
+     "alt": "crew-cut",
+     "styling": null,
+     "finishing": null
+    }
+   },
+   "thin": {
+    "id": "taper-fade",
+    "styling": "matte-paste",
+    "finishing": "powder"
+   },
+   "excluded": [
+    {
+     "id": "high-fade",
+     "reason": {
+      "sq": "Zakonisht nuk i shkon fytyrë të zgjatur.",
+      "en": "Usually not flattering on a rectangle face."
+     }
+    },
+    {
+     "id": "pompadour",
+     "reason": {
+      "sq": "Zakonisht nuk i shkon fytyrë të zgjatur.",
+      "en": "Usually not flattering on a rectangle face."
+     }
+    }
+   ]
+  },
+  "rectangle-curly": {
+   "lanes": {
+    "pro": {
+     "id": "low-fade",
+     "score": 100,
+     "reasons": [
+      {
+       "sq": "I shkon shumë mirë fytyrë të zgjatur.",
+       "en": "Works very well with a rectangle face."
+      },
+      {
+       "sq": "Funksionon natyrshëm me kaçurrela.",
+       "en": "Works naturally with curly hair."
+      },
+      {
+       "sq": "E mbështet mirë dendësi mesatare.",
+       "en": "Suits medium density."
+      },
+      {
+       "sq": "Stilohet në rreth 4 minuta, brenda kohës që ke.",
+       "en": "Styles in about 4 minutes, within your time."
+      },
+      {
+       "sq": "Përputhet me pamjen që kërkon.",
+       "en": "Matches the look you want."
+      }
+     ],
+     "cautions": [],
+     "alt": "taper-fade",
+     "styling": "cream",
+     "finishing": null
+    },
+    "modern": {
+     "id": "taper-fade",
+     "score": 95,
+     "reasons": [
+      {
+       "sq": "I shkon shumë mirë fytyrë të zgjatur.",
+       "en": "Works very well with a rectangle face."
+      },
+      {
+       "sq": "Funksionon natyrshëm me kaçurrela.",
+       "en": "Works naturally with curly hair."
+      },
+      {
+       "sq": "E mbështet mirë dendësi mesatare.",
+       "en": "Suits medium density."
+      },
+      {
+       "sq": "Stilohet në rreth 4 minuta, brenda kohës që ke.",
+       "en": "Styles in about 4 minutes, within your time."
+      }
+     ],
+     "cautions": [],
+     "alt": "french-crop",
+     "styling": "cream",
+     "finishing": null
+    },
+    "minimal": {
+     "id": "buzz-cut",
+     "score": 91,
+     "reasons": [
+      {
+       "sq": "Funksionon natyrshëm me kaçurrela.",
+       "en": "Works naturally with curly hair."
+      },
+      {
+       "sq": "E mbështet mirë dendësi mesatare.",
+       "en": "Suits medium density."
+      },
+      {
+       "sq": "Nuk ka nevojë për stilim.",
+       "en": "No styling needed."
+      },
+      {
+       "sq": "Përputhet me pamjen që kërkon.",
+       "en": "Matches the look you want."
+      }
+     ],
+     "cautions": [],
+     "alt": "french-crop",
+     "styling": null,
+     "finishing": null
+    }
+   },
+   "thin": {
+    "id": "taper-fade",
+    "styling": "matte-paste",
+    "finishing": null
+   },
+   "excluded": [
+    {
+     "id": "high-fade",
+     "reason": {
+      "sq": "Zakonisht nuk i shkon fytyrë të zgjatur.",
+      "en": "Usually not flattering on a rectangle face."
+     }
+    },
+    {
+     "id": "pompadour",
+     "reason": {
+      "sq": "Zakonisht nuk i shkon fytyrë të zgjatur.",
+      "en": "Usually not flattering on a rectangle face."
+     }
+    }
+   ]
+  },
+  "rectangle-coily": {
+   "lanes": {
+    "pro": {
+     "id": "low-fade",
+     "score": 100,
+     "reasons": [
+      {
+       "sq": "I shkon shumë mirë fytyrë të zgjatur.",
+       "en": "Works very well with a rectangle face."
+      },
+      {
+       "sq": "Funksionon natyrshëm me flokë shumë kaçurrela.",
+       "en": "Works naturally with coily hair."
+      },
+      {
+       "sq": "E mbështet mirë dendësi mesatare.",
+       "en": "Suits medium density."
+      },
+      {
+       "sq": "Stilohet në rreth 4 minuta, brenda kohës që ke.",
+       "en": "Styles in about 4 minutes, within your time."
+      },
+      {
+       "sq": "Përputhet me pamjen që kërkon.",
+       "en": "Matches the look you want."
+      }
+     ],
+     "cautions": [],
+     "alt": "taper-fade",
+     "styling": "cream",
+     "finishing": null
+    },
+    "modern": {
+     "id": "taper-fade",
+     "score": 95,
+     "reasons": [
+      {
+       "sq": "I shkon shumë mirë fytyrë të zgjatur.",
+       "en": "Works very well with a rectangle face."
+      },
+      {
+       "sq": "Funksionon natyrshëm me flokë shumë kaçurrela.",
+       "en": "Works naturally with coily hair."
+      },
+      {
+       "sq": "E mbështet mirë dendësi mesatare.",
+       "en": "Suits medium density."
+      },
+      {
+       "sq": "Stilohet në rreth 4 minuta, brenda kohës që ke.",
+       "en": "Styles in about 4 minutes, within your time."
+      }
+     ],
+     "cautions": [],
+     "alt": "mid-fade",
+     "styling": "cream",
+     "finishing": null
+    },
+    "minimal": {
+     "id": "buzz-cut",
+     "score": 91,
+     "reasons": [
+      {
+       "sq": "Funksionon natyrshëm me flokë shumë kaçurrela.",
+       "en": "Works naturally with coily hair."
+      },
+      {
+       "sq": "E mbështet mirë dendësi mesatare.",
+       "en": "Suits medium density."
+      },
+      {
+       "sq": "Nuk ka nevojë për stilim.",
+       "en": "No styling needed."
+      },
+      {
+       "sq": "Përputhet me pamjen që kërkon.",
+       "en": "Matches the look you want."
+      }
+     ],
+     "cautions": [],
+     "alt": "crew-cut",
+     "styling": null,
+     "finishing": null
+    }
+   },
+   "thin": {
+    "id": "taper-fade",
+    "styling": "cream",
+    "finishing": null
+   },
+   "excluded": [
+    {
+     "id": "high-fade",
+     "reason": {
+      "sq": "Zakonisht nuk i shkon fytyrë të zgjatur.",
+      "en": "Usually not flattering on a rectangle face."
+     }
+    },
+    {
+     "id": "side-part",
+     "reason": {
+      "sq": "Nuk përshtatet me flokë shumë kaçurrela.",
+      "en": "Not suited to coily hair."
+     }
+    },
+    {
+     "id": "slick-back",
+     "reason": {
+      "sq": "Nuk përshtatet me flokë shumë kaçurrela.",
+      "en": "Not suited to coily hair."
+     }
+    },
+    {
+     "id": "pompadour",
+     "reason": {
+      "sq": "Nuk përshtatet me flokë shumë kaçurrela.",
+      "en": "Not suited to coily hair."
+     }
+    },
+    {
+     "id": "quiff",
+     "reason": {
+      "sq": "Nuk përshtatet me flokë shumë kaçurrela.",
+      "en": "Not suited to coily hair."
+     }
+    }
+   ]
+  },
+  "heart-straight": {
+   "lanes": {
+    "pro": {
+     "id": "taper-fade",
+     "score": 100,
+     "reasons": [
+      {
+       "sq": "I shkon shumë mirë fytyrë zemër.",
+       "en": "Works very well with a heart-shaped face."
+      },
+      {
+       "sq": "Funksionon natyrshëm me flokë të drejtë.",
+       "en": "Works naturally with straight hair."
+      },
+      {
+       "sq": "E mbështet mirë dendësi mesatare.",
+       "en": "Suits medium density."
+      },
+      {
+       "sq": "Stilohet në rreth 4 minuta, brenda kohës që ke.",
+       "en": "Styles in about 4 minutes, within your time."
+      },
+      {
+       "sq": "Përputhet me pamjen që kërkon.",
+       "en": "Matches the look you want."
+      }
+     ],
+     "cautions": [],
+     "alt": "side-part",
+     "styling": "pomade-water",
+     "finishing": null
+    },
+    "modern": {
+     "id": "french-crop",
+     "score": 100,
+     "reasons": [
+      {
+       "sq": "I shkon shumë mirë fytyrë zemër.",
+       "en": "Works very well with a heart-shaped face."
+      },
+      {
+       "sq": "Funksionon natyrshëm me flokë të drejtë.",
+       "en": "Works naturally with straight hair."
+      },
+      {
+       "sq": "E mbështet mirë dendësi mesatare.",
+       "en": "Suits medium density."
+      },
+      {
+       "sq": "Stilohet në rreth 3 minuta, brenda kohës që ke.",
+       "en": "Styles in about 3 minutes, within your time."
+      },
+      {
+       "sq": "Përputhet me pamjen që kërkon.",
+       "en": "Matches the look you want."
+      }
+     ],
+     "cautions": [],
+     "alt": "textured-crop",
+     "styling": "matte-paste",
+     "finishing": "powder"
+    },
+    "minimal": {
+     "id": "textured-crop",
+     "score": 93,
+     "reasons": [
+      {
+       "sq": "I shkon shumë mirë fytyrë zemër.",
+       "en": "Works very well with a heart-shaped face."
+      },
+      {
+       "sq": "Funksionon natyrshëm me flokë të drejtë.",
+       "en": "Works naturally with straight hair."
+      },
+      {
+       "sq": "E mbështet mirë dendësi mesatare.",
+       "en": "Suits medium density."
+      },
+      {
+       "sq": "Përputhet me pamjen që kërkon.",
+       "en": "Matches the look you want."
+      }
+     ],
+     "cautions": [
+      {
+       "sq": "Kërkon rreth 4 minuta stilim, më shumë se sa ke zgjedhur.",
+       "en": "Needs about 4 minutes of styling, more than you chose."
+      }
+     ],
+     "alt": "crew-cut",
+     "styling": "matte-clay",
+     "finishing": "sea-salt-spray"
+    }
+   },
+   "thin": {
+    "id": "taper-fade",
+    "styling": "matte-paste",
+    "finishing": "powder"
+   },
+   "excluded": [
+    {
+     "id": "slick-back",
+     "reason": {
+      "sq": "Zakonisht nuk i shkon fytyrë zemër.",
+      "en": "Usually not flattering on a heart-shaped face."
+     }
+    }
+   ]
+  },
+  "heart-wavy": {
+   "lanes": {
+    "pro": {
+     "id": "taper-fade",
+     "score": 100,
+     "reasons": [
+      {
+       "sq": "I shkon shumë mirë fytyrë zemër.",
+       "en": "Works very well with a heart-shaped face."
+      },
+      {
+       "sq": "Funksionon natyrshëm me flokë me valë.",
+       "en": "Works naturally with wavy hair."
+      },
+      {
+       "sq": "E mbështet mirë dendësi mesatare.",
+       "en": "Suits medium density."
+      },
+      {
+       "sq": "Stilohet në rreth 4 minuta, brenda kohës që ke.",
+       "en": "Styles in about 4 minutes, within your time."
+      },
+      {
+       "sq": "Përputhet me pamjen që kërkon.",
+       "en": "Matches the look you want."
+      }
+     ],
+     "cautions": [],
+     "alt": "side-part",
+     "styling": "cream",
+     "finishing": null
+    },
+    "modern": {
+     "id": "french-crop",
+     "score": 100,
+     "reasons": [
+      {
+       "sq": "I shkon shumë mirë fytyrë zemër.",
+       "en": "Works very well with a heart-shaped face."
+      },
+      {
+       "sq": "Funksionon natyrshëm me flokë me valë.",
+       "en": "Works naturally with wavy hair."
+      },
+      {
+       "sq": "E mbështet mirë dendësi mesatare.",
+       "en": "Suits medium density."
+      },
+      {
+       "sq": "Stilohet në rreth 3 minuta, brenda kohës që ke.",
+       "en": "Styles in about 3 minutes, within your time."
+      },
+      {
+       "sq": "Përputhet me pamjen që kërkon.",
+       "en": "Matches the look you want."
+      }
+     ],
+     "cautions": [],
+     "alt": "textured-crop",
+     "styling": "matte-paste",
+     "finishing": "powder"
+    },
+    "minimal": {
+     "id": "textured-crop",
+     "score": 93,
+     "reasons": [
+      {
+       "sq": "I shkon shumë mirë fytyrë zemër.",
+       "en": "Works very well with a heart-shaped face."
+      },
+      {
+       "sq": "Funksionon natyrshëm me flokë me valë.",
+       "en": "Works naturally with wavy hair."
+      },
+      {
+       "sq": "E mbështet mirë dendësi mesatare.",
+       "en": "Suits medium density."
+      },
+      {
+       "sq": "Përputhet me pamjen që kërkon.",
+       "en": "Matches the look you want."
+      }
+     ],
+     "cautions": [
+      {
+       "sq": "Kërkon rreth 4 minuta stilim, më shumë se sa ke zgjedhur.",
+       "en": "Needs about 4 minutes of styling, more than you chose."
+      }
+     ],
+     "alt": "crew-cut",
+     "styling": "matte-clay",
+     "finishing": "sea-salt-spray"
+    }
+   },
+   "thin": {
+    "id": "taper-fade",
+    "styling": "matte-paste",
+    "finishing": "powder"
+   },
+   "excluded": [
+    {
+     "id": "slick-back",
+     "reason": {
+      "sq": "Zakonisht nuk i shkon fytyrë zemër.",
+      "en": "Usually not flattering on a heart-shaped face."
+     }
+    }
+   ]
+  },
+  "heart-curly": {
+   "lanes": {
+    "pro": {
+     "id": "taper-fade",
+     "score": 100,
+     "reasons": [
+      {
+       "sq": "I shkon shumë mirë fytyrë zemër.",
+       "en": "Works very well with a heart-shaped face."
+      },
+      {
+       "sq": "Funksionon natyrshëm me kaçurrela.",
+       "en": "Works naturally with curly hair."
+      },
+      {
+       "sq": "E mbështet mirë dendësi mesatare.",
+       "en": "Suits medium density."
+      },
+      {
+       "sq": "Stilohet në rreth 4 minuta, brenda kohës që ke.",
+       "en": "Styles in about 4 minutes, within your time."
+      },
+      {
+       "sq": "Përputhet me pamjen që kërkon.",
+       "en": "Matches the look you want."
+      }
+     ],
+     "cautions": [],
+     "alt": "low-fade",
+     "styling": "cream",
+     "finishing": null
+    },
+    "modern": {
+     "id": "textured-crop",
+     "score": 100,
+     "reasons": [
+      {
+       "sq": "I shkon shumë mirë fytyrë zemër.",
+       "en": "Works very well with a heart-shaped face."
+      },
+      {
+       "sq": "Funksionon natyrshëm me kaçurrela.",
+       "en": "Works naturally with curly hair."
+      },
+      {
+       "sq": "E mbështet mirë dendësi mesatare.",
+       "en": "Suits medium density."
+      },
+      {
+       "sq": "Stilohet në rreth 4 minuta, brenda kohës që ke.",
+       "en": "Styles in about 4 minutes, within your time."
+      },
+      {
+       "sq": "Përputhet me pamjen që kërkon.",
+       "en": "Matches the look you want."
+      }
+     ],
+     "cautions": [],
+     "alt": "french-crop",
+     "styling": "matte-paste",
+     "finishing": "sea-salt-spray"
+    },
+    "minimal": {
+     "id": "french-crop",
+     "score": 87,
+     "reasons": [
+      {
+       "sq": "I shkon shumë mirë fytyrë zemër.",
+       "en": "Works very well with a heart-shaped face."
+      },
+      {
+       "sq": "E mbështet mirë dendësi mesatare.",
+       "en": "Suits medium density."
+      },
+      {
+       "sq": "Përputhet me pamjen që kërkon.",
+       "en": "Matches the look you want."
+      }
+     ],
+     "cautions": [
+      {
+       "sq": "Kërkon rreth 3 minuta stilim, më shumë se sa ke zgjedhur.",
+       "en": "Needs about 3 minutes of styling, more than you chose."
+      }
+     ],
+     "alt": "crew-cut",
+     "styling": "matte-paste",
+     "finishing": null
+    }
+   },
+   "thin": {
+    "id": "taper-fade",
+    "styling": "matte-paste",
+    "finishing": null
+   },
+   "excluded": [
+    {
+     "id": "slick-back",
+     "reason": {
+      "sq": "Zakonisht nuk i shkon fytyrë zemër.",
+      "en": "Usually not flattering on a heart-shaped face."
+     }
+    }
+   ]
+  },
+  "heart-coily": {
+   "lanes": {
+    "pro": {
+     "id": "taper-fade",
+     "score": 100,
+     "reasons": [
+      {
+       "sq": "I shkon shumë mirë fytyrë zemër.",
+       "en": "Works very well with a heart-shaped face."
+      },
+      {
+       "sq": "Funksionon natyrshëm me flokë shumë kaçurrela.",
+       "en": "Works naturally with coily hair."
+      },
+      {
+       "sq": "E mbështet mirë dendësi mesatare.",
+       "en": "Suits medium density."
+      },
+      {
+       "sq": "Stilohet në rreth 4 minuta, brenda kohës që ke.",
+       "en": "Styles in about 4 minutes, within your time."
+      },
+      {
+       "sq": "Përputhet me pamjen që kërkon.",
+       "en": "Matches the look you want."
+      }
+     ],
+     "cautions": [],
+     "alt": "low-fade",
+     "styling": "cream",
+     "finishing": null
+    },
+    "modern": {
+     "id": "textured-crop",
+     "score": 93,
+     "reasons": [
+      {
+       "sq": "I shkon shumë mirë fytyrë zemër.",
+       "en": "Works very well with a heart-shaped face."
+      },
+      {
+       "sq": "E mbështet mirë dendësi mesatare.",
+       "en": "Suits medium density."
+      },
+      {
+       "sq": "Stilohet në rreth 4 minuta, brenda kohës që ke.",
+       "en": "Styles in about 4 minutes, within your time."
+      },
+      {
+       "sq": "Përputhet me pamjen që kërkon.",
+       "en": "Matches the look you want."
+      }
+     ],
+     "cautions": [],
+     "alt": "mid-fade",
+     "styling": "matte-paste",
+     "finishing": "sea-salt-spray"
+    },
+    "minimal": {
+     "id": "crew-cut",
+     "score": 83,
+     "reasons": [
+      {
+       "sq": "E mbështet mirë dendësi mesatare.",
+       "en": "Suits medium density."
+      },
+      {
+       "sq": "Stilohet në rreth 1 minutë, brenda kohës që ke.",
+       "en": "Styles in about 1 minute, within your time."
+      },
+      {
+       "sq": "Përputhet me pamjen që kërkon.",
+       "en": "Matches the look you want."
+      }
+     ],
+     "cautions": [],
+     "alt": "buzz-cut",
+     "styling": "cream",
+     "finishing": null
+    }
+   },
+   "thin": {
+    "id": "taper-fade",
+    "styling": "cream",
+    "finishing": null
+   },
+   "excluded": [
+    {
+     "id": "side-part",
+     "reason": {
+      "sq": "Nuk përshtatet me flokë shumë kaçurrela.",
+      "en": "Not suited to coily hair."
+     }
+    },
+    {
+     "id": "slick-back",
+     "reason": {
+      "sq": "Nuk përshtatet me flokë shumë kaçurrela.",
+      "en": "Not suited to coily hair."
+     }
+    },
+    {
+     "id": "pompadour",
+     "reason": {
+      "sq": "Nuk përshtatet me flokë shumë kaçurrela.",
+      "en": "Not suited to coily hair."
+     }
+    },
+    {
+     "id": "quiff",
+     "reason": {
+      "sq": "Nuk përshtatet me flokë shumë kaçurrela.",
+      "en": "Not suited to coily hair."
+     }
+    }
+   ]
+  },
+  "diamond-straight": {
+   "lanes": {
+    "pro": {
+     "id": "taper-fade",
+     "score": 100,
+     "reasons": [
+      {
+       "sq": "I shkon shumë mirë fytyrë diamant.",
+       "en": "Works very well with a diamond face."
+      },
+      {
+       "sq": "Funksionon natyrshëm me flokë të drejtë.",
+       "en": "Works naturally with straight hair."
+      },
+      {
+       "sq": "E mbështet mirë dendësi mesatare.",
+       "en": "Suits medium density."
+      },
+      {
+       "sq": "Stilohet në rreth 4 minuta, brenda kohës që ke.",
+       "en": "Styles in about 4 minutes, within your time."
+      },
+      {
+       "sq": "Përputhet me pamjen që kërkon.",
+       "en": "Matches the look you want."
+      }
+     ],
+     "cautions": [],
+     "alt": "french-crop",
+     "styling": "pomade-water",
+     "finishing": null
+    },
+    "modern": {
+     "id": "french-crop",
+     "score": 100,
+     "reasons": [
+      {
+       "sq": "I shkon shumë mirë fytyrë diamant.",
+       "en": "Works very well with a diamond face."
+      },
+      {
+       "sq": "Funksionon natyrshëm me flokë të drejtë.",
+       "en": "Works naturally with straight hair."
+      },
+      {
+       "sq": "E mbështet mirë dendësi mesatare.",
+       "en": "Suits medium density."
+      },
+      {
+       "sq": "Stilohet në rreth 3 minuta, brenda kohës që ke.",
+       "en": "Styles in about 3 minutes, within your time."
+      },
+      {
+       "sq": "Përputhet me pamjen që kërkon.",
+       "en": "Matches the look you want."
+      }
+     ],
+     "cautions": [],
+     "alt": "textured-crop",
+     "styling": "matte-paste",
+     "finishing": "powder"
+    },
+    "minimal": {
+     "id": "textured-crop",
+     "score": 93,
+     "reasons": [
+      {
+       "sq": "I shkon shumë mirë fytyrë diamant.",
+       "en": "Works very well with a diamond face."
+      },
+      {
+       "sq": "Funksionon natyrshëm me flokë të drejtë.",
+       "en": "Works naturally with straight hair."
+      },
+      {
+       "sq": "E mbështet mirë dendësi mesatare.",
+       "en": "Suits medium density."
+      },
+      {
+       "sq": "Përputhet me pamjen që kërkon.",
+       "en": "Matches the look you want."
+      }
+     ],
+     "cautions": [
+      {
+       "sq": "Kërkon rreth 4 minuta stilim, më shumë se sa ke zgjedhur.",
+       "en": "Needs about 4 minutes of styling, more than you chose."
+      }
+     ],
+     "alt": "buzz-cut",
+     "styling": "matte-clay",
+     "finishing": "sea-salt-spray"
+    }
+   },
+   "thin": {
+    "id": "taper-fade",
+    "styling": "matte-paste",
+    "finishing": "powder"
+   },
+   "excluded": []
+  },
+  "diamond-wavy": {
+   "lanes": {
+    "pro": {
+     "id": "taper-fade",
+     "score": 100,
+     "reasons": [
+      {
+       "sq": "I shkon shumë mirë fytyrë diamant.",
+       "en": "Works very well with a diamond face."
+      },
+      {
+       "sq": "Funksionon natyrshëm me flokë me valë.",
+       "en": "Works naturally with wavy hair."
+      },
+      {
+       "sq": "E mbështet mirë dendësi mesatare.",
+       "en": "Suits medium density."
+      },
+      {
+       "sq": "Stilohet në rreth 4 minuta, brenda kohës që ke.",
+       "en": "Styles in about 4 minutes, within your time."
+      },
+      {
+       "sq": "Përputhet me pamjen që kërkon.",
+       "en": "Matches the look you want."
+      }
+     ],
+     "cautions": [],
+     "alt": "french-crop",
+     "styling": "cream",
+     "finishing": null
+    },
+    "modern": {
+     "id": "french-crop",
+     "score": 100,
+     "reasons": [
+      {
+       "sq": "I shkon shumë mirë fytyrë diamant.",
+       "en": "Works very well with a diamond face."
+      },
+      {
+       "sq": "Funksionon natyrshëm me flokë me valë.",
+       "en": "Works naturally with wavy hair."
+      },
+      {
+       "sq": "E mbështet mirë dendësi mesatare.",
+       "en": "Suits medium density."
+      },
+      {
+       "sq": "Stilohet në rreth 3 minuta, brenda kohës që ke.",
+       "en": "Styles in about 3 minutes, within your time."
+      },
+      {
+       "sq": "Përputhet me pamjen që kërkon.",
+       "en": "Matches the look you want."
+      }
+     ],
+     "cautions": [],
+     "alt": "textured-crop",
+     "styling": "matte-paste",
+     "finishing": "powder"
+    },
+    "minimal": {
+     "id": "textured-crop",
+     "score": 93,
+     "reasons": [
+      {
+       "sq": "I shkon shumë mirë fytyrë diamant.",
+       "en": "Works very well with a diamond face."
+      },
+      {
+       "sq": "Funksionon natyrshëm me flokë me valë.",
+       "en": "Works naturally with wavy hair."
+      },
+      {
+       "sq": "E mbështet mirë dendësi mesatare.",
+       "en": "Suits medium density."
+      },
+      {
+       "sq": "Përputhet me pamjen që kërkon.",
+       "en": "Matches the look you want."
+      }
+     ],
+     "cautions": [
+      {
+       "sq": "Kërkon rreth 4 minuta stilim, më shumë se sa ke zgjedhur.",
+       "en": "Needs about 4 minutes of styling, more than you chose."
+      }
+     ],
+     "alt": "buzz-cut",
+     "styling": "matte-clay",
+     "finishing": "sea-salt-spray"
+    }
+   },
+   "thin": {
+    "id": "taper-fade",
+    "styling": "matte-paste",
+    "finishing": "powder"
+   },
+   "excluded": []
+  },
+  "diamond-curly": {
+   "lanes": {
+    "pro": {
+     "id": "taper-fade",
+     "score": 100,
+     "reasons": [
+      {
+       "sq": "I shkon shumë mirë fytyrë diamant.",
+       "en": "Works very well with a diamond face."
+      },
+      {
+       "sq": "Funksionon natyrshëm me kaçurrela.",
+       "en": "Works naturally with curly hair."
+      },
+      {
+       "sq": "E mbështet mirë dendësi mesatare.",
+       "en": "Suits medium density."
+      },
+      {
+       "sq": "Stilohet në rreth 4 minuta, brenda kohës që ke.",
+       "en": "Styles in about 4 minutes, within your time."
+      },
+      {
+       "sq": "Përputhet me pamjen që kërkon.",
+       "en": "Matches the look you want."
+      }
+     ],
+     "cautions": [],
+     "alt": "low-fade",
+     "styling": "cream",
+     "finishing": null
+    },
+    "modern": {
+     "id": "textured-crop",
+     "score": 100,
+     "reasons": [
+      {
+       "sq": "I shkon shumë mirë fytyrë diamant.",
+       "en": "Works very well with a diamond face."
+      },
+      {
+       "sq": "Funksionon natyrshëm me kaçurrela.",
+       "en": "Works naturally with curly hair."
+      },
+      {
+       "sq": "E mbështet mirë dendësi mesatare.",
+       "en": "Suits medium density."
+      },
+      {
+       "sq": "Stilohet në rreth 4 minuta, brenda kohës që ke.",
+       "en": "Styles in about 4 minutes, within your time."
+      },
+      {
+       "sq": "Përputhet me pamjen që kërkon.",
+       "en": "Matches the look you want."
+      }
+     ],
+     "cautions": [],
+     "alt": "french-crop",
+     "styling": "matte-paste",
+     "finishing": "sea-salt-spray"
+    },
+    "minimal": {
+     "id": "buzz-cut",
+     "score": 91,
+     "reasons": [
+      {
+       "sq": "Funksionon natyrshëm me kaçurrela.",
+       "en": "Works naturally with curly hair."
+      },
+      {
+       "sq": "E mbështet mirë dendësi mesatare.",
+       "en": "Suits medium density."
+      },
+      {
+       "sq": "Nuk ka nevojë për stilim.",
+       "en": "No styling needed."
+      },
+      {
+       "sq": "Përputhet me pamjen që kërkon.",
+       "en": "Matches the look you want."
+      }
+     ],
+     "cautions": [],
+     "alt": "french-crop",
+     "styling": null,
+     "finishing": null
+    }
+   },
+   "thin": {
+    "id": "taper-fade",
+    "styling": "matte-paste",
+    "finishing": null
+   },
+   "excluded": []
+  },
+  "diamond-coily": {
+   "lanes": {
+    "pro": {
+     "id": "taper-fade",
+     "score": 100,
+     "reasons": [
+      {
+       "sq": "I shkon shumë mirë fytyrë diamant.",
+       "en": "Works very well with a diamond face."
+      },
+      {
+       "sq": "Funksionon natyrshëm me flokë shumë kaçurrela.",
+       "en": "Works naturally with coily hair."
+      },
+      {
+       "sq": "E mbështet mirë dendësi mesatare.",
+       "en": "Suits medium density."
+      },
+      {
+       "sq": "Stilohet në rreth 4 minuta, brenda kohës që ke.",
+       "en": "Styles in about 4 minutes, within your time."
+      },
+      {
+       "sq": "Përputhet me pamjen që kërkon.",
+       "en": "Matches the look you want."
+      }
+     ],
+     "cautions": [],
+     "alt": "low-fade",
+     "styling": "cream",
+     "finishing": null
+    },
+    "modern": {
+     "id": "textured-crop",
+     "score": 93,
+     "reasons": [
+      {
+       "sq": "I shkon shumë mirë fytyrë diamant.",
+       "en": "Works very well with a diamond face."
+      },
+      {
+       "sq": "E mbështet mirë dendësi mesatare.",
+       "en": "Suits medium density."
+      },
+      {
+       "sq": "Stilohet në rreth 4 minuta, brenda kohës që ke.",
+       "en": "Styles in about 4 minutes, within your time."
+      },
+      {
+       "sq": "Përputhet me pamjen që kërkon.",
+       "en": "Matches the look you want."
+      }
+     ],
+     "cautions": [],
+     "alt": "mid-fade",
+     "styling": "matte-paste",
+     "finishing": "sea-salt-spray"
+    },
+    "minimal": {
+     "id": "buzz-cut",
+     "score": 91,
+     "reasons": [
+      {
+       "sq": "Funksionon natyrshëm me flokë shumë kaçurrela.",
+       "en": "Works naturally with coily hair."
+      },
+      {
+       "sq": "E mbështet mirë dendësi mesatare.",
+       "en": "Suits medium density."
+      },
+      {
+       "sq": "Nuk ka nevojë për stilim.",
+       "en": "No styling needed."
+      },
+      {
+       "sq": "Përputhet me pamjen që kërkon.",
+       "en": "Matches the look you want."
+      }
+     ],
+     "cautions": [],
+     "alt": "crew-cut",
+     "styling": null,
+     "finishing": null
+    }
+   },
+   "thin": {
+    "id": "taper-fade",
+    "styling": "cream",
+    "finishing": null
+   },
+   "excluded": [
+    {
+     "id": "side-part",
+     "reason": {
+      "sq": "Nuk përshtatet me flokë shumë kaçurrela.",
+      "en": "Not suited to coily hair."
+     }
+    },
+    {
+     "id": "slick-back",
+     "reason": {
+      "sq": "Nuk përshtatet me flokë shumë kaçurrela.",
+      "en": "Not suited to coily hair."
+     }
+    },
+    {
+     "id": "pompadour",
+     "reason": {
+      "sq": "Nuk përshtatet me flokë shumë kaçurrela.",
+      "en": "Not suited to coily hair."
+     }
+    },
+    {
+     "id": "quiff",
+     "reason": {
+      "sq": "Nuk përshtatet me flokë shumë kaçurrela.",
+      "en": "Not suited to coily hair."
+     }
+    }
+   ]
+  }
+ },
+ "wash": {
+  "normal": [
+   {
+    "hair": "straight",
+    "shampoo": "shampoo-gentle",
+    "conditioner": "conditioner-light",
+    "conditionerFine": "conditioner-light",
+    "freq": "mid"
+   },
+   {
+    "hair": "wavy",
+    "shampoo": "shampoo-gentle",
+    "conditioner": "conditioner-light",
+    "conditionerFine": "conditioner-light",
+    "freq": "mid"
+   },
+   {
+    "hair": "curly",
+    "shampoo": "shampoo-gentle",
+    "conditioner": "leave-in",
+    "conditionerFine": "leave-in",
+    "freq": "low"
+   },
+   {
+    "hair": "coily",
+    "shampoo": "shampoo-gentle",
+    "conditioner": "leave-in",
+    "conditionerFine": "leave-in",
+    "freq": "low"
+   }
+  ],
+  "oily": [
+   {
+    "hair": "straight",
+    "shampoo": "shampoo-balancing",
+    "conditioner": "conditioner-light",
+    "conditionerFine": "conditioner-light",
+    "freq": "oily"
+   },
+   {
+    "hair": "wavy",
+    "shampoo": "shampoo-balancing",
+    "conditioner": "conditioner-light",
+    "conditionerFine": "conditioner-light",
+    "freq": "oily"
+   },
+   {
+    "hair": "curly",
+    "shampoo": "shampoo-balancing",
+    "conditioner": "leave-in",
+    "conditionerFine": "leave-in",
+    "freq": "oily"
+   },
+   {
+    "hair": "coily",
+    "shampoo": "shampoo-balancing",
+    "conditioner": "leave-in",
+    "conditionerFine": "leave-in",
+    "freq": "oily"
+   }
+  ],
+  "dry": [
+   {
+    "hair": "straight",
+    "shampoo": "shampoo-gentle",
+    "conditioner": "conditioner-light",
+    "conditionerFine": "conditioner-light",
+    "freq": "low"
+   },
+   {
+    "hair": "wavy",
+    "shampoo": "shampoo-gentle",
+    "conditioner": "conditioner-rich",
+    "conditionerFine": "conditioner-light",
+    "freq": "low"
+   },
+   {
+    "hair": "curly",
+    "shampoo": "shampoo-gentle",
+    "conditioner": "leave-in",
+    "conditionerFine": "leave-in",
+    "freq": "low"
+   },
+   {
+    "hair": "coily",
+    "shampoo": "shampoo-gentle",
+    "conditioner": "leave-in",
+    "conditionerFine": "leave-in",
+    "freq": "low"
+   }
+  ],
+  "sensitive": [
+   {
+    "hair": "straight",
+    "shampoo": "shampoo-gentle",
+    "conditioner": "conditioner-light",
+    "conditionerFine": "conditioner-light",
+    "freq": "mid"
+   },
+   {
+    "hair": "wavy",
+    "shampoo": "shampoo-gentle",
+    "conditioner": "conditioner-light",
+    "conditionerFine": "conditioner-light",
+    "freq": "mid"
+   },
+   {
+    "hair": "curly",
+    "shampoo": "shampoo-gentle",
+    "conditioner": "leave-in",
+    "conditionerFine": "leave-in",
+    "freq": "low"
+   },
+   {
+    "hair": "coily",
+    "shampoo": "shampoo-gentle",
+    "conditioner": "leave-in",
+    "conditionerFine": "leave-in",
+    "freq": "low"
+   }
+  ],
+  "dandruff": [
+   {
+    "hair": "straight",
+    "shampoo": "shampoo-anti-dandruff",
+    "conditioner": "conditioner-light",
+    "conditionerFine": "conditioner-light",
+    "freq": "mid"
+   },
+   {
+    "hair": "wavy",
+    "shampoo": "shampoo-anti-dandruff",
+    "conditioner": "conditioner-light",
+    "conditionerFine": "conditioner-light",
+    "freq": "mid"
+   },
+   {
+    "hair": "curly",
+    "shampoo": "shampoo-anti-dandruff",
+    "conditioner": "leave-in",
+    "conditionerFine": "leave-in",
+    "freq": "low"
+   },
+   {
+    "hair": "coily",
+    "shampoo": "shampoo-anti-dandruff",
+    "conditioner": "leave-in",
+    "conditionerFine": "leave-in",
+    "freq": "low"
+   }
+  ]
+ },
+ "beards": {
+  "patchy": [
+   {
+    "face": "oval",
+    "easy": "stubble",
+    "full": "goatee",
+    "fullAlt": null
+   },
+   {
+    "face": "round",
+    "easy": "stubble",
+    "full": "goatee",
+    "fullAlt": null
+   },
+   {
+    "face": "square",
+    "easy": "stubble",
+    "full": "goatee",
+    "fullAlt": null
+   },
+   {
+    "face": "rectangle",
+    "easy": "stubble",
+    "full": null,
+    "fullAlt": null
+   },
+   {
+    "face": "heart",
+    "easy": "stubble",
+    "full": "goatee",
+    "fullAlt": null
+   },
+   {
+    "face": "diamond",
+    "easy": "stubble",
+    "full": "goatee",
+    "fullAlt": null
+   }
+  ],
+  "low": [
+   {
+    "face": "oval",
+    "easy": "stubble",
+    "full": "balbo",
+    "fullAlt": "goatee"
+   },
+   {
+    "face": "round",
+    "easy": "stubble",
+    "full": "goatee",
+    "fullAlt": "balbo"
+   },
+   {
+    "face": "square",
+    "easy": "stubble",
+    "full": "goatee",
+    "fullAlt": "balbo"
+   },
+   {
+    "face": "rectangle",
+    "easy": "stubble",
+    "full": "balbo",
+    "fullAlt": null
+   },
+   {
+    "face": "heart",
+    "easy": "heavy-stubble",
+    "full": "goatee",
+    "fullAlt": "balbo"
+   },
+   {
+    "face": "diamond",
+    "easy": "heavy-stubble",
+    "full": "goatee",
+    "fullAlt": "balbo"
+   }
+  ],
+  "medium": [
+   {
+    "face": "oval",
+    "easy": "stubble",
+    "full": "short-boxed",
+    "fullAlt": "corporate"
+   },
+   {
+    "face": "round",
+    "easy": "stubble",
+    "full": "short-boxed",
+    "fullAlt": "goatee"
+   },
+   {
+    "face": "square",
+    "easy": "stubble",
+    "full": "corporate",
+    "fullAlt": "short-boxed"
+   },
+   {
+    "face": "rectangle",
+    "easy": "stubble",
+    "full": "short-boxed",
+    "fullAlt": "corporate"
+   },
+   {
+    "face": "heart",
+    "easy": "heavy-stubble",
+    "full": "short-boxed",
+    "fullAlt": "corporate"
+   },
+   {
+    "face": "diamond",
+    "easy": "heavy-stubble",
+    "full": "short-boxed",
+    "fullAlt": "corporate"
+   }
+  ],
+  "high": [
+   {
+    "face": "oval",
+    "easy": "stubble",
+    "full": "short-boxed",
+    "fullAlt": "corporate"
+   },
+   {
+    "face": "round",
+    "easy": "stubble",
+    "full": "short-boxed",
+    "fullAlt": "goatee"
+   },
+   {
+    "face": "square",
+    "easy": "stubble",
+    "full": "corporate",
+    "fullAlt": "short-boxed"
+   },
+   {
+    "face": "rectangle",
+    "easy": "stubble",
+    "full": "short-boxed",
+    "fullAlt": "corporate"
+   },
+   {
+    "face": "heart",
+    "easy": "heavy-stubble",
+    "full": "short-boxed",
+    "fullAlt": "corporate"
+   },
+   {
+    "face": "diamond",
+    "easy": "heavy-stubble",
+    "full": "short-boxed",
+    "fullAlt": "corporate"
+   }
+  ]
+ },
+ "kb": {
+  "haircuts": [
+   {
+    "id": "low-fade",
+    "name": {
+     "sq": "Low fade",
+     "en": "Low fade"
+    },
+    "description": {
+     "sq": "Fade që fillon shumë poshtë, rreth veshit dhe qafës. Duket i pastër, por mbetet diskret.",
+     "en": "A fade that starts very low, around the ears and neckline. Clean, but discreet."
+    },
+    "faceShapes": {
+     "oval": 3,
+     "round": 2,
+     "square": 3,
+     "rectangle": 3,
+     "heart": 2,
+     "diamond": 2
+    },
+    "hairTypes": {
+     "straight": 3,
+     "wavy": 3,
+     "curly": 3,
+     "coily": 3
+    },
+    "density": {
+     "low": 2,
+     "medium": 3,
+     "high": 3
+    },
+    "thickness": {
+     "fine": 2,
+     "medium": 3,
+     "thick": 3
+    },
+    "appearance": {
+     "professional": 3,
+     "classic": 3,
+     "modern": 2,
+     "casual": 2
+    },
+    "minLength": "short",
+    "recommendedLength": {
+     "sq": "Anët: fade i ulët. Sipër: 3–8 cm.",
+     "en": "Sides: low fade. Top: 3–8 cm."
+    },
+    "maintenance": 2,
+    "stylingMinutes": 4,
+    "products": [
+     "matte-paste",
+     "pomade-water",
+     "cream"
+    ],
+    "barberWeeks": [
+     3,
+     4
+    ],
+    "barberNotes": {
+     "sq": "Fade i ulët, fillon mbi vijën e veshit. Lëre peshën anash; mos e ngri shumë fade-in. Përzierje e butë me majën.",
+     "en": "Low fade starting just above the ear line. Keep weight on the sides; don't take the fade high. Soft blend into the top."
+    },
+    "stylingSteps": [
+     {
+      "sq": "Thaj flokët me fën në drejtimin e stilit.",
+      "en": "Blow-dry in the direction of the style."
+     },
+     {
+      "sq": "Sa një bizele produkt, i ngrohur në duar, nga prapa përpara.",
+      "en": "Pea-sized product, warmed in the hands, back to front."
+     }
+    ],
+    "notSuitable": [],
+    "referencePhotos": [],
+    "sources": [
+     "luka-practice"
+    ]
+   },
+   {
+    "id": "mid-fade",
+    "name": {
+     "sq": "Mid fade",
+     "en": "Mid fade"
+    },
+    "description": {
+     "sq": "Fade që fillon në mes të anëve, mbi majën e veshit. Kontrast i qartë mes anëve dhe majës.",
+     "en": "A fade that starts halfway up the sides, above the top of the ear. A clear contrast between sides and top."
+    },
+    "faceShapes": {
+     "oval": 3,
+     "round": 3,
+     "square": 3,
+     "rectangle": 2,
+     "heart": 2,
+     "diamond": 2
+    },
+    "hairTypes": {
+     "straight": 3,
+     "wavy": 3,
+     "curly": 3,
+     "coily": 3
+    },
+    "density": {
+     "low": 2,
+     "medium": 3,
+     "high": 3
+    },
+    "thickness": {
+     "fine": 2,
+     "medium": 3,
+     "thick": 3
+    },
+    "appearance": {
+     "modern": 3,
+     "professional": 2,
+     "fashionable": 3,
+     "casual": 2
+    },
+    "minLength": "short",
+    "recommendedLength": {
+     "sq": "Anët: mid fade. Sipër: 3–8 cm.",
+     "en": "Sides: mid fade. Top: 3–8 cm."
+    },
+    "maintenance": 3,
+    "stylingMinutes": 5,
+    "products": [
+     "matte-clay",
+     "matte-paste",
+     "pomade-water"
+    ],
+    "barberWeeks": [
+     2,
+     3
+    ],
+    "barberNotes": {
+     "sq": "Vija e zeros mbi majën e veshit; dy gishta sipër 1.5 leve mbyllur, në mes 0.5 leve mbyllur. Fshirje me leve të hapur.",
+     "en": "Zero line above the top of the ear; two fingers above it a 1.5 with the lever closed, halfway a 0.5 lever closed. Blend with the lever open."
+    },
+    "stylingSteps": [
+     {
+      "sq": "Fën duke ngritur pak rrënjën.",
+      "en": "Blow-dry, lifting the roots slightly."
+     },
+     {
+      "sq": "Clay ose paste sa një bizele, pastaj përdredh disa tufa.",
+      "en": "Pea-sized clay or paste, then twist a few pieces."
+     }
+    ],
+    "notSuitable": [
+     {
+      "text": {
+       "sq": "Me dendësi të ulët sipër, kontrasti i fortë mund ta bëjë majën të duket më e rrallë.",
+       "en": "With low density on top, strong contrast can make the top look thinner."
+      },
+      "when": {
+       "density": [
+        "low"
+       ]
+      },
+      "evidence": "professional",
+      "sources": [
+       "luka-practice"
+      ]
+     }
+    ],
+    "referencePhotos": [],
+    "sources": [
+     "luka-practice"
+    ]
+   },
+   {
+    "id": "high-fade",
+    "name": {
+     "sq": "High fade",
+     "en": "High fade"
+    },
+    "description": {
+     "sq": "Fade që ngjitet lart, afër tëmthave. Pamje e fortë dhe me kontrast të madh.",
+     "en": "A fade that climbs high, near the temples. A bold, high-contrast look."
+    },
+    "faceShapes": {
+     "oval": 3,
+     "round": 3,
+     "square": 2,
+     "rectangle": 0,
+     "heart": 1,
+     "diamond": 1
+    },
+    "hairTypes": {
+     "straight": 2,
+     "wavy": 3,
+     "curly": 3,
+     "coily": 3
+    },
+    "density": {
+     "low": 1,
+     "medium": 2,
+     "high": 3
+    },
+    "thickness": {
+     "fine": 1,
+     "medium": 2,
+     "thick": 3
+    },
+    "appearance": {
+     "fashionable": 3,
+     "modern": 3,
+     "casual": 2,
+     "professional": 1
+    },
+    "minLength": "short",
+    "recommendedLength": {
+     "sq": "Anët: high fade. Sipër: 2–6 cm.",
+     "en": "Sides: high fade. Top: 2–6 cm."
+    },
+    "maintenance": 4,
+    "stylingMinutes": 4,
+    "products": [
+     "matte-clay",
+     "fiber"
+    ],
+    "barberWeeks": [
+     2,
+     3
+    ],
+    "barberNotes": {
+     "sq": "Fade lart te tëmthat. Kujdes me kokat e zgjatura: mos e zgjat më tej vizualisht.",
+     "en": "Fade high at the temples. Careful on long faces: don't lengthen the head further."
+    },
+    "stylingSteps": [
+     {
+      "sq": "Pak clay, formo majën me gishta.",
+      "en": "A little clay, shape the top with fingers."
+     }
+    ],
+    "notSuitable": [
+     {
+      "text": {
+       "sq": "Te fytyra të zgjatura (rectangle) e zgjat edhe më shumë pamjen.",
+       "en": "On rectangle faces it makes the face look even longer."
+      },
+      "when": {
+       "faceShape": [
+        "rectangle"
+       ]
+      },
+      "evidence": "professional",
+      "sources": [
+       "luka-practice"
+      ]
+     }
+    ],
+    "referencePhotos": [],
+    "sources": [
+     "luka-practice"
+    ]
+   },
+   {
+    "id": "skin-fade",
+    "name": {
+     "sq": "Skin fade",
+     "en": "Skin fade"
+    },
+    "description": {
+     "sq": "Fade që shkon deri në lëkurë (zero). Më i pastri, por kërkon mirëmbajtje të shpeshtë.",
+     "en": "A fade down to bare skin. The cleanest look, but it needs frequent maintenance."
+    },
+    "faceShapes": {
+     "oval": 3,
+     "round": 3,
+     "square": 3,
+     "rectangle": 1,
+     "heart": 2,
+     "diamond": 2
+    },
+    "hairTypes": {
+     "straight": 3,
+     "wavy": 3,
+     "curly": 3,
+     "coily": 3
+    },
+    "density": {
+     "low": 1,
+     "medium": 3,
+     "high": 3
+    },
+    "thickness": {
+     "fine": 2,
+     "medium": 3,
+     "thick": 3
+    },
+    "appearance": {
+     "modern": 3,
+     "fashionable": 3,
+     "casual": 2,
+     "professional": 2
+    },
+    "minLength": "short",
+    "recommendedLength": {
+     "sq": "Anët: deri në lëkurë. Sipër: 2–8 cm.",
+     "en": "Sides: down to skin. Top: 2–8 cm."
+    },
+    "maintenance": 5,
+    "stylingMinutes": 4,
+    "products": [
+     "matte-clay",
+     "matte-paste",
+     "pomade-water"
+    ],
+    "barberWeeks": [
+     2,
+     3
+    ],
+    "barberNotes": {
+     "sq": "Vija e zeros me foil shaver ose kliper pa krehër; përzierje e lëmuar pa vija.",
+     "en": "Zero line with a foil shaver or clipper with no guard; a smooth blend with no lines."
+    },
+    "stylingSteps": [
+     {
+      "sq": "Produkt vetëm sipër; anët nuk kanë nevojë.",
+      "en": "Product on top only; the sides need none."
+     }
+    ],
+    "notSuitable": [
+     {
+      "text": {
+       "sq": "Lëkurë koke shumë e ndjeshme: rruajtja e shpeshtë mund ta irritojë.",
+       "en": "Very sensitive scalp: frequent close shaving can irritate it."
+      },
+      "when": {
+       "scalp": [
+        "sensitive"
+       ]
+      },
+      "evidence": "professional",
+      "sources": [
+       "luka-practice"
+      ]
+     }
+    ],
+    "referencePhotos": [],
+    "sources": [
+     "luka-practice"
+    ]
+   },
+   {
+    "id": "taper-fade",
+    "name": {
+     "sq": "Taper",
+     "en": "Taper fade"
+    },
+    "description": {
+     "sq": "Shkurtim gradual vetëm te favoritet dhe qafa. Klasik dhe i përshtatshëm për punë.",
+     "en": "A gradual shortening only at the sideburns and neckline. Classic and office-friendly."
+    },
+    "faceShapes": {
+     "oval": 3,
+     "round": 2,
+     "square": 3,
+     "rectangle": 3,
+     "heart": 3,
+     "diamond": 3
+    },
+    "hairTypes": {
+     "straight": 3,
+     "wavy": 3,
+     "curly": 3,
+     "coily": 3
+    },
+    "density": {
+     "low": 3,
+     "medium": 3,
+     "high": 3
+    },
+    "thickness": {
+     "fine": 3,
+     "medium": 3,
+     "thick": 3
+    },
+    "appearance": {
+     "professional": 3,
+     "classic": 3,
+     "casual": 2,
+     "modern": 2
+    },
+    "minLength": "short",
+    "recommendedLength": {
+     "sq": "Anët me gërshërë ose krehër 2–4; vetëm skajet të shkurtra.",
+     "en": "Sides scissor or guard 2–4; only the edges taken short."
+    },
+    "maintenance": 2,
+    "stylingMinutes": 4,
+    "products": [
+     "cream",
+     "pomade-water",
+     "matte-paste"
+    ],
+    "barberWeeks": [
+     3,
+     5
+    ],
+    "barberNotes": {
+     "sq": "Taper vetëm te favoritet dhe qafa; ruaj formën natyrale anash.",
+     "en": "Taper only at the sideburns and nape; keep the natural shape on the sides."
+    },
+    "stylingSteps": [
+     {
+      "sq": "Krem ose pomadë e lehtë, krihe në vend.",
+      "en": "Cream or light pomade, comb into place."
+     }
+    ],
+    "notSuitable": [],
+    "referencePhotos": [],
+    "sources": [
+     "luka-practice"
+    ]
+   },
+   {
+    "id": "french-crop",
+    "name": {
+     "sq": "French crop",
+     "en": "French crop"
+    },
+    "description": {
+     "sq": "Majë e shkurtër e krehur përpara, me balluke të shkurtër dhe të strukturuar.",
+     "en": "A short top brushed forward with a short, textured fringe."
+    },
+    "faceShapes": {
+     "oval": 3,
+     "round": 1,
+     "square": 2,
+     "rectangle": 3,
+     "heart": 3,
+     "diamond": 3
+    },
+    "hairTypes": {
+     "straight": 3,
+     "wavy": 3,
+     "curly": 2,
+     "coily": 1
+    },
+    "density": {
+     "low": 3,
+     "medium": 3,
+     "high": 3
+    },
+    "thickness": {
+     "fine": 3,
+     "medium": 3,
+     "thick": 2
+    },
+    "appearance": {
+     "modern": 3,
+     "casual": 3,
+     "fashionable": 2,
+     "professional": 2
+    },
+    "minLength": "short",
+    "recommendedLength": {
+     "sq": "Sipër: 3–6 cm, balluke 1–3 cm.",
+     "en": "Top: 3–6 cm, fringe 1–3 cm."
+    },
+    "maintenance": 2,
+    "stylingMinutes": 3,
+    "products": [
+     "matte-paste",
+     "matte-clay",
+     "powder"
+    ],
+    "barberWeeks": [
+     3,
+     4
+    ],
+    "barberNotes": {
+     "sq": "Strukturë me point cutting sipër; balluke e drejtë ose pak e çrregullt, jo e rëndë.",
+     "en": "Point-cut texture on top; a straight or slightly messy fringe, not heavy."
+    },
+    "stylingSteps": [
+     {
+      "sq": "Fën përpara.",
+      "en": "Blow-dry forward."
+     },
+     {
+      "sq": "Paste mat sa një bizele, me gishta përpara.",
+      "en": "Pea-sized matte paste, fingers forward."
+     }
+    ],
+    "notSuitable": [
+     {
+      "text": {
+       "sq": "Te fytyra të rrumbullakëta, balluku i drejtë mund ta bëjë fytyrën të duket më e gjerë.",
+       "en": "On round faces a straight fringe can make the face look wider."
+      },
+      "when": {
+       "faceShape": [
+        "round"
+       ]
+      },
+      "evidence": "professional",
+      "sources": [
+       "luka-practice"
+      ]
+     }
+    ],
+    "hairlineCaution": [
+     "cowlick_front"
+    ],
+    "referencePhotos": [],
+    "sources": [
+     "luka-practice"
+    ]
+   },
+   {
+    "id": "textured-crop",
+    "name": {
+     "sq": "Textured crop",
+     "en": "Textured crop"
+    },
+    "description": {
+     "sq": "Majë me shumë strukturë dhe lëvizje, zakonisht me fade. Moderne dhe e lehtë për t'u stiluar.",
+     "en": "A top with lots of texture and movement, usually with a fade. Modern and easy to style."
+    },
+    "faceShapes": {
+     "oval": 3,
+     "round": 2,
+     "square": 3,
+     "rectangle": 2,
+     "heart": 3,
+     "diamond": 3
+    },
+    "hairTypes": {
+     "straight": 3,
+     "wavy": 3,
+     "curly": 3,
+     "coily": 2
+    },
+    "density": {
+     "low": 2,
+     "medium": 3,
+     "high": 3
+    },
+    "thickness": {
+     "fine": 2,
+     "medium": 3,
+     "thick": 3
+    },
+    "appearance": {
+     "modern": 3,
+     "casual": 3,
+     "fashionable": 3,
+     "professional": 1
+    },
+    "minLength": "short",
+    "recommendedLength": {
+     "sq": "Sipër: 3–7 cm me strukturë.",
+     "en": "Top: 3–7 cm, textured."
+    },
+    "maintenance": 2,
+    "stylingMinutes": 4,
+    "products": [
+     "matte-clay",
+     "matte-paste",
+     "sea-salt-spray",
+     "powder"
+    ],
+    "barberWeeks": [
+     3,
+     4
+    ],
+    "barberNotes": {
+     "sq": "Point cutting ose brisk për strukturë; zakonisht me low ose mid fade.",
+     "en": "Point cutting or razor for texture; usually paired with a low or mid fade."
+    },
+    "stylingSteps": [
+     {
+      "sq": "Salt spray në flokë të lagur.",
+      "en": "Salt spray on damp hair."
+     },
+     {
+      "sq": "Fën përpara me gishta.",
+      "en": "Blow-dry forward using your fingers."
+     },
+     {
+      "sq": "Clay ose paste, përdredh tufat.",
+      "en": "Clay or paste, twist the pieces."
+     }
+    ],
+    "notSuitable": [],
+    "referencePhotos": [],
+    "sources": [
+     "luka-practice"
+    ]
+   },
+   {
+    "id": "buzz-cut",
+    "name": {
+     "sq": "Buzz cut",
+     "en": "Buzz cut"
+    },
+    "description": {
+     "sq": "I njëjti gjatësi e shkurtër në gjithë kokën me makinetë. Zero stilim.",
+     "en": "One short length all over with clippers. Zero styling."
+    },
+    "faceShapes": {
+     "oval": 3,
+     "round": 1,
+     "square": 3,
+     "rectangle": 2,
+     "heart": 1,
+     "diamond": 2
+    },
+    "hairTypes": {
+     "straight": 3,
+     "wavy": 3,
+     "curly": 3,
+     "coily": 3
+    },
+    "density": {
+     "low": 2,
+     "medium": 3,
+     "high": 3
+    },
+    "thickness": {
+     "fine": 3,
+     "medium": 3,
+     "thick": 3
+    },
+    "appearance": {
+     "casual": 3,
+     "modern": 2
+    },
+    "minLength": "buzz",
+    "recommendedLength": {
+     "sq": "Krehër 1–4 në gjithë kokën.",
+     "en": "Guard 1–4 all over."
+    },
+    "maintenance": 1,
+    "stylingMinutes": 0,
+    "products": [],
+    "barberWeeks": [
+     2,
+     4
+    ],
+    "barberNotes": {
+     "sq": "Krehër i njëjtë gjithandej; vijat e qafës dhe veshëve të pastra.",
+     "en": "Same guard all over; clean neckline and ear outlines."
+    },
+    "stylingSteps": [],
+    "notSuitable": [
+     {
+      "text": {
+       "sq": "Nxjerr në pah formën e kokës; te fytyrat e rrumbullakëta pa mjekër mund ta theksojë rrumbullakësinë.",
+       "en": "Shows the head shape; on round faces without a beard it can emphasise roundness."
+      },
+      "when": {
+       "faceShape": [
+        "round"
+       ]
+      },
+      "evidence": "professional",
+      "sources": [
+       "luka-practice"
+      ]
+     }
+    ],
+    "referencePhotos": [],
+    "sources": [
+     "luka-practice"
+    ]
+   },
+   {
+    "id": "crew-cut",
+    "name": {
+     "sq": "Crew cut",
+     "en": "Crew cut"
+    },
+    "description": {
+     "sq": "Anë të shkurtra dhe majë pak më e gjatë përpara. Klasik, praktik, ushtarak.",
+     "en": "Short sides and a slightly longer top at the front. Classic, practical, military."
+    },
+    "faceShapes": {
+     "oval": 3,
+     "round": 2,
+     "square": 3,
+     "rectangle": 2,
+     "heart": 2,
+     "diamond": 2
+    },
+    "hairTypes": {
+     "straight": 3,
+     "wavy": 3,
+     "curly": 2,
+     "coily": 2
+    },
+    "density": {
+     "low": 3,
+     "medium": 3,
+     "high": 3
+    },
+    "thickness": {
+     "fine": 3,
+     "medium": 3,
+     "thick": 3
+    },
+    "appearance": {
+     "professional": 3,
+     "classic": 3,
+     "casual": 3
+    },
+    "minLength": "short",
+    "recommendedLength": {
+     "sq": "Sipër: 1.5–3 cm, anët krehër 1–3.",
+     "en": "Top: 1.5–3 cm, sides guard 1–3."
+    },
+    "maintenance": 1,
+    "stylingMinutes": 1,
+    "products": [
+     "matte-paste",
+     "cream"
+    ],
+    "barberWeeks": [
+     3,
+     4
+    ],
+    "barberNotes": {
+     "sq": "Maja më e gjatë përpara, gradual drejt kurorës.",
+     "en": "Top longer at the front, graduating shorter towards the crown."
+    },
+    "stylingSteps": [
+     {
+      "sq": "Opsionale: pak paste me gishta.",
+      "en": "Optional: a little paste with your fingers."
+     }
+    ],
+    "notSuitable": [],
+    "referencePhotos": [],
+    "sources": [
+     "luka-practice"
+    ]
+   },
+   {
+    "id": "side-part",
+    "name": {
+     "sq": "Side part",
+     "en": "Side part"
+    },
+    "description": {
+     "sq": "Vijë anash dhe flokë të krehur në një drejtim. Elegant dhe profesional.",
+     "en": "A side parting with the hair combed in one direction. Smart and professional."
+    },
+    "faceShapes": {
+     "oval": 3,
+     "round": 2,
+     "square": 3,
+     "rectangle": 3,
+     "heart": 3,
+     "diamond": 2
+    },
+    "hairTypes": {
+     "straight": 3,
+     "wavy": 3,
+     "curly": 1,
+     "coily": 0
+    },
+    "density": {
+     "low": 2,
+     "medium": 3,
+     "high": 3
+    },
+    "thickness": {
+     "fine": 2,
+     "medium": 3,
+     "thick": 3
+    },
+    "appearance": {
+     "professional": 3,
+     "classic": 3
+    },
+    "minLength": "medium",
+    "recommendedLength": {
+     "sq": "Sipër: 5–10 cm, anët taper ose low fade.",
+     "en": "Top: 5–10 cm, sides taper or low fade."
+    },
+    "maintenance": 3,
+    "stylingMinutes": 6,
+    "products": [
+     "pomade-water",
+     "cream",
+     "hairspray"
+    ],
+    "barberWeeks": [
+     3,
+     5
+    ],
+    "barberNotes": {
+     "sq": "Vija në pjesën natyrale të ndarjes; mund të shtohet hard part me brisk nëse klienti e kërkon.",
+     "en": "Parting on the natural split; a razor hard part can be added if the client wants it."
+    },
+    "stylingSteps": [
+     {
+      "sq": "Bëj vijën në flokë të lagur.",
+      "en": "Make the parting on damp hair."
+     },
+     {
+      "sq": "Fën larg vijës, pastaj pomadë dhe krehër.",
+      "en": "Blow-dry away from the parting, then pomade and comb."
+     }
+    ],
+    "notSuitable": [
+     {
+      "text": {
+       "sq": "Kaçurrelat e ngushta nuk e mbajnë vijën e lëmuar pa e drejtuar flokun.",
+       "en": "Tight curls don't hold a sleek parting without straightening the hair."
+      },
+      "when": {
+       "hairType": [
+        "curly",
+        "coily"
+       ]
+      },
+      "evidence": "professional",
+      "sources": [
+       "luka-practice"
+      ]
+     }
+    ],
+    "hairlineCaution": [
+     "cowlick_front"
+    ],
+    "referencePhotos": [],
+    "sources": [
+     "luka-practice"
+    ]
+   },
+   {
+    "id": "slick-back",
+    "name": {
+     "sq": "Slick back",
+     "en": "Slick back"
+    },
+    "description": {
+     "sq": "Flokë të krehur prapa, me shkëlqim ose mat. Zbulon ballin plotësisht.",
+     "en": "Hair combed straight back, shiny or matte. Fully shows the forehead."
+    },
+    "faceShapes": {
+     "oval": 3,
+     "round": 1,
+     "square": 3,
+     "rectangle": 1,
+     "heart": 0,
+     "diamond": 2
+    },
+    "hairTypes": {
+     "straight": 3,
+     "wavy": 3,
+     "curly": 1,
+     "coily": 0
+    },
+    "density": {
+     "low": 1,
+     "medium": 3,
+     "high": 3
+    },
+    "thickness": {
+     "fine": 1,
+     "medium": 3,
+     "thick": 3
+    },
+    "appearance": {
+     "classic": 3,
+     "professional": 2,
+     "fashionable": 2
+    },
+    "minLength": "medium",
+    "recommendedLength": {
+     "sq": "Sipër: 8–12 cm.",
+     "en": "Top: 8–12 cm."
+    },
+    "maintenance": 3,
+    "stylingMinutes": 5,
+    "products": [
+     "pomade-water",
+     "pomade-oil",
+     "gel"
+    ],
+    "barberWeeks": [
+     4,
+     6
+    ],
+    "barberNotes": {
+     "sq": "Lëre gjatësi sipër; anët undercut ose taper. Pa strukturë të tepërt sipër.",
+     "en": "Keep length on top; sides undercut or taper. Not too much texture on top."
+    },
+    "stylingSteps": [
+     {
+      "sq": "Pomadë ose xhel, krihe prapa.",
+      "en": "Pomade or gel, comb straight back."
+     }
+    ],
+    "notSuitable": [
+     {
+      "text": {
+       "sq": "Zbulon gjithë ballin: jo ideal për fytyrat zemër me ballë të gjerë ose për tëmthat që tërhiqen.",
+       "en": "Shows the whole forehead: not ideal for heart faces with a wide forehead, or receding temples."
+      },
+      "when": {
+       "faceShape": [
+        "heart"
+       ]
+      },
+      "evidence": "professional",
+      "sources": [
+       "luka-practice"
+      ]
+     }
+    ],
+    "hairlineCaution": [
+     "receding_temples",
+     "widows_peak"
+    ],
+    "referencePhotos": [],
+    "sources": [
+     "luka-practice"
+    ]
+   },
+   {
+    "id": "pompadour",
+    "name": {
+     "sq": "Pompadour",
+     "en": "Pompadour"
+    },
+    "description": {
+     "sq": "Volum i lartë përpara, i krehur lart dhe prapa. Klasik me karakter.",
+     "en": "High volume at the front, swept up and back. Classic with character."
+    },
+    "faceShapes": {
+     "oval": 3,
+     "round": 3,
+     "square": 2,
+     "rectangle": 0,
+     "heart": 1,
+     "diamond": 2
+    },
+    "hairTypes": {
+     "straight": 3,
+     "wavy": 3,
+     "curly": 1,
+     "coily": 0
+    },
+    "density": {
+     "low": 0,
+     "medium": 2,
+     "high": 3
+    },
+    "thickness": {
+     "fine": 1,
+     "medium": 2,
+     "thick": 3
+    },
+    "appearance": {
+     "classic": 3,
+     "fashionable": 3,
+     "professional": 1
+    },
+    "minLength": "medium",
+    "recommendedLength": {
+     "sq": "Përpara: 8–12 cm, anët fade ose taper.",
+     "en": "Front: 8–12 cm, sides fade or taper."
+    },
+    "maintenance": 4,
+    "stylingMinutes": 8,
+    "products": [
+     "pomade-water",
+     "pomade-oil",
+     "hairspray"
+    ],
+    "barberWeeks": [
+     3,
+     5
+    ],
+    "barberNotes": {
+     "sq": "Më shumë gjatësi përpara se te kurora; anët fade ose undercut.",
+     "en": "More length at the front than the crown; sides faded or undercut."
+    },
+    "stylingSteps": [
+     {
+      "sq": "Fën me furçë të rrumbullakët, lart dhe prapa.",
+      "en": "Blow-dry with a round brush, up and back."
+     },
+     {
+      "sq": "Pomadë, formo volumin, pak llak.",
+      "en": "Pomade, shape the volume, a little hairspray."
+     }
+    ],
+    "notSuitable": [
+     {
+      "text": {
+       "sq": "Dendësi e ulët: volumi nuk mbahet dhe zbulon lëkurën. Fytyrë e zgjatur: e zgjat më shumë.",
+       "en": "Low density: the volume won't hold and shows the scalp. Rectangle face: makes it longer."
+      },
+      "when": {
+       "density": [
+        "low"
+       ]
+      },
+      "evidence": "professional",
+      "sources": [
+       "luka-practice"
+      ]
+     }
+    ],
+    "hairlineCaution": [
+     "receding_temples"
+    ],
+    "referencePhotos": [],
+    "sources": [
+     "luka-practice"
+    ]
+   },
+   {
+    "id": "quiff",
+    "name": {
+     "sq": "Quiff",
+     "en": "Quiff"
+    },
+    "description": {
+     "sq": "Volum përpara, më i lirë dhe më modern se pompadour, zakonisht me strukturë.",
+     "en": "Volume at the front, looser and more modern than a pompadour, usually textured."
+    },
+    "faceShapes": {
+     "oval": 3,
+     "round": 3,
+     "square": 3,
+     "rectangle": 1,
+     "heart": 2,
+     "diamond": 2
+    },
+    "hairTypes": {
+     "straight": 3,
+     "wavy": 3,
+     "curly": 2,
+     "coily": 0
+    },
+    "density": {
+     "low": 1,
+     "medium": 3,
+     "high": 3
+    },
+    "thickness": {
+     "fine": 1,
+     "medium": 3,
+     "thick": 3
+    },
+    "appearance": {
+     "modern": 3,
+     "fashionable": 3,
+     "professional": 2,
+     "casual": 2
+    },
+    "minLength": "medium",
+    "recommendedLength": {
+     "sq": "Përpara: 6–10 cm, anët fade.",
+     "en": "Front: 6–10 cm, sides faded."
+    },
+    "maintenance": 3,
+    "stylingMinutes": 6,
+    "products": [
+     "matte-clay",
+     "fiber",
+     "pomade-water",
+     "hairspray"
+    ],
+    "barberWeeks": [
+     3,
+     4
+    ],
+    "barberNotes": {
+     "sq": "Gjatësi përpara, strukturë sipër; anët low ose mid fade.",
+     "en": "Length at the front, texture on top; sides low or mid fade."
+    },
+    "stylingSteps": [
+     {
+      "sq": "Pre-styler ose salt spray, fën lart.",
+      "en": "Pre-styler or salt spray, blow-dry upwards."
+     },
+     {
+      "sq": "Clay ose fiber, formo me gishta.",
+      "en": "Clay or fibre, shape with fingers."
+     }
+    ],
+    "notSuitable": [],
+    "hairlineCaution": [
+     "receding_temples"
+    ],
+    "referencePhotos": [],
+    "sources": [
+     "luka-practice"
+    ]
+   }
+  ],
+  "beards": [
+   {
+    "id": "stubble",
+    "name": {
+     "sq": "Stubble",
+     "en": "Stubble"
+    },
+    "description": {
+     "sq": "Mjekër 3–5 ditëshe, e njëtrajtshme.",
+     "en": "An even 3–5 day beard."
+    },
+    "faceShapes": {
+     "oval": 3,
+     "round": 2,
+     "square": 3,
+     "rectangle": 3,
+     "heart": 2,
+     "diamond": 2
+    },
+    "minDensity": "patchy",
+    "length": {
+     "sq": "1–3 mm",
+     "en": "1–3 mm"
+    },
+    "lengthMm": [
+     1,
+     3
+    ],
+    "maintenance": 2,
+    "trimming": {
+     "sq": "Trimer me krehër 1–3 mm çdo 2–3 ditë; qafa e pastër dy gishta mbi mollën e Adamit.",
+     "en": "Trimmer with a 1–3 mm guard every 2–3 days; clean neckline two fingers above the Adam's apple."
+    },
+    "styling": {
+     "sq": "Pa stilim; vaj i lehtë për lëkurën.",
+     "en": "No styling; light oil for the skin."
+    },
+    "products": [
+     "beard-oil"
+    ],
+    "sources": [
+     "luka-practice"
+    ]
+   },
+   {
+    "id": "heavy-stubble",
+    "name": {
+     "sq": "Heavy stubble",
+     "en": "Heavy stubble"
+    },
+    "description": {
+     "sq": "Mjekër e shkurtër dhe më e plotë, rreth një javë.",
+     "en": "A short, fuller beard of about one week's growth."
+    },
+    "faceShapes": {
+     "oval": 3,
+     "round": 2,
+     "square": 3,
+     "rectangle": 3,
+     "heart": 3,
+     "diamond": 3
+    },
+    "minDensity": "low",
+    "length": {
+     "sq": "3–6 mm",
+     "en": "3–6 mm"
+    },
+    "lengthMm": [
+     3,
+     6
+    ],
+    "maintenance": 2,
+    "trimming": {
+     "sq": "Krehër 3–6 mm; vija e faqes e pastër dhe natyrale.",
+     "en": "3–6 mm guard; clean, natural cheek line."
+    },
+    "styling": {
+     "sq": "Vaj mjekre çdo ditë.",
+     "en": "Beard oil daily."
+    },
+    "products": [
+     "beard-oil",
+     "beard-wash"
+    ],
+    "sources": [
+     "luka-practice"
+    ]
+   },
+   {
+    "id": "short-boxed",
+    "name": {
+     "sq": "Short boxed beard",
+     "en": "Short boxed beard"
+    },
+    "description": {
+     "sq": "Mjekër e shkurtër me vija të qarta në faqe dhe qafë.",
+     "en": "A short beard with crisp cheek and neck lines."
+    },
+    "faceShapes": {
+     "oval": 3,
+     "round": 3,
+     "square": 2,
+     "rectangle": 2,
+     "heart": 3,
+     "diamond": 3
+    },
+    "minDensity": "medium",
+    "length": {
+     "sq": "6–15 mm",
+     "en": "6–15 mm"
+    },
+    "lengthMm": [
+     6,
+     15
+    ],
+    "maintenance": 3,
+    "trimming": {
+     "sq": "Anët më të shkurtra se mjekra; vija të prera me trimer, kontur çdo 1–2 javë te berberi.",
+     "en": "Sides shorter than the chin; lines cut with a trimmer, line-up every 1–2 weeks at the barber."
+    },
+    "styling": {
+     "sq": "Vaj ose balsam, krihe poshtë.",
+     "en": "Oil or balm, comb downwards."
+    },
+    "products": [
+     "beard-oil",
+     "beard-balm",
+     "beard-wash"
+    ],
+    "sources": [
+     "luka-practice"
+    ]
+   },
+   {
+    "id": "corporate",
+    "name": {
+     "sq": "Corporate beard",
+     "en": "Corporate beard"
+    },
+    "description": {
+     "sq": "Mjekër e plotë por e shkurtër dhe shumë e rregullt, e përshtatshme për zyrë.",
+     "en": "A full but short and very neat beard, office-appropriate."
+    },
+    "faceShapes": {
+     "oval": 3,
+     "round": 2,
+     "square": 3,
+     "rectangle": 2,
+     "heart": 3,
+     "diamond": 3
+    },
+    "minDensity": "medium",
+    "length": {
+     "sq": "10–20 mm",
+     "en": "10–20 mm"
+    },
+    "lengthMm": [
+     10,
+     20
+    ],
+    "maintenance": 3,
+    "trimming": {
+     "sq": "E njëtrajtshme, mjekra pak më e gjatë; mustaqet mbi buzë.",
+     "en": "Even all over, chin slightly longer; moustache kept above the lip."
+    },
+    "styling": {
+     "sq": "Balsam për formë të rregullt.",
+     "en": "Balm for a tidy shape."
+    },
+    "products": [
+     "beard-balm",
+     "beard-oil",
+     "beard-wash"
+    ],
+    "sources": [
+     "luka-practice"
+    ]
+   },
+   {
+    "id": "full-beard",
+    "name": {
+     "sq": "Full beard",
+     "en": "Full beard"
+    },
+    "description": {
+     "sq": "Mjekër e plotë dhe më e gjatë, me formë të kontrolluar.",
+     "en": "A full, longer beard with a controlled shape."
+    },
+    "faceShapes": {
+     "oval": 3,
+     "round": 1,
+     "square": 2,
+     "rectangle": 0,
+     "heart": 3,
+     "diamond": 3
+    },
+    "minDensity": "high",
+    "length": {
+     "sq": "20 mm+",
+     "en": "20 mm+"
+    },
+    "lengthMm": [
+     20,
+     60
+    ],
+    "maintenance": 4,
+    "trimming": {
+     "sq": "Formo me gërshërë dhe krehër; anët më të shkurtra te fytyrat e rrumbullakëta.",
+     "en": "Shape with scissors and comb; keep the sides shorter on round faces."
+    },
+    "styling": {
+     "sq": "Larje, vaj, balsam dhe krehje çdo ditë.",
+     "en": "Wash, oil, balm and comb daily."
+    },
+    "products": [
+     "beard-wash",
+     "beard-oil",
+     "beard-balm"
+    ],
+    "sources": [
+     "luka-practice"
+    ]
+   },
+   {
+    "id": "goatee",
+    "name": {
+     "sq": "Goatee",
+     "en": "Goatee"
+    },
+    "description": {
+     "sq": "Qime vetëm te mjekra, me ose pa mustaqe.",
+     "en": "Hair on the chin only, with or without a moustache."
+    },
+    "faceShapes": {
+     "oval": 2,
+     "round": 3,
+     "square": 2,
+     "rectangle": 0,
+     "heart": 2,
+     "diamond": 2
+    },
+    "minDensity": "patchy",
+    "length": {
+     "sq": "3–15 mm",
+     "en": "3–15 mm"
+    },
+    "lengthMm": [
+     3,
+     15
+    ],
+    "maintenance": 3,
+    "trimming": {
+     "sq": "Faqet të rruara; forma e mjekrës jo më e gjerë se buzët.",
+     "en": "Cheeks shaved; chin shape no wider than the mouth."
+    },
+    "styling": {
+     "sq": "Pak vaj; rruajtje e faqeve çdo 2–3 ditë.",
+     "en": "A little oil; shave the cheeks every 2–3 days."
+    },
+    "products": [
+     "beard-oil"
+    ],
+    "sources": [
+     "luka-practice"
+    ]
+   },
+   {
+    "id": "balbo",
+    "name": {
+     "sq": "Balbo",
+     "en": "Balbo"
+    },
+    "description": {
+     "sq": "Mustaqe të ndara nga mjekra pa favorite; elegante dhe e përcaktuar.",
+     "en": "A moustache separated from the chin beard, without sideburns; defined and smart."
+    },
+    "faceShapes": {
+     "oval": 3,
+     "round": 3,
+     "square": 2,
+     "rectangle": 1,
+     "heart": 2,
+     "diamond": 2
+    },
+    "minDensity": "low",
+    "length": {
+     "sq": "3–12 mm",
+     "en": "3–12 mm"
+    },
+    "lengthMm": [
+     3,
+     12
+    ],
+    "maintenance": 4,
+    "trimming": {
+     "sq": "Forma precize me trimer; faqet të rruara çdo 2 ditë.",
+     "en": "Precise shape with a trimmer; cheeks shaved every 2 days."
+    },
+    "styling": {
+     "sq": "Vaj dhe pak balsam te mustaqet.",
+     "en": "Oil and a little balm on the moustache."
+    },
+    "products": [
+     "beard-oil",
+     "beard-balm"
+    ],
+    "sources": [
+     "luka-practice"
+    ]
+   }
+  ],
+  "products": [
+   {
+    "id": "matte-clay",
+    "name": {
+     "sq": "Clay mat",
+     "en": "Matte clay"
+    },
+    "category": "styling",
+    "whatItDoes": {
+     "sq": "Mbajtje e fortë me finish mat; i jep flokut trashësi dhe strukturë.",
+     "en": "Strong hold with a matte finish; adds thickness and texture."
+    },
+    "hairTypes": {
+     "straight": 3,
+     "wavy": 3,
+     "curly": 1,
+     "coily": 0
+    },
+    "thickness": {
+     "fine": 3,
+     "medium": 3,
+     "thick": 3
+    },
+    "concerns": [
+     "low_volume",
+     "oiliness"
+    ],
+    "whenToUse": {
+     "sq": "Për quiff, textured crop dhe stile me volum mat.",
+     "en": "For quiffs, textured crops and matte, voluminous styles."
+    },
+    "amount": {
+     "sq": "Sa një bizele.",
+     "en": "Pea-sized."
+    },
+    "howToApply": {
+     "sq": "Në flokë krejt të thatë. Ngrohe mirë në pëllëmbë, aplikoje nga rrënja, prapa përpara, formo me gishta.",
+     "en": "On fully dry hair. Warm it well in your palms, apply from the roots, back to front, shape with fingers."
+    },
+    "finish": "matte",
+    "hold": 4,
+    "notRecommended": [
+     {
+      "text": {
+       "sq": "Kaçurrela dhe flokë shumë të thatë: mund t'i thajë dhe të krijojë frizz.",
+       "en": "Curly or very dry hair: it can dry the hair and cause frizz."
+      },
+      "evidence": "professional",
+      "sources": [
+       "luka-practice"
+      ]
+     }
+    ],
+    "examples": [
+     {
+      "brand": "Uppercut Deluxe",
+      "product": "Matt Clay",
+      "status": "to_verify"
+     }
+    ],
+    "sources": [
+     "luka-practice"
+    ]
+   },
+   {
+    "id": "matte-paste",
+    "name": {
+     "sq": "Paste mat",
+     "en": "Matte paste"
+    },
+    "category": "styling",
+    "whatItDoes": {
+     "sq": "Mbajtje mesatare, look natyral dhe fleksibil.",
+     "en": "Medium hold, natural and flexible look."
+    },
+    "hairTypes": {
+     "straight": 3,
+     "wavy": 3,
+     "curly": 2,
+     "coily": 1
+    },
+    "thickness": {
+     "fine": 3,
+     "medium": 3,
+     "thick": 2
+    },
+    "concerns": [],
+    "whenToUse": {
+     "sq": "Për stile të përditshme: crop, crew cut, quiff i lehtë.",
+     "en": "Everyday styles: crops, crew cuts, soft quiffs."
+    },
+    "amount": {
+     "sq": "Sa një bizele.",
+     "en": "Pea-sized."
+    },
+    "howToApply": {
+     "sq": "Në flokë të thatë. Fërkoje në duar, fut gishtat nga prapa përpara.",
+     "en": "On dry hair. Rub between palms, work fingers back to front."
+    },
+    "finish": "matte",
+    "hold": 3,
+    "notRecommended": [],
+    "examples": [],
+    "sources": [
+     "luka-practice"
+    ]
+   },
+   {
+    "id": "wax",
+    "name": {
+     "sq": "Dyll (wax)",
+     "en": "Hair wax"
+    },
+    "category": "styling",
+    "whatItDoes": {
+     "sq": "Mbajtje fleksibile, ristilohet gjatë ditës.",
+     "en": "Flexible hold that can be restyled during the day."
+    },
+    "hairTypes": {
+     "straight": 3,
+     "wavy": 3,
+     "curly": 1,
+     "coily": 1
+    },
+    "thickness": {
+     "fine": 1,
+     "medium": 3,
+     "thick": 3
+    },
+    "concerns": [],
+    "whenToUse": {
+     "sq": "Flokë mesatarë që duan kontroll pa ngurtësi.",
+     "en": "Medium-length hair that needs control without stiffness."
+    },
+    "amount": {
+     "sq": "Sa një bizele.",
+     "en": "Pea-sized."
+    },
+    "howToApply": {
+     "sq": "Në flokë të thatë, i ngrohur mirë derisa të mos duket.",
+     "en": "On dry hair, warmed well until invisible."
+    },
+    "finish": "natural",
+    "hold": 3,
+    "notRecommended": [
+     {
+      "text": {
+       "sq": "Flokë të hollë: i rëndon dhe mblidhet në flokë.",
+       "en": "Fine hair: it weighs it down and builds up."
+      },
+      "evidence": "professional",
+      "sources": [
+       "luka-practice"
+      ]
+     }
+    ],
+    "examples": [],
+    "sources": [
+     "luka-practice"
+    ]
+   },
+   {
+    "id": "pomade-water",
+    "name": {
+     "sq": "Pomadë me bazë uji",
+     "en": "Water-based pomade"
+    },
+    "category": "styling",
+    "whatItDoes": {
+     "sq": "Mbajtje e mirë me shkëlqim të kontrolluar; lahet me ujë.",
+     "en": "Good hold with controlled shine; rinses out with water."
+    },
+    "hairTypes": {
+     "straight": 3,
+     "wavy": 3,
+     "curly": 2,
+     "coily": 1
+    },
+    "thickness": {
+     "fine": 2,
+     "medium": 3,
+     "thick": 3
+    },
+    "concerns": [],
+    "whenToUse": {
+     "sq": "Side part, slick back, pompadour, quiff klasik.",
+     "en": "Side parts, slick backs, pompadours, classic quiffs."
+    },
+    "amount": {
+     "sq": "Sa një bizele deri në një arrë.",
+     "en": "Pea- to walnut-sized."
+    },
+    "howToApply": {
+     "sq": "Në flokë pak të lagur për shkëlqim, të thatë për më pak. Krihe në drejtimin e stilit.",
+     "en": "On slightly damp hair for shine, dry for less. Comb in the direction of the style."
+    },
+    "finish": "shiny",
+    "hold": 4,
+    "notRecommended": [],
+    "examples": [
+     {
+      "brand": "Layrite",
+      "product": "Original Pomade",
+      "status": "to_verify"
+     },
+     {
+      "brand": "Reuzel",
+      "product": "Blue Pomade",
+      "status": "to_verify"
+     }
+    ],
+    "sources": [
+     "luka-practice"
+    ]
+   },
+   {
+    "id": "pomade-oil",
+    "name": {
+     "sq": "Pomadë me vaj",
+     "en": "Oil-based pomade"
+    },
+    "category": "styling",
+    "whatItDoes": {
+     "sq": "Shkëlqim i lartë; ristilohet gjithë ditën.",
+     "en": "High shine; restylable all day."
+    },
+    "hairTypes": {
+     "straight": 3,
+     "wavy": 3,
+     "curly": 2,
+     "coily": 2
+    },
+    "thickness": {
+     "fine": 0,
+     "medium": 2,
+     "thick": 3
+    },
+    "concerns": [
+     "frizz",
+     "dryness"
+    ],
+    "scalp": [
+     "normal",
+     "dry"
+    ],
+    "whenToUse": {
+     "sq": "Stile klasike me shkëlqim te flokë të trashë.",
+     "en": "Shiny classic styles on thick hair."
+    },
+    "amount": {
+     "sq": "Sa një bizele, shto pak nga pak.",
+     "en": "Pea-sized, add a little at a time."
+    },
+    "howToApply": {
+     "sq": "Në flokë të thatë. Ngrohe në pëllëmbë, aplikoje nga rrënja dhe krihe.",
+     "en": "On dry hair. Warm in the palms, apply from the roots and comb through."
+    },
+    "finish": "shiny",
+    "hold": 3,
+    "notRecommended": [
+     {
+      "text": {
+       "sq": "Lëkurë me yndyrë dhe flokë të hollë. Ikën vështirë: duhen dy larje.",
+       "en": "Oily scalp and fine hair. Hard to wash out: it needs two washes."
+      },
+      "evidence": "professional",
+      "sources": [
+       "luka-practice"
+      ]
+     }
+    ],
+    "examples": [
+     {
+      "brand": "Reuzel",
+      "product": "Pink Pomade",
+      "status": "to_verify"
+     }
+    ],
+    "sources": [
+     "luka-practice"
+    ]
+   },
+   {
+    "id": "gel",
+    "name": {
+     "sq": "Xhel",
+     "en": "Hair gel"
+    },
+    "category": "styling",
+    "whatItDoes": {
+     "sq": "Mbajtje e fortë, look i lagur; i lehtë për kaçurrela kur është xhel i butë.",
+     "en": "Strong hold, wet look; a soft gel defines curls."
+    },
+    "hairTypes": {
+     "straight": 2,
+     "wavy": 3,
+     "curly": 3,
+     "coily": 3
+    },
+    "thickness": {
+     "fine": 2,
+     "medium": 3,
+     "thick": 3
+    },
+    "concerns": [
+     "frizz"
+    ],
+    "whenToUse": {
+     "sq": "Slick back i lagur dhe definim kaçurrelash.",
+     "en": "Wet-look slick backs and curl definition."
+    },
+    "amount": {
+     "sq": "Sa një monedhë.",
+     "en": "Coin-sized."
+    },
+    "howToApply": {
+     "sq": "Në flokë të lagur; lëre të thahet pa e prekur.",
+     "en": "On damp hair; let it dry without touching."
+    },
+    "finish": "shiny",
+    "hold": 4,
+    "notRecommended": [
+     {
+      "text": {
+       "sq": "Kur do look natyral ose ristilim gjatë ditës.",
+       "en": "When you want a natural look or to restyle during the day."
+      },
+      "evidence": "subjective",
+      "sources": [
+       "luka-practice"
+      ]
+     }
+    ],
+    "examples": [],
+    "sources": [
+     "luka-practice"
+    ]
+   },
+   {
+    "id": "fiber",
+    "name": {
+     "sq": "Fiber",
+     "en": "Fibre"
+    },
+    "category": "styling",
+    "whatItDoes": {
+     "sq": "Mbajtja më e fortë me shkëlqim të ulët.",
+     "en": "The strongest hold with low shine."
+    },
+    "hairTypes": {
+     "straight": 3,
+     "wavy": 3,
+     "curly": 1,
+     "coily": 0
+    },
+    "thickness": {
+     "fine": 1,
+     "medium": 3,
+     "thick": 3
+    },
+    "concerns": [
+     "low_volume"
+    ],
+    "whenToUse": {
+     "sq": "Quiff dhe stile të larta te flokë të trashë.",
+     "en": "Quiffs and tall styles on thick hair."
+    },
+    "amount": {
+     "sq": "Sa një bizele.",
+     "en": "Pea-sized."
+    },
+    "howToApply": {
+     "sq": "Në flokë të thatë; tërhiqe mes gishtave, pastaj formo.",
+     "en": "On dry hair; stretch it between fingers, then shape."
+    },
+    "finish": "natural",
+    "hold": 5,
+    "notRecommended": [],
+    "examples": [
+     {
+      "brand": "American Crew",
+      "product": "Fiber",
+      "status": "to_verify"
+     }
+    ],
+    "sources": [
+     "luka-practice"
+    ]
+   },
+   {
+    "id": "cream",
+    "name": {
+     "sq": "Krem stilimi",
+     "en": "Hair cream"
+    },
+    "category": "styling",
+    "whatItDoes": {
+     "sq": "Mbajtje e lehtë, kontroll i frizz, look natyral.",
+     "en": "Light hold, frizz control, natural look."
+    },
+    "hairTypes": {
+     "straight": 2,
+     "wavy": 3,
+     "curly": 3,
+     "coily": 3
+    },
+    "thickness": {
+     "fine": 1,
+     "medium": 3,
+     "thick": 3
+    },
+    "concerns": [
+     "frizz",
+     "dryness"
+    ],
+    "whenToUse": {
+     "sq": "Flokë më të gjatë, valë dhe kaçurrela; stile të buta.",
+     "en": "Longer hair, waves and curls; soft styles."
+    },
+    "amount": {
+     "sq": "Sa një monedhë.",
+     "en": "Coin-sized."
+    },
+    "howToApply": {
+     "sq": "Në flokë pak të lagur, me duar ose krehër me dhëmbë të gjerë.",
+     "en": "On damp hair, with hands or a wide-tooth comb."
+    },
+    "finish": "natural",
+    "hold": 1,
+    "notRecommended": [],
+    "examples": [
+     {
+      "brand": "American Crew",
+      "product": "Forming Cream",
+      "status": "to_verify"
+     }
+    ],
+    "sources": [
+     "luka-practice"
+    ]
+   },
+   {
+    "id": "powder",
+    "name": {
+     "sq": "Pudër volumi",
+     "en": "Hair powder"
+    },
+    "category": "finishing",
+    "whatItDoes": {
+     "sq": "Volum i menjëhershëm te rrënja, pa peshë, finish mat.",
+     "en": "Instant root volume, weightless, matte finish."
+    },
+    "hairTypes": {
+     "straight": 3,
+     "wavy": 3,
+     "curly": 0,
+     "coily": 0
+    },
+    "thickness": {
+     "fine": 3,
+     "medium": 2,
+     "thick": 1
+    },
+    "concerns": [
+     "low_volume",
+     "oiliness"
+    ],
+    "whenToUse": {
+     "sq": "Flokë të hollë ose me dendësi të ulët që duan volum.",
+     "en": "Fine or low-density hair that needs volume."
+    },
+    "amount": {
+     "sq": "2–3 spërkatje të vogla.",
+     "en": "2–3 small shakes."
+    },
+    "howToApply": {
+     "sq": "Në flokë të thatë, direkt te rrënja; masazho me majat e gishtave.",
+     "en": "On dry hair, straight at the roots; massage in with fingertips."
+    },
+    "finish": "matte",
+    "hold": 2,
+    "notRecommended": [
+     {
+      "text": {
+       "sq": "Kaçurrela dhe flokë të thatë.",
+       "en": "Curly or dry hair."
+      },
+      "evidence": "professional",
+      "sources": [
+       "luka-practice"
+      ]
+     }
+    ],
+    "examples": [
+     {
+      "brand": "Schwarzkopf Professional",
+      "product": "OSiS+ Dust It",
+      "status": "to_verify"
+     }
+    ],
+    "sources": [
+     "luka-practice"
+    ]
+   },
+   {
+    "id": "sea-salt-spray",
+    "name": {
+     "sq": "Salt spray",
+     "en": "Sea salt spray"
+    },
+    "category": "prestyler",
+    "whatItDoes": {
+     "sq": "Strukturë dhe volum para fënit; look natyral.",
+     "en": "Texture and volume before blow-drying; natural look."
+    },
+    "hairTypes": {
+     "straight": 3,
+     "wavy": 3,
+     "curly": 2,
+     "coily": 1
+    },
+    "thickness": {
+     "fine": 3,
+     "medium": 3,
+     "thick": 2
+    },
+    "concerns": [
+     "low_volume"
+    ],
+    "whenToUse": {
+     "sq": "Si bazë para clay/paste për crop dhe quiff.",
+     "en": "As a base before clay or paste for crops and quiffs."
+    },
+    "amount": {
+     "sq": "4–6 spërkatje.",
+     "en": "4–6 sprays."
+    },
+    "howToApply": {
+     "sq": "Në flokë të lagur, pastaj fën në drejtimin e stilit.",
+     "en": "On damp hair, then blow-dry in the direction of the style."
+    },
+    "finish": "matte",
+    "hold": 1,
+    "notRecommended": [
+     {
+      "text": {
+       "sq": "Flokë shumë të thatë me përdorim të përditshëm.",
+       "en": "Very dry hair, with daily use."
+      },
+      "evidence": "professional",
+      "sources": [
+       "luka-practice"
+      ]
+     }
+    ],
+    "examples": [],
+    "sources": [
+     "luka-practice"
+    ]
+   },
+   {
+    "id": "texture-spray",
+    "name": {
+     "sq": "Spraj strukture",
+     "en": "Texture spray"
+    },
+    "category": "finishing",
+    "whatItDoes": {
+     "sq": "Strukturë dhe trashësi në flokë të thatë, pa ngurtësi.",
+     "en": "Texture and fullness on dry hair, without stiffness."
+    },
+    "hairTypes": {
+     "straight": 3,
+     "wavy": 3,
+     "curly": 1,
+     "coily": 0
+    },
+    "thickness": {
+     "fine": 3,
+     "medium": 3,
+     "thick": 2
+    },
+    "concerns": [
+     "low_volume"
+    ],
+    "whenToUse": {
+     "sq": "Për të rifreskuar stilin gjatë ditës.",
+     "en": "To refresh the style during the day."
+    },
+    "amount": {
+     "sq": "2–4 spërkatje.",
+     "en": "2–4 sprays."
+    },
+    "howToApply": {
+     "sq": "Në flokë të thatë nga 20 cm, pastaj formo me gishta.",
+     "en": "On dry hair from 20 cm, then shape with fingers."
+    },
+    "finish": "matte",
+    "hold": 1,
+    "notRecommended": [],
+    "examples": [],
+    "sources": [
+     "luka-practice"
+    ]
+   },
+   {
+    "id": "hairspray",
+    "name": {
+     "sq": "Llak",
+     "en": "Hairspray"
+    },
+    "category": "finishing",
+    "whatItDoes": {
+     "sq": "E fikson stilin në fund; kundër lagështisë dhe erës.",
+     "en": "Locks the style at the end; fights humidity and wind."
+    },
+    "hairTypes": {
+     "straight": 3,
+     "wavy": 3,
+     "curly": 3,
+     "coily": 3
+    },
+    "thickness": {
+     "fine": 3,
+     "medium": 3,
+     "thick": 3
+    },
+    "concerns": [],
+    "whenToUse": {
+     "sq": "Në fund, për stile me volum.",
+     "en": "At the end, for voluminous styles."
+    },
+    "amount": {
+     "sq": "1–2 spërkatje të lehta.",
+     "en": "1–2 light bursts."
+    },
+    "howToApply": {
+     "sq": "Nga 20–30 cm, spërkatje të shkurtra.",
+     "en": "From 20–30 cm, short bursts."
+    },
+    "finish": "natural",
+    "hold": 3,
+    "notRecommended": [],
+    "examples": [],
+    "sources": [
+     "luka-practice"
+    ]
+   },
+   {
+    "id": "leave-in",
+    "name": {
+     "sq": "Leave-in conditioner",
+     "en": "Leave-in conditioner"
+    },
+    "category": "conditioner",
+    "whatItDoes": {
+     "sq": "Hidratim që mbetet në flokë; ul frizz-in dhe e bën krehjen më të lehtë.",
+     "en": "Moisture that stays in; reduces frizz and makes detangling easier."
+    },
+    "hairTypes": {
+     "straight": 1,
+     "wavy": 2,
+     "curly": 3,
+     "coily": 3
+    },
+    "thickness": {
+     "fine": 1,
+     "medium": 2,
+     "thick": 3
+    },
+    "concerns": [
+     "frizz",
+     "dryness"
+    ],
+    "whenToUse": {
+     "sq": "Pas larjes te valët dhe kaçurrelat.",
+     "en": "After washing, on waves and curls."
+    },
+    "amount": {
+     "sq": "Sa një monedhë (më shumë për flokë të gjatë).",
+     "en": "Coin-sized (more for longer hair)."
+    },
+    "howToApply": {
+     "sq": "Në flokë të lagur, nga mesi deri te majat.",
+     "en": "On damp hair, mid-lengths to ends."
+    },
+    "finish": "natural",
+    "hold": 0,
+    "notRecommended": [],
+    "examples": [],
+    "sources": [
+     "luka-practice"
+    ]
+   },
+   {
+    "id": "shampoo-balancing",
+    "name": {
+     "sq": "Shampo balancuese / pastruese",
+     "en": "Balancing / clarifying shampoo"
+    },
+    "category": "shampoo",
+    "whatItDoes": {
+     "sq": "Heq yndyrën e tepërt dhe mbetjet e produkteve.",
+     "en": "Removes excess oil and product build-up."
+    },
+    "hairTypes": {
+     "straight": 3,
+     "wavy": 3,
+     "curly": 1,
+     "coily": 1
+    },
+    "thickness": {
+     "fine": 3,
+     "medium": 3,
+     "thick": 3
+    },
+    "concerns": [
+     "oiliness"
+    ],
+    "scalp": [
+     "oily"
+    ],
+    "whenToUse": {
+     "sq": "Lëkurë me yndyrë, ose pas pomadës me vaj.",
+     "en": "Oily scalp, or after oil-based pomade."
+    },
+    "amount": {
+     "sq": "Sa një arrë.",
+     "en": "Walnut-sized."
+    },
+    "howToApply": {
+     "sq": "Masazho lëkurën me majat e gishtave, jo me thonj; shpëlaje mirë.",
+     "en": "Massage the scalp with fingertips, not nails; rinse well."
+    },
+    "finish": null,
+    "hold": null,
+    "notRecommended": [
+     {
+      "text": {
+       "sq": "Lëkurë e thatë ose e ndjeshme dhe kaçurrela, me përdorim të përditshëm.",
+       "en": "Dry or sensitive scalp and curly hair, with daily use."
+      },
+      "evidence": "professional",
+      "sources": [
+       "luka-practice"
+      ]
+     }
+    ],
+    "examples": [],
+    "sources": [
+     "luka-practice",
+     "aad-healthy-hair"
+    ]
+   },
+   {
+    "id": "shampoo-gentle",
+    "name": {
+     "sq": "Shampo e butë / hidratuese",
+     "en": "Gentle / moisturising shampoo"
+    },
+    "category": "shampoo",
+    "whatItDoes": {
+     "sq": "Pastron butë pa e tharë lëkurën dhe flokun.",
+     "en": "Cleans gently without drying the scalp or hair."
+    },
+    "hairTypes": {
+     "straight": 3,
+     "wavy": 3,
+     "curly": 3,
+     "coily": 3
+    },
+    "thickness": {
+     "fine": 3,
+     "medium": 3,
+     "thick": 3
+    },
+    "concerns": [
+     "dryness",
+     "frizz"
+    ],
+    "scalp": [
+     "normal",
+     "dry",
+     "sensitive"
+    ],
+    "whenToUse": {
+     "sq": "Lëkurë normale, e thatë ose e ndjeshme.",
+     "en": "Normal, dry or sensitive scalp."
+    },
+    "amount": {
+     "sq": "Sa një arrë.",
+     "en": "Walnut-sized."
+    },
+    "howToApply": {
+     "sq": "Shampoja te lëkura, jo te majat; ujë i vakët.",
+     "en": "Shampoo on the scalp, not the ends; lukewarm water."
+    },
+    "finish": null,
+    "hold": null,
+    "notRecommended": [],
+    "examples": [],
+    "sources": [
+     "luka-practice",
+     "aad-healthy-hair"
+    ]
+   },
+   {
+    "id": "shampoo-anti-dandruff",
+    "name": {
+     "sq": "Shampo kundër zbokthit",
+     "en": "Anti-dandruff shampoo"
+    },
+    "category": "shampoo",
+    "whatItDoes": {
+     "sq": "Përmban një përbërës aktiv kundër zbokthit, si zinc pyrithione, ketoconazole, selenium sulfide ose acid salicilik.",
+     "en": "Contains an active anti-dandruff ingredient such as zinc pyrithione, ketoconazole, selenium sulphide or salicylic acid."
+    },
+    "hairTypes": {
+     "straight": 3,
+     "wavy": 3,
+     "curly": 3,
+     "coily": 3
+    },
+    "thickness": {
+     "fine": 3,
+     "medium": 3,
+     "thick": 3
+    },
+    "concerns": [
+     "dandruff"
+    ],
+    "scalp": [
+     "oily",
+     "normal",
+     "dry"
+    ],
+    "whenToUse": {
+     "sq": "Kur ka zbokth; ndiq udhëzimet në paketim.",
+     "en": "When you have dandruff; follow the instructions on the pack."
+    },
+    "amount": {
+     "sq": "Sa një arrë.",
+     "en": "Walnut-sized."
+    },
+    "howToApply": {
+     "sq": "Masazho në lëkurë dhe lëre disa minuta para shpëlarjes, sipas paketimit.",
+     "en": "Massage into the scalp and leave on for a few minutes before rinsing, as the pack directs."
+    },
+    "finish": null,
+    "hold": null,
+    "notRecommended": [
+     {
+      "text": {
+       "sq": "Nëse zbokthi vazhdon pavarësisht trajtimit, konsultohu me dermatologun.",
+       "en": "If dandruff continues despite treatment, see a dermatologist."
+      },
+      "evidence": "verified",
+      "sources": [
+       "aad-dandruff"
+      ]
+     }
+    ],
+    "examples": [
+     {
+      "brand": "Head & Shoulders",
+      "product": "Classic Clean (zinc pyrithione)",
+      "status": "to_verify"
+     },
+     {
+      "brand": "Nizoral",
+      "product": "Anti-Dandruff Shampoo (ketoconazole)",
+      "status": "to_verify"
+     }
+    ],
+    "sources": [
+     "aad-dandruff"
+    ]
+   },
+   {
+    "id": "shampoo-curl",
+    "name": {
+     "sq": "Shampo pa sulfate për kaçurrela",
+     "en": "Sulphate-free curl shampoo"
+    },
+    "category": "shampoo",
+    "whatItDoes": {
+     "sq": "Pastron pa hequr lagështinë natyrale të kaçurrelave.",
+     "en": "Cleans without stripping the natural moisture curls need."
+    },
+    "hairTypes": {
+     "straight": 0,
+     "wavy": 2,
+     "curly": 3,
+     "coily": 3
+    },
+    "thickness": {
+     "fine": 3,
+     "medium": 3,
+     "thick": 3
+    },
+    "concerns": [
+     "dryness",
+     "frizz"
+    ],
+    "scalp": [
+     "normal",
+     "dry",
+     "sensitive"
+    ],
+    "whenToUse": {
+     "sq": "1–2 herë në javë për kaçurrela.",
+     "en": "Once or twice a week for curls."
+    },
+    "amount": {
+     "sq": "Sa një arrë.",
+     "en": "Walnut-sized."
+    },
+    "howToApply": {
+     "sq": "Te lëkura; pa fërkuar majat.",
+     "en": "On the scalp; don't rub the lengths."
+    },
+    "finish": null,
+    "hold": null,
+    "notRecommended": [],
+    "examples": [],
+    "sources": [
+     "luka-practice"
+    ]
+   },
+   {
+    "id": "conditioner-light",
+    "name": {
+     "sq": "Kondicioner i lehtë",
+     "en": "Lightweight conditioner"
+    },
+    "category": "conditioner",
+    "whatItDoes": {
+     "sq": "E zbut flokun pa e rënduar.",
+     "en": "Softens the hair without weighing it down."
+    },
+    "hairTypes": {
+     "straight": 3,
+     "wavy": 3,
+     "curly": 1,
+     "coily": 1
+    },
+    "thickness": {
+     "fine": 3,
+     "medium": 3,
+     "thick": 1
+    },
+    "concerns": [
+     "low_volume"
+    ],
+    "whenToUse": {
+     "sq": "Flokë të hollë ose lëkurë me yndyrë.",
+     "en": "Fine hair or an oily scalp."
+    },
+    "amount": {
+     "sq": "Sa një monedhë.",
+     "en": "Coin-sized."
+    },
+    "howToApply": {
+     "sq": "Nga mesi deri te majat, jo te lëkura; 1–2 minuta.",
+     "en": "Mid-lengths to ends, not the scalp; 1–2 minutes."
+    },
+    "finish": null,
+    "hold": null,
+    "notRecommended": [],
+    "examples": [],
+    "sources": [
+     "luka-practice",
+     "aad-healthy-hair"
+    ]
+   },
+   {
+    "id": "conditioner-rich",
+    "name": {
+     "sq": "Kondicioner i pasur",
+     "en": "Rich conditioner"
+    },
+    "category": "conditioner",
+    "whatItDoes": {
+     "sq": "Hidratim i thellë për flokë të trashë, të thatë ose kaçurrela.",
+     "en": "Deep moisture for thick, dry or curly hair."
+    },
+    "hairTypes": {
+     "straight": 1,
+     "wavy": 3,
+     "curly": 3,
+     "coily": 3
+    },
+    "thickness": {
+     "fine": 0,
+     "medium": 2,
+     "thick": 3
+    },
+    "concerns": [
+     "dryness",
+     "frizz"
+    ],
+    "whenToUse": {
+     "sq": "Pas çdo larjeje te flokët e thatë dhe kaçurrelat.",
+     "en": "After every wash for dry hair and curls."
+    },
+    "amount": {
+     "sq": "Sa një arrë.",
+     "en": "Walnut-sized."
+    },
+    "howToApply": {
+     "sq": "Nga mesi deri te majat, 2–3 minuta, shpëlarje me ujë të freskët.",
+     "en": "Mid-lengths to ends, 2–3 minutes, rinse with cool water."
+    },
+    "finish": null,
+    "hold": null,
+    "notRecommended": [],
+    "examples": [],
+    "sources": [
+     "luka-practice",
+     "aad-healthy-hair"
+    ]
+   },
+   {
+    "id": "hair-mask",
+    "name": {
+     "sq": "Maskë flokësh",
+     "en": "Hair mask"
+    },
+    "category": "treatment",
+    "whatItDoes": {
+     "sq": "Trajtim intensiv hidratues një herë në javë.",
+     "en": "An intensive moisturising treatment once a week."
+    },
+    "hairTypes": {
+     "straight": 1,
+     "wavy": 2,
+     "curly": 3,
+     "coily": 3
+    },
+    "thickness": {
+     "fine": 0,
+     "medium": 2,
+     "thick": 3
+    },
+    "concerns": [
+     "dryness",
+     "frizz"
+    ],
+    "whenToUse": {
+     "sq": "1 herë në javë, në vend të kondicionerit.",
+     "en": "Once a week, instead of conditioner."
+    },
+    "amount": {
+     "sq": "Sa një arrë ose më shumë sipas gjatësisë.",
+     "en": "Walnut-sized or more, depending on length."
+    },
+    "howToApply": {
+     "sq": "Në flokë të lagur, 5–10 minuta, pastaj shpëlarje.",
+     "en": "On damp hair, 5–10 minutes, then rinse."
+    },
+    "finish": null,
+    "hold": null,
+    "notRecommended": [
+     {
+      "text": {
+       "sq": "Flokë shumë të shkurtër: zakonisht nuk nevojitet.",
+       "en": "Very short hair: usually not needed."
+      },
+      "evidence": "professional",
+      "sources": [
+       "luka-practice"
+      ]
+     }
+    ],
+    "examples": [],
+    "sources": [
+     "luka-practice"
+    ]
+   },
+   {
+    "id": "scalp-treatment",
+    "name": {
+     "sq": "Trajtim për lëkurën e kokës",
+     "en": "Scalp treatment"
+    },
+    "category": "treatment",
+    "whatItDoes": {
+     "sq": "Kujdes i synuar për lëkurën e kokës (p.sh. qetësues për lëkurë të ndjeshme).",
+     "en": "Targeted care for the scalp (for example, soothing for a sensitive scalp)."
+    },
+    "hairTypes": {
+     "straight": 3,
+     "wavy": 3,
+     "curly": 3,
+     "coily": 3
+    },
+    "thickness": {
+     "fine": 3,
+     "medium": 3,
+     "thick": 3
+    },
+    "concerns": [
+     "dryness",
+     "dandruff"
+    ],
+    "scalp": [
+     "dry",
+     "sensitive"
+    ],
+    "whenToUse": {
+     "sq": "Kur lëkura kruhet ose shtrëngohet; sipas udhëzimeve të produktit.",
+     "en": "When the scalp itches or feels tight; as the product directs."
+    },
+    "amount": {
+     "sq": "Sipas paketimit.",
+     "en": "As the pack directs."
+    },
+    "howToApply": {
+     "sq": "Direkt në lëkurë, me masazh të lehtë.",
+     "en": "Directly on the scalp, with a light massage."
+    },
+    "finish": null,
+    "hold": null,
+    "notRecommended": [
+     {
+      "text": {
+       "sq": "Skuqje, plagë ose rënie e dukshme flokësh: konsultohu me dermatologun para çdo produkti.",
+       "en": "Redness, sores or noticeable hair loss: see a dermatologist before using any product."
+      },
+      "evidence": "professional",
+      "sources": [
+       "luka-practice"
+      ]
+     }
+    ],
+    "examples": [],
+    "sources": [
+     "luka-practice"
+    ]
+   },
+   {
+    "id": "beard-wash",
+    "name": {
+     "sq": "Shampo mjekre",
+     "en": "Beard shampoo"
+    },
+    "category": "beard",
+    "whatItDoes": {
+     "sq": "Pastron qimet dhe lëkurën poshtë tyre pa e tharë.",
+     "en": "Cleans the hair and the skin underneath without drying it."
+    },
+    "hairTypes": {
+     "straight": 3,
+     "wavy": 3,
+     "curly": 3,
+     "coily": 3
+    },
+    "thickness": {
+     "fine": 3,
+     "medium": 3,
+     "thick": 3
+    },
+    "concerns": [],
+    "whenToUse": {
+     "sq": "2–3 herë në javë.",
+     "en": "Two or three times a week."
+    },
+    "amount": {
+     "sq": "Sa një monedhë.",
+     "en": "Coin-sized."
+    },
+    "howToApply": {
+     "sq": "Masazho deri te lëkura, shpëlaje mirë.",
+     "en": "Massage down to the skin, rinse well."
+    },
+    "finish": null,
+    "hold": null,
+    "notRecommended": [],
+    "examples": [],
+    "sources": [
+     "luka-practice"
+    ]
+   },
+   {
+    "id": "beard-oil",
+    "name": {
+     "sq": "Vaj mjekre",
+     "en": "Beard oil"
+    },
+    "category": "beard",
+    "whatItDoes": {
+     "sq": "Zbut qimet dhe ul kruajtjen e lëkurës poshtë mjekrës.",
+     "en": "Softens the hair and reduces itching of the skin under the beard."
+    },
+    "hairTypes": {
+     "straight": 3,
+     "wavy": 3,
+     "curly": 3,
+     "coily": 3
+    },
+    "thickness": {
+     "fine": 3,
+     "medium": 3,
+     "thick": 3
+    },
+    "concerns": [
+     "dryness"
+    ],
+    "whenToUse": {
+     "sq": "Çdo ditë, pas larjes.",
+     "en": "Every day, after washing."
+    },
+    "amount": {
+     "sq": "3–5 pika.",
+     "en": "3–5 drops."
+    },
+    "howToApply": {
+     "sq": "Në pëllëmbë, pastaj në lëkurë dhe qime; krihe.",
+     "en": "In your palms, then into the skin and hair; comb through."
+    },
+    "finish": "natural",
+    "hold": 0,
+    "notRecommended": [],
+    "examples": [
+     {
+      "brand": "Proraso",
+      "product": "Beard Oil",
+      "status": "to_verify"
+     }
+    ],
+    "sources": [
+     "luka-practice"
+    ]
+   },
+   {
+    "id": "beard-balm",
+    "name": {
+     "sq": "Balsam mjekre",
+     "en": "Beard balm"
+    },
+    "category": "beard",
+    "whatItDoes": {
+     "sq": "Mban formën e mjekrës dhe zbut qimet e fortë.",
+     "en": "Holds the beard's shape and softens coarse hair."
+    },
+    "hairTypes": {
+     "straight": 3,
+     "wavy": 3,
+     "curly": 3,
+     "coily": 3
+    },
+    "thickness": {
+     "fine": 3,
+     "medium": 3,
+     "thick": 3
+    },
+    "concerns": [],
+    "whenToUse": {
+     "sq": "Mjekër mbi 1 cm.",
+     "en": "Beards over 1 cm."
+    },
+    "amount": {
+     "sq": "Sa një bizele.",
+     "en": "Pea-sized."
+    },
+    "howToApply": {
+     "sq": "Ngrohe në duar, shpërndaje dhe formo me krehër.",
+     "en": "Warm in the hands, spread through, shape with a comb."
+    },
+    "finish": "natural",
+    "hold": 2,
+    "notRecommended": [],
+    "examples": [],
+    "sources": [
+     "luka-practice"
+    ]
+   }
+  ],
+  "faces": [
+   {
+    "id": "oval",
+    "name": {
+     "sq": "Ovale",
+     "en": "Oval"
+    },
+    "characteristics": {
+     "sq": "Gjatësia pak më e madhe se gjerësia; balli pak më i gjerë se mjekra.",
+     "en": "Length slightly greater than width; forehead slightly wider than the chin."
+    },
+    "complements": {
+     "sq": "Pothuajse çdo prerje: quiff, side part, crop, slick back.",
+     "en": "Almost any cut: quiff, side part, crop, slick back."
+    },
+    "lessSuitable": {
+     "sq": "Balluke shumë e rëndë që fsheh balancën.",
+     "en": "A very heavy fringe that hides the balance."
+    },
+    "volumeAndLength": {
+     "sq": "Volum i moderuar sipër; anët sipas stilit.",
+     "en": "Moderate volume on top; sides to taste."
+    },
+    "styling": {
+     "sq": "Zgjidh produktin sipas flokut, jo sipas fytyrës.",
+     "en": "Choose the product by hair type, not by face."
+    }
+   },
+   {
+    "id": "round",
+    "name": {
+     "sq": "E rrumbullakët",
+     "en": "Round"
+    },
+    "characteristics": {
+     "sq": "Gjatësi dhe gjerësi të ngjashme; nofull e butë.",
+     "en": "Similar length and width; soft jaw."
+    },
+    "complements": {
+     "sq": "Lartësi sipër dhe anë të shkurtra: quiff, pompadour, mid/high fade.",
+     "en": "Height on top and short sides: quiff, pompadour, mid/high fade."
+    },
+    "lessSuitable": {
+     "sq": "Volum anash, balluke e drejtë dhe e rëndë.",
+     "en": "Volume on the sides, a straight heavy fringe."
+    },
+    "volumeAndLength": {
+     "sq": "Volum vertikal; anë të shkurtra.",
+     "en": "Vertical volume; short sides."
+    },
+    "styling": {
+     "sq": "Produkte që ngrenë: clay, fiber, salt spray.",
+     "en": "Lifting products: clay, fibre, salt spray."
+    }
+   },
+   {
+    "id": "square",
+    "name": {
+     "sq": "Katrore",
+     "en": "Square"
+    },
+    "characteristics": {
+     "sq": "Ballë, mollëza dhe nofull të ngjashme; nofull me kënde.",
+     "en": "Forehead, cheekbones and jaw similar; angular jaw."
+    },
+    "complements": {
+     "sq": "Crew cut, crop, side part, buzz.",
+     "en": "Crew cut, crop, side part, buzz."
+    },
+    "lessSuitable": {
+     "sq": "Forma shumë katrore sipër që e bëjnë kokën kuti.",
+     "en": "Very boxy tops that make the head look square."
+    },
+    "volumeAndLength": {
+     "sq": "Volum i lehtë dhe strukturë.",
+     "en": "Light volume and texture."
+    },
+    "styling": {
+     "sq": "Paste dhe clay për strukturë; pomadë për stil klasik.",
+     "en": "Paste and clay for texture; pomade for classic looks."
+    }
+   },
+   {
+    "id": "rectangle",
+    "name": {
+     "sq": "E zgjatur",
+     "en": "Rectangle"
+    },
+    "characteristics": {
+     "sq": "Fytyrë dukshëm më e gjatë se e gjerë.",
+     "en": "Face clearly longer than it is wide."
+    },
+    "complements": {
+     "sq": "Balluke, side part me anë jo shumë të shkurtra, taper.",
+     "en": "Fringes, side parts with sides not too short, tapers."
+    },
+    "lessSuitable": {
+     "sq": "Volum shumë i lartë dhe high fade.",
+     "en": "Very tall volume and high fades."
+    },
+    "volumeAndLength": {
+     "sq": "Më shumë gjerësi anash, pak lartësi.",
+     "en": "More width at the sides, little height."
+    },
+    "styling": {
+     "sq": "Krem dhe paste e lehtë; shmang volumin maksimal.",
+     "en": "Cream and light paste; avoid maximum volume."
+    }
+   },
+   {
+    "id": "heart",
+    "name": {
+     "sq": "Zemër",
+     "en": "Heart"
+    },
+    "characteristics": {
+     "sq": "Ballë i gjerë, mjekër e ngushtë.",
+     "en": "Wide forehead, narrow chin."
+    },
+    "complements": {
+     "sq": "Balluke me strukturë, side part i butë, mjekër që shton peshë poshtë.",
+     "en": "Textured fringe, soft side part, a beard that adds weight lower down."
+    },
+    "lessSuitable": {
+     "sq": "Slick back që zbulon gjithë ballin.",
+     "en": "Slick backs that show the whole forehead."
+    },
+    "volumeAndLength": {
+     "sq": "Volum i moderuar; lëvizje përpara.",
+     "en": "Moderate volume; forward movement."
+    },
+    "styling": {
+     "sq": "Krem, paste e lehtë, salt spray.",
+     "en": "Cream, light paste, salt spray."
+    }
+   },
+   {
+    "id": "diamond",
+    "name": {
+     "sq": "Diamant",
+     "en": "Diamond"
+    },
+    "characteristics": {
+     "sq": "Mollëza të gjera; ballë dhe mjekër të ngushta.",
+     "en": "Wide cheekbones; narrow forehead and chin."
+    },
+    "complements": {
+     "sq": "Balluke me strukturë, quiff i butë, anë jo shumë të shkurtra.",
+     "en": "Textured fringe, soft quiff, sides not too short."
+    },
+    "lessSuitable": {
+     "sq": "High skin fade që zbulon mollëzat.",
+     "en": "High skin fades that expose the cheekbones."
+    },
+    "volumeAndLength": {
+     "sq": "Gjerësi te balli dhe mjekra.",
+     "en": "Width at the forehead and chin."
+    },
+    "styling": {
+     "sq": "Paste, clay e lehtë, salt spray.",
+     "en": "Paste, light clay, salt spray."
+    }
+   }
+  ],
+  "hairTypes": [
+   {
+    "id": "straight",
+    "name": {
+     "sq": "Flokë të drejtë",
+     "en": "Straight hair"
+    },
+    "behaviour": {
+     "sq": "Bie rrafsh dhe tregon yndyrën më shpejt; ka nevojë për strukturë.",
+     "en": "Falls flat and shows oil sooner; needs texture."
+    },
+    "techniques": {
+     "sq": "Point cutting dhe shtresa për lëvizje; fën me drejtim.",
+     "en": "Point cutting and layering for movement; directional blow-drying."
+    },
+    "products": {
+     "sq": "Salt spray + clay/paste; powder për volum.",
+     "en": "Salt spray + clay or paste; powder for volume."
+    }
+   },
+   {
+    "id": "wavy",
+    "name": {
+     "sq": "Flokë me valë",
+     "en": "Wavy hair"
+    },
+    "behaviour": {
+     "sq": "Lëvizje natyrale; mund të krijojë frizz me lagështi.",
+     "en": "Natural movement; can frizz in humidity."
+    },
+    "techniques": {
+     "sq": "Lëre gjatësi të mjaftueshme që vala të formohet; mos e hollo shumë.",
+     "en": "Leave enough length for the wave to form; don't over-thin."
+    },
+    "products": {
+     "sq": "Krem, salt spray, paste e lehtë.",
+     "en": "Cream, salt spray, light paste."
+    }
+   },
+   {
+    "id": "curly",
+    "name": {
+     "sq": "Kaçurrela",
+     "en": "Curly hair"
+    },
+    "behaviour": {
+     "sq": "Thahet më shpejt dhe ka nevojë për lagështi; tkurret kur thahet.",
+     "en": "Dries out faster and needs moisture; shrinks as it dries."
+    },
+    "techniques": {
+     "sq": "Pritet me gjatësi të thatë në mendje; fade i butë anash.",
+     "en": "Cut with dry length in mind; a soft fade on the sides."
+    },
+    "products": {
+     "sq": "Leave-in, curl cream, xhel i lehtë.",
+     "en": "Leave-in, curl cream, light gel."
+    }
+   },
+   {
+    "id": "coily",
+    "name": {
+     "sq": "Shumë kaçurrela",
+     "en": "Coily hair"
+    },
+    "behaviour": {
+     "sq": "Fije shumë e kaçurrelt, e brishtë kur është e thatë; tkurrje e madhe.",
+     "en": "Very tightly coiled, fragile when dry; high shrinkage."
+    },
+    "techniques": {
+     "sq": "Fade, kontur dhe forma të pastra; krehje me kujdes.",
+     "en": "Fades, line-ups and clean shapes; detangle gently."
+    },
+    "products": {
+     "sq": "Leave-in, krem, vaj i lehtë; jo pudra mat.",
+     "en": "Leave-in, cream, light oil; no matte powders."
+    }
+   }
+  ]
+ }
+}

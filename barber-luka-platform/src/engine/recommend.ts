@@ -154,7 +154,8 @@ export function scoreHaircut(cut: Haircut, p: Profile): ScoredHaircut | { exclud
   if (face === 3) reasons.push(tt(`I shkon shumë mirë ${FACE_LABEL[p.faceShape].sq}.`, `Works very well with ${FACE_LABEL[p.faceShape].en}.`));
   if (cut.hairTypes[p.hairType] === 3) reasons.push(tt(`Funksionon natyrshëm me ${HAIR_LABEL[p.hairType].sq}.`, `Works naturally with ${HAIR_LABEL[p.hairType].en}.`));
   if (cut.density[p.density] === 3) reasons.push(tt(`E mbështet mirë ${DENSITY_LABEL[p.density].sq}.`, `Suits ${DENSITY_LABEL[p.density].en}.`));
-  if (time === 1)
+  if (time === 1 && cut.stylingMinutes === 0) reasons.push(tt("Nuk ka nevojë për stilim.", "No styling needed."));
+  else if (time === 1)
     reasons.push(tt(`Stilohet në rreth ${cut.stylingMinutes} ${cut.stylingMinutes === 1 ? "minutë" : "minuta"}, brenda kohës që ke.`, `Styles in about ${cut.stylingMinutes} ${cut.stylingMinutes === 1 ? "minute" : "minutes"}, within your time.`));
   else cautions.push(tt(`Kërkon rreth ${cut.stylingMinutes} minuta stilim, më shumë se sa ke zgjedhur.`, `Needs about ${cut.stylingMinutes} minutes of styling, more than you chose.`));
   if (appearance === 1 && p.appearance.length) reasons.push(tt("Përputhet me pamjen që kërkon.", "Matches the look you want."));
